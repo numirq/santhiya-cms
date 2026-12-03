@@ -27,11 +27,11 @@ Wymagany Node.js (`C:\Program Files\nodejs`) i Chrome lub Edge.
 |---|---|---|
 | Porady | `src/porady/wpisy/*.md` | `src/_includes/porada.njk`, lista `src/porady/index.njk` (12 na stronę) |
 | Cenniki | `src/_data/cenniki/*.json` | `src/cennik/cennik.njk` |
-| Promocje | `src/_data/promocje.json` | `src/promocje/index.njk` |
+| Promocje | `src/_data/promocje.json`, EN: `src/_data/promocjeEN.json` | `src/promocje/index.njk`, `src/en/promotions/index.njk` |
 | Pakiety | `src/pakiety-zabiegowe/wpisy/*.md`, `src/_data/pakietyStrony.json` | `src/_includes/pakiet.njk`, `src/pakiety-zabiegowe/**/index.njk` |
 | Galeria | `src/_data/galeria.json` | `src/galeria/index.njk` |
 | Strona główna | — | `src/index.njk` (blok „Porada miesiąca” z kolekcji porad) |
-| Kontakt | — | `src/kontakt/index.njk` |
+| Kontakt | — | `src/kontakt/index.njk`, EN: `src/en/contact/index.njk` |
 | Pozostałe strony | zwykłe pliki HTML w `src/` (kopiowane bez zmian) | — |
 | Adres strony | `src/_data/site.json` | canonical, `sitemap.njk` |
 

@@ -86,7 +86,7 @@ collections:
       - label: Strona Promocje
         name: promocje
         file: src/_data/promocje.json
-        fields:
+        fields: &pola_promocji
           - { label: Tytuł strony, name: tytul, widget: string, default: Promocje }
           - label: Okres promocji
             name: okres
@@ -153,6 +153,10 @@ collections:
             widget: string
             required: false
             hint: Pod nim zawsze jest przycisk „Zadzwoń”.
+      - label: Strona Promocje — wersja angielska (teksty po angielsku)
+        name: promocje_en
+        file: src/_data/promocjeEN.json
+        fields: *pola_promocji
 
   - name: galeria
     label: Galeria

@@ -91,6 +91,8 @@ Data ustawia się sama. Najnowsza porada pokazuje się też na stronie głównej
 
 Duży różowy kafelek u góry („−40% na pierwszy zabieg testowy”) wyłączysz odznaczając **Pokaż kafelek**.
 
+**Wersja angielska:** w **Promocje** jest też **Strona Promocje — wersja angielska**. Pola są takie same, tylko teksty wpisuje się po angielsku. Po zmianie polskich promocji warto poprawić też angielskie.
+
 ---
 
 ## 7. Pakiety zabiegowe
@@ -151,7 +153,7 @@ Każda osoba edytująca powinna mieć **własny** kod (łatwo go potem wyłączy
 | Porady eksperta (lista i każda porada) | **Porady eksperta** |
 | „Porada miesiąca” na stronie głównej | ustawia się sama — to najnowsza porada |
 | Cenniki (8 stron) | **Cenniki** |
-| Promocje | **Promocje** |
+| Promocje (polskie i angielskie) | **Promocje** |
 | Pakiety zabiegowe i ich strony | **Pakiety zabiegowe** oraz **Pakiety — teksty stron** |
 | Galeria | **Galeria** |
 

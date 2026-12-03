@@ -1,0 +1,86 @@
+{
+  "tytul": "Promotions",
+  "okres": "",
+  "wstep": "Current promotions at Santhiya. Give us a call and we will help you choose the treatment and a convenient date.",
+  "wyroznienie": {
+    "pokaz": true,
+    "rabat": "−40%",
+    "tytul": "off your first trial treatment",
+    "opis": "Sculptor, TriLipo Maximus Med, Icoone, Eat Skin Shock, carboxytherapy and Biopress.*"
+  },
+  "grupy": [
+    {
+      "nazwa": "Facial revitalisation",
+      "promocje": [
+        {
+          "nazwa": "Vivace — microneedle radiofrequency, face",
+          "rabat": "",
+          "opis": "LED light therapy combined with microneedle fractioning — for lifting and anti-ageing treatments, post-acne marks, scars and stretch marks.",
+          "gratis": "+ free voucher for a body treatment***",
+          "cena_przed": "",
+          "cena_po": "1200"
+        },
+        {
+          "nazwa": "Intraceuticals Rejuvenate",
+          "rabat": "−10%",
+          "opis": "",
+          "gratis": "",
+          "cena_przed": "550",
+          "cena_po": "489"
+        },
+        {
+          "nazwa": "Zaffiro thermolifting — face and neck",
+          "rabat": "−15%",
+          "opis": "Firmer, more elastic skin and softer wrinkles.",
+          "gratis": "",
+          "cena_przed": "1100",
+          "cena_po": "929"
+        }
+      ]
+    },
+    {
+      "nazwa": "Shape your body",
+      "promocje": [
+        {
+          "nazwa": "Zaffiro thermolifting — hands",
+          "rabat": "−30%",
+          "opis": "",
+          "gratis": "",
+          "cena_przed": "500",
+          "cena_po": "349"
+        },
+        {
+          "nazwa": "Package of 10 × Icoone",
+          "rabat": "−25%",
+          "opis": "Reduces cellulite, lymphatic swelling, localised fat, loose skin and scars.",
+          "gratis": "",
+          "cena_przed": "2300",
+          "cena_po": "1725"
+        },
+        {
+          "nazwa": "4 × Maximus + 2 free treatments**",
+          "rabat": "2 free",
+          "opis": "Radiofrequency combined with dynamic muscle activation: fat reduction, lymphatic drainage and firmer skin.",
+          "gratis": "",
+          "cena_przed": "1950",
+          "cena_po": "1499"
+        },
+        {
+          "nazwa": "Carboxytherapy — small area",
+          "rabat": "",
+          "opis": "Abdomen, love handles, thighs (front, back, inner), buttocks, saddlebags, arms or hands.",
+          "gratis": "",
+          "cena_przed": "200",
+          "cena_po": "129"
+        }
+      ]
+    }
+  ],
+  "uwagi": [
+    "* Applies to one body area.",
+    "** Treatments must be done during the same visit.",
+    "*** Applies to: Sculptor, Maximus, Icoone, Eat Skin Shock, carboxytherapy, Biopress.",
+    "Promotions cannot be combined with other discounts and promotions currently running in the salon."
+  ],
+  "wezwanie": "Book a consultation and build a tailor-made package with your therapist!"
+}
