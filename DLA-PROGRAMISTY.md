@@ -54,5 +54,8 @@ Zdjęcia z panelu trafiają do `src/wp-content/uploads/cms/`.
 
 - `migracja.mjs`, `cenniki-na-pola.mjs` — jednorazowe migracje z HTML do danych (już wykonane).
 - `prefiks.mjs` — dopisuje prefiks podfolderu do adresów (używane przez `build:pages`).
+- `seo.mjs` — uruchamiany automatycznie po każdym budowaniu (`eleventy.after`): dopisuje `meta description`
+  stronom, które go nie mają (tekst spod nagłówka H1), i dodaje dopisek do powtarzających się tytułów (np. „Icoone (zabieg)”).
+  W poradach opisem jest pole „Krótki opis na liście porad”.
 - `porownaj.py` — porównuje zbudowaną stronę z wersją wzorcową.
 - `*-stara-wersja*` — kopie stron sprzed przebudowy (do porównań).

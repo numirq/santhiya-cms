@@ -1,3 +1,5 @@
+import { seo } from './narzedzia/seo.mjs';
+
 const POLSKA = 'Europe/Warsaw';
 
 function isoWarszawa(d) {
@@ -72,6 +74,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy('src/**/*.{html,css,jpg,jpeg,png,webp,gif,svg,ico,woff,woff2,txt,yml,pdf}');
   eleventyConfig.addPassthroughCopy('src/**/!(*.11tydata).js');
   eleventyConfig.addPassthroughCopy('src/_redirects');
+
+  eleventyConfig.on('eleventy.after', ({ directories }) => {
+    const r = seo(directories.output);
+    console.log(`[seo] opisy: ${r.opisy}, tytuły z dopiskiem: ${r.zmienioneTytuly}`);
+  });
 
   let md;
   eleventyConfig.amendLibrary('md', (lib) => { md = lib; });

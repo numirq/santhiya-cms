@@ -7,7 +7,8 @@
 <meta name='robots' content='max-image-preview:large' />
 <link rel="preload" href="/wp-content/themes/santhiya/assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/wp-content/themes/santhiya/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<title>{{ title }} &#8211; Santhiya</title>
+{% if excerpt %}<meta name="description" content="{{ excerpt | striptags | truncate(158) }}">
+{% endif %}<title>{{ title }} &#8211; Santhiya</title>
 <style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>

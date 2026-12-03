@@ -73,7 +73,7 @@ collections:
         name: excerpt
         widget: text
         required: false
-        hint: Możesz zostawić puste — wtedy pokaże się początek treści.
+        hint: Pokazuje się na liście porad i w Google pod tytułem. Możesz zostawić puste — wtedy pokaże się początek treści.
       - { label: Kadrowanie zdjęcia, name: image_position, widget: hidden }
 
   - name: promocje
