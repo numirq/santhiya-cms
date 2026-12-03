@@ -378,3 +378,4 @@ img { height: auto; }
 .subpages-cards .is-style-card,
 .subpages-cards .card-body { display: flex; flex-direction: column; align-items: flex-start; }
 .subpages-cards .card-more { color: var(--wp--preset--color--accent-strong); }
+.subpages-cards .card-meta { margin-top: 0; }
