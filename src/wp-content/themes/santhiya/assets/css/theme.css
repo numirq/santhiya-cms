@@ -192,7 +192,7 @@ img { height: auto; }
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.25rem, 3vw, 2.5rem); padding: 0; list-style: none; counter-reset: step; }
 .steps li { counter-increment: step; padding-top: 1.25rem; border-top: 1px solid var(--wp--preset--color--ink); color: var(--wp--preset--color--muted); }
 .steps li::before {
-	content: "0" counter(step); display: block; margin-bottom: .75rem;
+	content: counter(step); display: block; margin-bottom: .75rem;
 	font-family: var(--wp--preset--font-family--heading); font-size: 2.75rem; line-height: 1; color: var(--wp--preset--color--accent);
 }
 .steps strong { display: block; margin-bottom: .35rem; color: var(--wp--preset--color--ink); font-size: 1.125rem; }
