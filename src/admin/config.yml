@@ -1,10 +1,10 @@
-# Panel Santhiya (Decap CMS) — konfiguracja
-# Dokumentacja: https://decapcms.org/docs/configuration-options/
+# Panel Santhiya — konfiguracja (Sveltia CMS, format zgodny z Decap CMS)
+# Dokumentacja: https://github.com/sveltia/sveltia-cms  oraz  https://decapcms.org/docs/configuration-options/
 
 locale: pl
 
-# Gdzie panel zapisuje zmiany. Przed uruchomieniem na hostingu uzupełnij repozytorium GitHub
-# (patrz INSTRUKCJA.md, „Uruchomienie panelu na hostingu”).
+# Panel zapisuje zmiany jako commity w tym repozytorium GitHub; po każdym zapisie
+# akcja GitHub sama przebudowuje i publikuje stronę (ok. 1–2 min).
 backend:
   name: github
   repo: malfajt/santhiya-cms
@@ -16,12 +16,13 @@ backend:
     uploadMedia: 'Zdjęcie: {{path}}'
     deleteMedia: 'Usunięto zdjęcie: {{path}}'
 
-# Praca lokalna (bez GitHuba): `npm run cms` + `npm start`, potem http://localhost:8080/admin/
+# Praca lokalna: `npm start`, potem http://localhost:8080/admin/ → „Pracuj z lokalnym repozytorium” (Chrome/Edge).
 local_backend: true
 
-site_url: https://santhiya.pl
-display_url: https://santhiya.pl
-logo_url: /wp-content/themes/santhiya/assets/images/logo.png
+# Adres strony (link „Zobacz stronę” w panelu). Po przejściu na domenę zmień na https://santhiya.pl
+site_url: https://malfajt.github.io/santhiya-cms/
+display_url: https://malfajt.github.io/santhiya-cms/
+logo_url: ../wp-content/themes/santhiya/assets/images/logo.png
 
 media_folder: src/wp-content/uploads/cms
 public_folder: /wp-content/uploads/cms

@@ -11,18 +11,33 @@ Strona jest statyczna (szybka, bezpieczna, tani hosting), a treści, które się
 
 ---
 
+## Panel online (najprościej)
+
+Wejdź na **https://malfajt.github.io/santhiya-cms/admin/** i kliknij **„Zaloguj się za pomocą tokenu dostępu”**.
+
+Token tworzy się raz (na każdą osobę edytującą):
+1. GitHub → zdjęcie profilu → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+2. Nazwa: `Panel Santhiya`, ważność: np. 1 rok.
+3. **Repository access → Only select repositories → `malfajt/santhiya-cms`**.
+4. **Permissions → Repository permissions → Contents: Read and write** (resztę zostaw).
+5. **Generate token**, skopiuj go i wklej w panelu. Przeglądarka go zapamięta — nie wysyłaj go nikomu.
+
+Każdy zapis w panelu to zmiana w repozytorium; po ok. 1–2 min strona testowa sama się przebuduje (postęp: zakładka **Actions**).
+Osoba z innym kontem GitHub potrzebuje dostępu do repozytorium (Settings → Collaborators) i własnego tokenu.
+
+---
+
 ## 1. Praca na własnym komputerze
 
-Wymagany Node.js (jest już zainstalowany).
+Wymagany Node.js (jest już zainstalowany) i przeglądarka **Chrome albo Edge**.
 
-**Najprościej:** kliknij dwukrotnie **`Uruchom panel.cmd`**. Otworzą się dwa okna (nie zamykaj ich), a po chwili panel w przeglądarce: <http://localhost:8080/admin/>.
-Kliknij **Zaloguj się** — lokalnie bez hasła, zmiany zapisują się od razu do plików w `src/`.
-Podgląd strony: <http://localhost:8080/>.
+**Najprościej:** kliknij dwukrotnie **`Uruchom panel.cmd`**. Otworzy się okno podglądu (nie zamykaj go), a po chwili panel: <http://localhost:8080/admin/>.
+Kliknij **„Pracuj z lokalnym repozytorium”** i wskaż folder `santhiya-cms` — zmiany zapisują się od razu do plików w `src/`,
+a podgląd strony (<http://localhost:8080/>) odświeża się sam. Lokalne zmiany wyślij potem na GitHub (`git add -A`, `git commit -m "…"`, `git push`).
 
 Ręcznie (PowerShell, w folderze projektu):
 
 ```powershell
-npm run cms     # serwer zapisu dla panelu (port 8081)
 npm start       # podgląd strony na http://localhost:8080 (odświeża się po każdej zmianie)
 npm run build   # gotowa strona do wgrania -> folder _site/
 ```
@@ -30,7 +45,7 @@ npm run build   # gotowa strona do wgrania -> folder _site/
 > Jeśli nowo dodana porada nie pojawi się od razu w podglądzie, zamknij okno „podgląd strony” i uruchom je ponownie. Na hostingu strona i tak buduje się zawsze od zera.
 
 ### Jak używać panelu
-- **Nowa porada:** Porady eksperta → „+ poradę”. Tytuł, data, zdjęcie (przeciągnij plik), treść → **Opublikuj → Opublikuj teraz**.
+- **Nowa porada:** Porady eksperta → „Nowa”. Tytuł, data, zdjęcie (przeciągnij plik), treść → **Zapisz**.
   Adres powstaje z tytułu (bez polskich znaków). Zajawka jest opcjonalna — pusta = początek treści.
 - **Zmiana ceny:** Cenniki → wybierz cennik → rozwiń sekcję → rozwiń „Tabela cen” → popraw wiersz, np. `Manicure klasyczny | 60`.
   Kolumny rozdziela znak `|`. Wiersz z mniejszą liczbą komórek niż kolumn rozciąga ostatnią komórkę (np. `Upięcia | od 100`).
@@ -46,8 +61,8 @@ postęp w zakładce **Actions** repozytorium).
 
 - Strona działa tam w podfolderze `/santhiya-cms/`, dlatego akcja używa `npm run build:pages`, które dopisuje ten prefiks do adresów.
   Po przejściu na własną domenę (santhiya.pl) zmień w pliku akcji na `npm run build`.
-- Panel `/admin` na GitHub Pages **nie loguje się** (GitHub Pages nie ma serwisu logowania). Panel testuj lokalnie
-  (punkt 1) i wysyłaj zmiany na GitHub — strona testowa zaktualizuje się sama.
+- Panel działa pod **/santhiya-cms/admin/** (logowanie tokenem — patrz „Panel online”). Przycisk „Zaloguj się przez GitHub”
+  wymagałby osobnego serwisu logowania, więc na GitHub Pages używaj tokenu.
 - Link kanoniczny (`canonical`) wskazuje na santhiya.pl, więc Google nie potraktuje wersji testowej jako osobnej strony.
 
 ---

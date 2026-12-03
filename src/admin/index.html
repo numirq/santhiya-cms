@@ -5,13 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
   <title>Panel Santhiya</title>
-  <link href="/admin/config.yml" type="text/yaml" rel="cms-config-url" />
+  <link href="/admin/config.yml" type="application/yaml" rel="cms-config-url" />
 </head>
 <body>
-  <script src="https://unpkg.com/decap-cms@3.18.0/dist/decap-cms.js"></script>
-  <script>
-    // podgląd wpisów w stylach strony
-    CMS.registerPreviewStyle('/wp-content/themes/santhiya/assets/css/theme.css');
-  </script>
+  <!-- Panel: Sveltia CMS (zgodny z konfiguracją Decap CMS, polski interfejs).
+       Logowanie online: „Zaloguj się za pomocą tokenu dostępu” (token GitHub z prawem zapisu do repozytorium).
+       Lokalnie (Chrome/Edge): „Pracuj z lokalnym repozytorium” i wskaż folder projektu. -->
+  <script src="https://unpkg.com/@sveltia/cms@0.269.2/dist/sveltia-cms.js"></script>
 </body>
 </html>
