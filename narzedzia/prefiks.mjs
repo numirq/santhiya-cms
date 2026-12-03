@@ -1,7 +1,3 @@
-// Dopisuje prefiks do adresów od korzenia ("/cennik/" -> "/santhiya-cms/cennik/") w zbudowanej stronie (_site).
-// Potrzebne, gdy strona działa w podfolderze, np. GitHub Pages: https://malfajt.github.io/santhiya-cms/
-// Użycie: node narzedzia/prefiks.mjs /santhiya-cms
-// Na własnej domenie (santhiya.pl) NIE uruchamiaj — wtedy wystarczy `npm run build`.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -13,7 +9,7 @@ const fix = (u) => (u.startsWith('/') && !u.startsWith('//') && !u.startsWith(PR
 const ATTR = /(\s(?:href|src|action|poster|data-src)=)(["'])(\/[^"']*)\2/g;
 const SRCSET = /(\ssrcset=)(["'])([^"']*)\2/g;
 const CSSURL = /(?<![A-Za-z0-9_$.])(url\(\s*)(["']?)(\/[^"')]*)\2(\s*\))/g;
-const WPSTR = /(["'])(\/wp-(?:content|includes)\/[^"']*)\1/g;      // np. importmap modułów
+const WPSTR = /(["'])(\/wp-(?:content|includes)\/[^"']*)\1/g;
 
 let pliki = 0;
 for (const f of fs.readdirSync(OUT, { recursive: true })) {

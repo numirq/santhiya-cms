@@ -1,6 +1,3 @@
-// Jednorazowo: zamienia tabele cen z formatu "Nazwa | 60" na osobne pola (Zabieg, Cena, Cena 2, Cena 3),
-// a znaczniki HTML w komórkach (<strong>, <em>, <br>) na zwykłe pogrubienie/kursywę.
-// Uruchomienie: node narzedzia/cenniki-na-pola.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 import markdownIt from 'markdown-it';
@@ -19,7 +16,7 @@ function komorka(html) {
     .replace(/<em>\s*([\s\S]*?)\s*<\/em>/g, '*$1*')
     .replace(/\s+/g, ' ').trim();
   const out = md.renderInline(conv);
-  // akceptuj tylko, jeśli tekst i pogrubienia wyglądają tak samo jak w oryginale
+
   if (txt(out) === txt(html.replace(/<br\s*\/?>/g, ' ')) && boldTxt(out) === boldTxt(html) && !/<[a-z]/i.test(conv)) {
     zmienione++;
     return conv;

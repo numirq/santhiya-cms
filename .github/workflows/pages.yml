@@ -1,5 +1,3 @@
-# Buduje stronę (Eleventy) i publikuje ją na GitHub Pages przy każdej zmianie na gałęzi main
-# (także po zapisie w panelu /admin). Adres testowy: https://malfajt.github.io/santhiya-cms/
 name: Publikacja na GitHub Pages
 
 on:

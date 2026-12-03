@@ -1,4 +1,3 @@
-"""Porównuje stronę zbudowaną przez Eleventy (_site) z wersją wzorcową (santhiya-hosting/public)."""
 import html, os, re, sys
 
 sys.stdout.reconfigure(encoding='utf-8')
@@ -6,10 +5,8 @@ NEW = os.path.abspath(sys.argv[1])
 REF = os.path.abspath(sys.argv[2])
 problems = []
 
-
 def rd(base, rel):
     return open(os.path.join(base, rel), encoding='utf-8').read()
-
 
 def text(s):
     s = re.sub(r'<(script|style)[\s\S]*?</\1>', ' ', s)
@@ -18,20 +15,16 @@ def text(s):
     s = s.replace('\\-', '-')
     return re.sub(r'\s+', ' ', s).strip()
 
-
 def main(s):
     return s[s.find('<main'):s.find('</main>') + 7]
-
 
 def head_info(s):
     return (re.search(r'<title>(.*?)</title>', s).group(1),
             (re.search(r'<link rel="canonical" href="([^"]+)"', s) or [None, None])[1],
             sorted(set(re.findall(r'<style id="([^"]+)"', s))))
 
-
 def tags(s, names=('p', 'li', 'h2', 'h3', 'h4', 'img', 'strong', 'em', 'table', 'tr', 'td', 'th', 'figure', 'hr', 'ul', 'a')):
     return {n: len(re.findall(rf'<{n}\b', s)) for n in names}
-
 
 def cmp(rel, what='main'):
     a, b = rd(NEW, rel), rd(REF, rel)
@@ -52,7 +45,7 @@ def cmp(rel, what='main'):
     if ia != ib: problems.append((rel, 'zdjęcia', ib, ia))
     la = re.findall(r'href="([^"]+)"', ma); lb = re.findall(r'href="([^"]+)"', mb)
     if la != lb: problems.append((rel, 'linki', [x for x in lb if x not in la][:5], [x for x in la if x not in lb][:5]))
-    # poza <main> strony powinny być takie same (pomijając zaciemniony e-mail i kolejność stylów)
+
     def outside(s):
         s = s[:s.find('<main')] + s[s.find('</main>'):]
         s = re.sub(r'<style id="[^"]+">[\s\S]*?</style>\n?', '', s)
@@ -63,7 +56,6 @@ def cmp(rel, what='main'):
         oa, ob = outside(a), outside(b)
         i = next((k for k in range(min(len(oa), len(ob))) if oa[k] != ob[k]), 0)
         problems.append((rel, 'poza main', ob[max(0, i - 80):i + 80], oa[max(0, i - 80):i + 80]))
-
 
 pages = []
 for dp, dn, fns in os.walk(os.path.join(REF, 'porady')):
@@ -78,7 +70,6 @@ for p in pages:
         problems.append((p, 'BRAK STRONY')); continue
     cmp(p)
 
-# pozostałe pliki: identyczne?
 same = diff = 0
 for dp, dn, fns in os.walk(REF):
     for f in fns:

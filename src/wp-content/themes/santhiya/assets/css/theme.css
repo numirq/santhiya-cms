@@ -1,4 +1,3 @@
-/* Santhiya — style uzupełniające theme.json */
 
 :root {
 	--s-radius: 18px;
@@ -13,14 +12,10 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 img { height: auto; }
 ::selection { background: var(--wp--preset--color--blush); }
 
-/* ---------- Skip link (WP prints .skip-link) ---------- */
 .skip-link.screen-reader-text:focus { z-index: 1000; }
 
-/* ---------- Header ---------- */
 .site-header-part { position: sticky; top: 0; z-index: 50; }
 .admin-bar .site-header-part { top: var(--wp-admin--admin-bar--height, 32px); }
-/* Blur lives on a pseudo-element: backdrop-filter on .site-header itself would
-   become the containing block for the fixed mobile menu overlay. */
 .site-header { position: relative; border-bottom: 1px solid var(--wp--preset--color--line); }
 .site-header::before {
 	content: ""; position: absolute; inset: 0; z-index: -1;
@@ -38,7 +33,6 @@ img { height: auto; }
 .site-nav .wp-block-navigation-item__content[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--wp--preset--color--accent); }
 .site-header__cta .wp-block-button__link { padding: .7rem 1.25rem; white-space: nowrap; }
 
-/* Hamburger below 1024px instead of core's 600px */
 .site-nav .wp-block-navigation__responsive-container-open,
 .site-nav .wp-block-navigation__responsive-container-close {
 	width: 44px; height: 44px; justify-content: center; align-items: center; border-radius: var(--s-radius-sm);
@@ -67,7 +61,6 @@ img { height: auto; }
 	.wp-block-buttons.site-header__cta { display: none; }
 }
 
-/* ---------- Typography helpers ---------- */
 .eyebrow,
 .eyebrow a,
 .wp-block-post-terms.eyebrow a {
@@ -82,7 +75,6 @@ img { height: auto; }
 .page-intro { margin-bottom: var(--wp--preset--spacing--50); }
 .page-intro h1 { margin-block: .35em .25em; }
 
-/* ---------- Buttons ---------- */
 .wp-block-button.is-style-outline > .wp-block-button__link {
 	border: 1.5px solid currentColor; color: var(--wp--preset--color--ink); background: transparent;
 	padding: calc(.8rem - 1.5px) calc(1.5rem - 1.5px);
@@ -90,13 +82,11 @@ img { height: auto; }
 .wp-block-button.is-style-outline > .wp-block-button__link:hover { background: var(--wp--preset--color--ink); color: var(--wp--preset--color--base); }
 .wp-block-button__link { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; transition: background-color .2s, color .2s; }
 
-/* ---------- Sections ---------- */
 .section { padding-block: var(--wp--preset--spacing--60); }
 .section-head { margin-bottom: var(--wp--preset--spacing--40); }
 .section-head h2 { margin: 0; }
 .section-head__link { margin: 0; font-weight: 600; }
 
-/* ---------- Home hero ---------- */
 .home-hero { padding-block: clamp(2rem, 6vw, 5rem) clamp(2.5rem, 6vw, 4.5rem); }
 .home-hero__title { margin-block: .4em .35em; font-size: clamp(2.5rem, 5.2vw, 4.25rem); line-height: 1.04; letter-spacing: -.02em; }
 .home-hero__buttons { margin-top: 2rem; }
@@ -107,7 +97,6 @@ img { height: auto; }
 .treatment-hero__image img { border-radius: var(--s-radius); width: 100%; }
 .home-hero__image img { aspect-ratio: 4 / 4.4; object-fit: cover; object-position: 30% center; }
 
-/* ---------- Benefits (konsultacja, rabat, parking, niania) ---------- */
 .usp { padding-block: 0 var(--wp--preset--spacing--50); }
 .usp-grid { display: grid; grid-template-columns: 1.25fr repeat(3, 1fr); gap: clamp(.75rem, 1.6vw, 1.25rem); }
 .usp-card {
@@ -146,7 +135,6 @@ img { height: auto; }
 	.usp-title.wp-block-heading { font-size: 1.0625rem; }
 }
 
-/* ---------- Area cards ---------- */
 .area-cards { gap: clamp(1.25rem, 3vw, 2rem); }
 .area-card { position: relative; }
 .area-card figure { margin: 0 0 1rem; }
@@ -162,7 +150,6 @@ img { height: auto; }
 .area-card:focus-within { outline: 2px solid var(--wp--preset--color--accent-strong); outline-offset: 6px; border-radius: var(--s-radius); }
 .area-card h3 a:focus-visible { outline: none; }
 
-/* ---------- Generic cards (query loops) ---------- */
 .is-style-card {
 	position: relative; height: 100%; gap: 0; overflow: hidden;
 	background: var(--wp--preset--color--base); border: 1px solid var(--wp--preset--color--line); border-radius: var(--s-radius);
@@ -188,7 +175,6 @@ img { height: auto; }
 .card-more { margin-top: auto; font-weight: 600; font-size: .9375rem; }
 .wp-block-query-pagination { margin-top: var(--wp--preset--spacing--50); }
 
-/* ---------- Steps ---------- */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.25rem, 3vw, 2.5rem); padding: 0; list-style: none; counter-reset: step; }
 .steps li { counter-increment: step; padding-top: 1.25rem; border-top: 1px solid var(--wp--preset--color--ink); color: var(--wp--preset--color--muted); }
 .steps li::before {
@@ -198,7 +184,6 @@ img { height: auto; }
 .steps strong { display: block; margin-bottom: .35rem; color: var(--wp--preset--color--ink); font-size: 1.125rem; }
 @media (max-width: 781px) { .steps { grid-template-columns: 1fr; } }
 
-/* ---------- Visit ---------- */
 .visit__image img { aspect-ratio: 4 / 3; object-fit: cover; }
 .visit__muted { color: var(--wp--preset--color--muted); }
 .santhiya-hours { display: grid; gap: .35rem; margin: 1.25rem 0 1.75rem; max-width: 26rem; }
@@ -206,7 +191,6 @@ img { height: auto; }
 .santhiya-hours dt { font-weight: 600; }
 .santhiya-hours dd { margin: 0; font-variant-numeric: tabular-nums; }
 
-/* ---------- Treatment page ---------- */
 .treatment-hero { margin-bottom: var(--wp--preset--spacing--60) !important; }
 .treatment-hero h1 { margin-block: .3em .3em; }
 .treatment-hero__image img { aspect-ratio: 4 / 5; object-fit: cover; }
@@ -224,7 +208,6 @@ img { height: auto; }
 .entry-content .wp-block-details summary { cursor: pointer; font-weight: 600; font-size: 1.0625rem; }
 .entry-content .wp-block-details[open] summary { margin-bottom: .5rem; }
 
-/* ---------- Price list (core/table, style "Cennik") ---------- */
 .wp-block-table.is-style-price-list { margin-block: 1rem 2rem; overflow-x: auto; }
 .wp-block-table.is-style-price-list table { width: 100%; border-collapse: collapse; table-layout: auto; font-variant-numeric: tabular-nums; }
 .wp-block-table.is-style-price-list :where(td, th) { padding: .8rem .25rem; border: 0; border-bottom: 1px solid var(--wp--preset--color--line); vertical-align: top; text-align: left; }
@@ -243,7 +226,6 @@ img { height: auto; }
 .price-section > p { color: var(--wp--preset--color--muted); }
 .price-section h3 { margin-top: 1.75rem; margin-bottom: 0; font-family: var(--wp--preset--font-family--body); font-size: 1rem; font-weight: 700; }
 
-/* Chip navigation for pricing categories */
 .chip-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 var(--wp--preset--spacing--40); padding: 0; list-style: none; }
 .chip-nav li { margin: 0; }
 .chip-nav a {
@@ -257,7 +239,6 @@ img { height: auto; }
 	.chip-nav.is-scroll a { white-space: nowrap; }
 }
 
-/* Pricing index cards */
 .price-index { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; padding: 0; list-style: none; }
 .price-index li { margin: 0; }
 .price-index a {
@@ -269,22 +250,18 @@ img { height: auto; }
 .price-index a::after { content: "→"; color: var(--wp--preset--color--accent-strong); }
 .price-index a:hover { border-color: var(--wp--preset--color--accent-strong); background: var(--wp--preset--color--blush); }
 
-/* Notes / callouts */
 .note {
 	padding: 1rem 1.25rem; border: 1px solid #F6CFE0; border-radius: var(--s-radius-sm);
 	background: var(--wp--preset--color--blush); font-size: .9375rem;
 }
 
-/* ---------- Contact page ---------- */
 .contact-grid { gap: var(--wp--preset--spacing--50); }
 .contact-grid h2 { font-size: 1.375rem; margin-bottom: .5rem; }
 .contact-big a { font-family: var(--wp--preset--font-family--heading); font-size: clamp(1.75rem, 3vw, 2.25rem); text-decoration: none; color: var(--wp--preset--color--ink); }
 
-/* ---------- Consult CTA ---------- */
 .consult-cta h2 { margin-top: 0; }
 .consult-cta p { color: var(--wp--preset--color--muted); }
 
-/* ---------- Footer ---------- */
 .site-footer { margin-top: 0; font-size: .9375rem; }
 .site-footer a { color: var(--wp--preset--color--base); text-decoration-color: rgb(255 255 255 / .35); text-underline-offset: .2em; }
 .site-footer a:hover { color: #ff8fbd; }
@@ -299,7 +276,6 @@ img { height: auto; }
 .site-footer__legal { margin-top: var(--wp--preset--spacing--50); padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .14); color: rgb(255 255 255 / .6); }
 .site-footer .wp-block-heading { color: rgb(255 255 255 / .6); }
 
-/* ---------- Mobile booking bar ---------- */
 .wp-block-group.mobile-booking { display: none; }
 @media (max-width: 781px) {
 	.wp-block-group.mobile-booking {
@@ -314,14 +290,12 @@ img { height: auto; }
 	.wp-block-buttons.site-header__cta { display: none; }
 }
 
-/* ---------- Motion ---------- */
 @media (prefers-reduced-motion: reduce) {
 	*, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 
 .site-footer .santhiya-hours dd { white-space: nowrap; }
 
-/* ---------- Language switch ---------- */
 .lang-switch { margin: 0; }
 .lang-switch a {
 	display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px;
@@ -329,15 +303,12 @@ img { height: auto; }
 }
 .lang-switch a:hover { color: var(--wp--preset--color--accent-strong); }
 
-/* ---------- Cards without a photo: keep the grid even ---------- */
 .is-style-card:not(:has(.wp-block-post-featured-image)) .card-body { border-top: 4px solid var(--wp--preset--color--blush); }
 
-/* ---------- Longer area / archive texts under the card grid ---------- */
 .area-story-wrap { margin-top: var(--wp--preset--spacing--60); padding-top: var(--wp--preset--spacing--50); border-top: 1px solid var(--wp--preset--color--line); }
 .area-story > :first-child { margin-top: 0; }
 .area-story img { border-radius: var(--s-radius-sm); }
 
-/* ---------- Imported content ---------- */
 .entry-content .wp-block-image img { border-radius: var(--s-radius-sm); }
 .entry-content .wp-block-image { margin-block: 1.5rem; }
 .entry-content .wp-block-gallery { gap: .75rem; }
@@ -346,7 +317,6 @@ img { height: auto; }
 .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: var(--s-radius-sm); }
 .wp-block-table.is-style-price-list td[colspan] { text-align: right; }
 
-/* ---------- Social icons in the header ---------- */
 .header-social.wp-block-social-links { gap: 0; margin: 0; }
 .header-social .wp-social-link { color: var(--wp--preset--color--ink); }
 .header-social .wp-social-link a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 44px; padding: 0; }
@@ -356,7 +326,6 @@ img { height: auto; }
 	.site-header__nav .site-nav { order: 3; }
 }
 
-/* ---------- Porada miesiąca ---------- */
 .advice-feature {
 	display: grid; grid-template-columns: 5fr 7fr; align-items: stretch; gap: 0; overflow: hidden;
 	background: var(--wp--preset--color--base); border: 1px solid var(--wp--preset--color--line); border-radius: var(--s-radius);
@@ -390,7 +359,6 @@ img { height: auto; }
 	.advice-feature__image img { aspect-ratio: 16 / 10; }
 }
 
-/* ---------- Child pages ([podstrony]) ---------- */
 .subpages { margin-top: var(--wp--preset--spacing--50); }
 .subpages__title { margin-bottom: 1rem; font-size: var(--wp--preset--font-size--x-large); }
 .subpages__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }

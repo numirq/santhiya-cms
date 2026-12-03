@@ -1,8 +1,3 @@
-// Konfiguracja generatora strony Santhiya (Eleventy 3).
-// src/            – źródła: statyczne strony HTML (kopiowane bez zmian) + szablony .njk + porady .md
-// src/_data/      – dane: cenniki (JSON), adres strony
-// _site/          – gotowa strona do wgrania na hosting (powstaje po `npm run build`)
-
 const POLSKA = 'Europe/Warsaw';
 
 function isoWarszawa(d) {
@@ -17,7 +12,6 @@ function isoWarszawa(d) {
 const dataPL = (d) => new Intl.DateTimeFormat('pl-PL', { timeZone: POLSKA, day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(d));
 const miesiacPL = (d) => new Intl.DateTimeFormat('pl-PL', { timeZone: POLSKA, month: 'long', year: 'numeric' }).format(new Date(d));
 
-// klasy WordPressa, od których zależą style motywu
 function wpBloki(html) {
   return String(html)
     .replace(/<li>\s*<p>([\s\S]*?)<\/p>\s*<\/li>/g, (m, inner) => (inner.includes('<p>') ? m : `<li>${inner}</li>`))
@@ -35,8 +29,6 @@ function zajawka(p) {
   return words.length > 25 ? words.slice(0, 25).join(' ') + '…' : txt;
 }
 
-// tabela cen z panelu: nagłówek 1. kolumny + nagłówki kolumn z cenami; wiersz = { nazwa, cena, cena_2, cena_3 }.
-// Wiersz z mniejszą liczbą cen niż kolumn -> ostatnia komórka rozciąga się na resztę (np. „Upięcia | od 100”).
 function tabelaCen(b, md) {
   const inl = (s) => md.renderInline(String(s ?? '').trim());
   const kol = [b.kolumna_nazwa || 'Zabieg', ...((b.kolumny_cen && b.kolumny_cen.length) ? b.kolumny_cen : ['Cena'])];
@@ -51,14 +43,12 @@ function tabelaCen(b, md) {
   return `<figure class="wp-block-table is-style-price-list"><table><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></figure>`;
 }
 
-// identyfikator sekcji z nazwy (do menu skrótów), gdy w danych go nie ma
 const slugify = (s) => String(s || '').toLowerCase()
   .replace(/ą/g, 'a').replace(/ć/g, 'c').replace(/ę/g, 'e').replace(/ł/g, 'l').replace(/ń/g, 'n')
   .replace(/ó/g, 'o').replace(/ś/g, 's').replace(/[źż]/g, 'z')
   .normalize('NFD').replace(/[̀-ͯ]/g, '')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'sekcja';
 
-// stronicowanie w stylu WordPressa (end_size 1, mid_size 2)
 function stronicowanie(pg) {
   const total = pg.pages.length;
   if (total < 2) return '';
@@ -78,9 +68,10 @@ ${next}</nav>`;
 }
 
 export default function (eleventyConfig) {
-  // wszystko poza szablonami kopiujemy 1:1
-  eleventyConfig.addPassthroughCopy('src/**/*.{html,css,js,jpg,jpeg,png,webp,gif,svg,ico,woff,woff2,txt,yml,pdf}');
-  eleventyConfig.addPassthroughCopy('src/_redirects');   // przekierowania ze starego santhiya.pl (Netlify / Cloudflare Pages)
+
+  eleventyConfig.addPassthroughCopy('src/**/*.{html,css,jpg,jpeg,png,webp,gif,svg,ico,woff,woff2,txt,yml,pdf}');
+  eleventyConfig.addPassthroughCopy('src/**/!(*.11tydata).js');
+  eleventyConfig.addPassthroughCopy('src/_redirects');
 
   let md;
   eleventyConfig.amendLibrary('md', (lib) => { md = lib; });
@@ -94,12 +85,12 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter('stronicowanie', stronicowanie);
   eleventyConfig.addFilter('mdInline', (s) => md.renderInline(String(s || '')));
   eleventyConfig.addFilter('slugify', slugify);
-  // cena z panelu: „1200” -> „1200 zł”; jeśli ktoś wpisze „zł” sam, nie dublujemy
+
   eleventyConfig.addFilter('cena', (s) => {
     const t = String(s ?? '').trim().replace(/\s*zł\.?$/i, '');
     return t ? `${t} zł` : '';
   });
-  // tekst z edytora (może mieć kilka akapitów/list) -> HTML z klasami motywu; klasa „note” = mniejszy tekst uwagi
+
   eleventyConfig.addFilter('mdBlok', (s, note) => {
     const html = wpBloki(md.render(String(s || '')));
     return note ? html.replace(/<p class="wp-block-paragraph">/g, '<p class="note wp-block-paragraph">') : html;
@@ -108,7 +99,7 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addCollection('porady', (api) =>
     api.getFilteredByGlob('src/porady/wpisy/*.md').sort((a, b) => b.date - a.date));
-  // pakiety zabiegowe: w kolejności z pola „kolejnosc”, potem alfabetycznie
+
   eleventyConfig.addCollection('pakiety', (api) =>
     api.getFilteredByGlob('src/pakiety-zabiegowe/wpisy/*.md').sort((a, b) =>
       (Number(a.data.kolejnosc) || 99) - (Number(b.data.kolejnosc) || 99) || String(a.data.title).localeCompare(String(b.data.title), 'pl')));

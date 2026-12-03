@@ -1,5 +1,3 @@
-// Jednorazowa migracja: statyczny HTML (src/) -> dane (Markdown/JSON) + szablony Eleventy.
-// Uruchomienie: node narzedzia/migracja.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 import TurndownService from 'turndown';
@@ -8,21 +6,20 @@ const SRC = path.resolve('src');
 const rd = (p) => fs.readFileSync(path.join(SRC, p), 'utf8');
 const wr = (p, s) => { fs.mkdirSync(path.dirname(path.join(SRC, p)), { recursive: true }); fs.writeFileSync(path.join(SRC, p), s, 'utf8'); };
 
-// ---------- pomocnicze ----------
 const ENT = { amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', hellip: '…', ndash: '–', mdash: '—' };
 const decode = (s) => s
   .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
   .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
   .replace(/&([a-z]+);/gi, (m, n) => ENT[n] ?? m);
 const strip = (s) => decode(s.replace(/<[^>]+>/g, '')).trim();
-const yaml = (v) => JSON.stringify(v);                    // JSON-owy string jest poprawnym YAML-em
+const yaml = (v) => JSON.stringify(v);
 function must(re, s, what) { const m = s.match(re); if (!m) throw new Error('Nie znaleziono: ' + what); return m; }
 
 const splitPage = (html) => {
   const a = html.indexOf('<main'), b = html.indexOf('</main>') + 7;
   return { pre: html.slice(0, a), main: html.slice(a, b), post: html.slice(b) };
 };
-// style w <head>: bloki <style id="…-inline-css"> oraz arkusze <link rel='stylesheet' id='…'>
+
 const styleBlocks = (html) => {
   const head = html.slice(0, html.indexOf('</head>'));
   return [
@@ -51,7 +48,7 @@ td.addRule('figura', {
   filter: (n) => n.nodeName === 'FIGURE' && /wp-block-image/.test(n.getAttribute('class') || ''),
   replacement: (_, n) => { const img = n.querySelector('img'); return img ? `\n\n![${img.getAttribute('alt') || ''}](${img.getAttribute('src')})\n\n` : ''; },
 });
-// pogrubienie/kursywa: gdy Markdown by się „nie domknął” (np. **Icoone.**Zabiegi), zostaw znacznik HTML
+
 for (const [name, tags, mark, tag] of [['mocne', ['strong', 'b'], '**', 'strong'], ['kursywa', ['em', 'i'], '*', 'em']]) {
   td.addRule(name, {
     filter: tags,
@@ -69,16 +66,15 @@ for (const [name, tags, mark, tag] of [['mocne', ['strong', 'b'], '**', 'strong'
   });
 }
 
-// porządkuje pocięte formatowanie z WordPressa, żeby dało się je zapisać w Markdown
 function porzadkuj(html) {
   let prev;
   let h = html.replace(/&nbsp;| /g, ' ');
   do {
     prev = h;
-    h = h.replace(/<(strong|em|b|i)>(<\1>)([\s\S]*?)<\/\1><\/\1>/g, '<$1>$3</$1>');                 // <em><em>x</em></em>
-    h = h.replace(/<\/(strong|em|b|i)><\1>/g, '');                                                      // </strong><strong>
-    h = h.replace(/<(strong|em|b|i)>([\s.,;:!?…–—\-()"„”'*]*)<\/\1>/g, '$2');                         // <strong>,</strong>
-    h = h.replace(/<(strong|em|b|i)>(\s+)/g, '$2<$1>');                                                // <strong> x -> spacja na zewnątrz
+    h = h.replace(/<(strong|em|b|i)>(<\1>)([\s\S]*?)<\/\1><\/\1>/g, '<$1>$3</$1>');
+    h = h.replace(/<\/(strong|em|b|i)><\1>/g, '');
+    h = h.replace(/<(strong|em|b|i)>([\s.,;:!?…–—\-()"„”'*]*)<\/\1>/g, '$2');
+    h = h.replace(/<(strong|em|b|i)>(\s+)/g, '$2<$1>');
     h = h.replace(/(\s+)<\/(strong|em|b|i)>/g, '</$2>$1');
     h = h.replace(/<(strong|em|b|i)>(<br\s*\/?>)/g, '$2<$1>');
     h = h.replace(/(<br\s*\/?>)<\/(strong|em|b|i)>/g, '</$2>$1');
@@ -87,16 +83,14 @@ function porzadkuj(html) {
   return h;
 }
 
-// ---------- PORADY ----------
 const pDir = path.join(SRC, 'porady');
 const slugs = fs.readdirSync(pDir).filter((d) => d !== 'page' && fs.existsSync(path.join(pDir, d, 'index.html')));
 
-// zajawki z list
 const excerpts = {};
 for (const f of ['porady/index.html', ...fs.readdirSync(path.join(pDir, 'page')).map((n) => `porady/page/${n}/index.html`)]) {
   const h = rd(f);
   for (const m of h.matchAll(/<h2 class="wp-block-post-title[^"]*"><a href="\/porady\/([^/]+)\/"[\s\S]*?<p class="wp-block-post-excerpt__excerpt">([\s\S]*?)<\/p>/g)) {
-    excerpts[m[1]] = strip(m[2]).replace(/\s+/g, ' ').trim();   // z „…” na końcu, jeśli było skrócone
+    excerpts[m[1]] = strip(m[2]).replace(/\s+/g, ' ').trim();
   }
 }
 
@@ -126,7 +120,6 @@ for (const s of slugs) {
 }
 console.log('porady:', slugs.length, ' bez zajawki:', slugs.filter((s) => !excerpts[s]));
 
-// szablon wpisu
 {
   const sample = rd('porady/tradzik-jak-sobie-z-nim-radzic/index.html');
   const { pre, main, post } = splitPage(sample);
@@ -149,7 +142,6 @@ console.log('porady:', slugs.length, ' bez zajawki:', slugs.filter((s) => !excer
   wr('_includes/porada.njk', head + mainTpl + post);
 }
 
-// karta porady (lista)
 wr('_includes/karta-porady.njk', `<li class="wp-block-post post type-post status-publish format-standard{% if p.data.image %} has-post-thumbnail{% endif %} hentry category-porady-eksperta">
 
 <div class="wp-block-group is-style-card is-vertical is-layout-flex wp-container-core-group-is-layout-849dc51f wp-block-group-is-layout-flex">
@@ -165,7 +157,6 @@ wr('_includes/karta-porady.njk', `<li class="wp-block-post post type-post status
 
 </li>`);
 
-// szablon listy porad (z podziałem na strony)
 {
   const sample = rd('porady/page/5/index.html');
   const first = rd('porady/index.html');
@@ -193,7 +184,6 @@ eleventyExcludeFromCollections: true
   wr('porady/index.njk', front + head + tpl + post);
 }
 
-// strona główna
 {
   const h = rd('index.html');
   const s = h.indexOf('<div class="wp-block-query alignwide advice-feature-query');
@@ -218,9 +208,7 @@ eleventyExcludeFromCollections: true
 </li></ul>
 </div>
 
-
 <p class="alignwide advice-earlier__label wp-block-paragraph">Wcześniejsze porady</p>
-
 
 <div class="wp-block-query alignwide advice-earlier is-layout-flow wp-block-query-is-layout-flow">
 <ul class="columns-3 has-native-responsive-grid wp-block-post-template is-layout-grid wp-container-core-post-template-is-layout-bff16afb wp-block-post-template-is-layout-grid">{% for p in collections.porady.slice(1, 4) %}<li class="wp-block-post post type-post status-publish format-standard hentry category-porady-eksperta">
@@ -236,7 +224,6 @@ eleventyExcludeFromCollections: true
   wr('index.njk', front + h.slice(0, s) + block + h.slice(e));
 }
 
-// ---------- CENNIKI ----------
 const CENNIKI = ['makijaz', 'fryzjer', 'depilacja-woskiem', 'stylizacja-paznokci', 'zabiegi-laserowe', 'zabiegi-na-cialo', 'masaz-spa', 'zabiegi-na-twarz'];
 const cenPages = CENNIKI.map((c) => rd(`cennik/${c}/index.html`));
 const inlineMd = (html) => td.turndown(porzadkuj(html)).trim();
@@ -256,11 +243,11 @@ for (const [i, c] of CENNIKI.entries()) {
   const { main } = splitPage(cenPages[i]);
   const title = strip(must(/<h1 class="wp-block-post-title">([\s\S]*?)<\/h1>/, main, 'h1 cennik ' + c)[1]);
   const a = main.indexOf('<div class="entry-content'); const body = main.slice(main.indexOf('>', a) + 1, main.lastIndexOf('</div>'));
-  // chipy
+
   const chipMap = {};
   const chipsHtml = body.match(/<ul class="wp-block-list chip-nav[^"]*">([\s\S]*?)<\/ul>/);
   if (chipsHtml) for (const m of chipsHtml[1].matchAll(/<a href="#([^"]+)">([\s\S]*?)<\/a>/g)) chipMap[m[1]] = strip(m[2]);
-  // podział na: przed sekcjami / sekcje / po sekcjach
+
   const secRe = /<div class="wp-block-group price-section[^"]*">([\s\S]*?)\n<\/div>/g;
   const secs = [...body.matchAll(secRe)];
   const before = body.slice(0, secs[0].index);
@@ -292,7 +279,6 @@ for (const [i, c] of CENNIKI.entries()) {
   console.log(`cennik ${c}: sekcji ${sections.length}, tabel ${sections.flatMap((s) => s.bloki).filter((b) => b.type === 'tabela').length}`);
 }
 
-// szablon cennika
 {
   const { pre, main, post } = splitPage(cenPages[1]);
   let head = withAllStyles(pre, cenPages);
@@ -300,7 +286,6 @@ for (const [i, c] of CENNIKI.entries()) {
   const mainOpen = main.slice(0, main.indexOf('>') + 1);
   const tpl = `${mainOpen}
 <h1 class="wp-block-post-title">{{ c.tytul }}</h1>
-
 
 <div class="entry-content wp-block-post-content has-global-padding is-layout-constrained wp-block-post-content-is-layout-constrained">
 <p class="wp-block-paragraph"><a href="/cennik/">← Wszystkie cenniki</a></p>
@@ -341,7 +326,6 @@ eleventyExcludeFromCollections: true
   wr('cennik/cennik.njk', front + head + tpl + post);
 }
 
-// ---------- usuń zmigrowane strony HTML ----------
 for (const s of slugs) fs.rmSync(path.join(pDir, s), { recursive: true });
 fs.rmSync(path.join(pDir, 'page'), { recursive: true });
 fs.rmSync(path.join(pDir, 'index.html'));
