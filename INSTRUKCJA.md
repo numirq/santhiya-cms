@@ -38,6 +38,20 @@ npm run build   # gotowa strona do wgrania -> folder _site/
 
 ---
 
+## Wersja testowa na GitHub Pages
+
+Repozytorium **github.com/malfajt/santhiya-cms** (publiczne) publikuje się samo na
+**https://malfajt.github.io/santhiya-cms/** po każdej zmianie na gałęzi `main` (akcja `.github/workflows/pages.yml`, ok. 1–2 min;
+postęp w zakładce **Actions** repozytorium).
+
+- Strona działa tam w podfolderze `/santhiya-cms/`, dlatego akcja używa `npm run build:pages`, które dopisuje ten prefiks do adresów.
+  Po przejściu na własną domenę (santhiya.pl) zmień w pliku akcji na `npm run build`.
+- Panel `/admin` na GitHub Pages **nie loguje się** (GitHub Pages nie ma serwisu logowania). Panel testuj lokalnie
+  (punkt 1) i wysyłaj zmiany na GitHub — strona testowa zaktualizuje się sama.
+- Link kanoniczny (`canonical`) wskazuje na santhiya.pl, więc Google nie potraktuje wersji testowej jako osobnej strony.
+
+---
+
 ## 2. Uruchomienie na hostingu z panelem (zalecane: Netlify, darmowe)
 
 Panel na prawdziwej stronie zapisuje zmiany w repozytorium GitHub, a hosting po każdej zmianie sam przebudowuje stronę (ok. 1 min).
