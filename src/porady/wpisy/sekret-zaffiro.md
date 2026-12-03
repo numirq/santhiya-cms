@@ -17,7 +17,7 @@ Nie negujemy wymienionych sposobów, znamy rozwiązanie, które w dużym stopniu
 -   Utrata jędrności skóry na twarzy, szyi i dekolcie w wyniku procesu starzenia lub utraty wagi;
 -   Utrata jędrności skóry ciała w wyniku procesu starzenia lub utraty dużej masy ciała (brzuch, wewnętrzne partie ud i ramion, skóra nad kolanami).
 
-**DLACZEGO POLECAMY TERMOLIFTING ZAFFIRO?**
+**Dlaczego polecamy termolifting Zaffiro?**
 
 Aby uzyskać natychmiastowe i długotrwałe efekty ujędrnienia i liftingu skóry, polecamy zastosowanie nowoczesnej technologii termoliftingu Zaffiro. Efekt termalny powstający w skórze właściwej powoduje kurczenie się włókien kolagenowych i elastynowych do ich pierwotnej długości. Uzyskujemy efekt wygładzenia linii i bruzd oraz zagęszczenia, ujędrnienia i liftingu skóry twarzy i ciała.
 

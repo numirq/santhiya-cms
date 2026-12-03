@@ -48,4 +48,4 @@ Zabiegi na ciało
 Efekt przed i po serii zabiegów na ciało, osiągnięty dzięki przestrzeganiu zaleceń zabiegowca.
 
 Zapisz się już dziś i ciesz się wspaniałymi efektami dzięki naszej pomocy  
-i PAMIĘTAJ O ZDROWYM TRYBIE ŻYCIA! 🙂
+i pamiętaj o zdrowym trybie życia! 🙂

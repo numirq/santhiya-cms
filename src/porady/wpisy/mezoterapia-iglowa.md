@@ -30,4 +30,4 @@ Nakłucia są mało bolesne. Jeśli Pacjent ma niski próg wrażliwości na ból
 
 Po zabiegu pozostają ślady na skórze w postaci punkcików – w zależności od techniki zabiegu. Czas utrzymywania śladów zależy od rodzaju preparatu – od 6–72 godzin.
 
-Najlepszy czas, by zadbać o skórę **JEST WŁAŚNIE TERAZ!** 🙂
+Najlepszy czas, by zadbać o skórę **jest właśnie teraz!** 🙂

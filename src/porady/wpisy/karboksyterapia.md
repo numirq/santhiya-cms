@@ -45,6 +45,6 @@ worki pod oczami;
 -   owrzodzenia żylakowe;
 -   trudno gojące się rany.
 
-JAK CZĘSTO POWINNIŚMY KORZYSTAĆ Z ZABIEGU KARBOKSYTERAPII?
+### Jak często powinniśmy korzystać z zabiegu karboksyterapii?
 
 Częstotliwość zabiegów z wykorzystaniem urządzenia JULIÉ CARBOXYTHERAPY™ uzależniona jest od obszaru leczenia, kondycji skóry i ogólnego stanu zdrowia pacjenta. Najlepsze efekty uzyskujemy wykonując zabieg karboksyterapii w regularnych odstępach czasu (serii). Czas zabiegu wynosi od 15 – 45 minut.

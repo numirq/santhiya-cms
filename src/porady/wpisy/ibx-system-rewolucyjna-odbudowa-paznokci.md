@@ -3,7 +3,7 @@ title: "IBX System – rewolucyjna odbudowa paznokci"
 date: "2018-02-02T10:00:00+01:00"
 image: "/wp-content/uploads/2026/12/unsplash-1632345031435-8727f6897d53.jpg"
 image_alt: "IBX System – rewolucyjna odbudowa paznokci"
-excerpt: "PROPONUJEMY ŚWIETNE, SPRAWDZONE PRZEZ NAS ROZWIĄZANIE- IBX system: podwójny system działania."
+excerpt: "Proponujemy świetne, sprawdzone przez nas rozwiązanie – IBX System: podwójny system działania."
 ---
 ### Czy macie już dość tego, że
 
@@ -12,7 +12,7 @@ excerpt: "PROPONUJEMY ŚWIETNE, SPRAWDZONE PRZEZ NAS ROZWIĄZANIE- IBX system: p
 -   rozdwajające się, kruche, łamliwe
 -   z uszkodzeniami, białymi plamkami czy bruzdami?
 
-**PROPONUJEMY ŚWIETNE, SPRAWDZONE PRZEZ NAS ROZWIĄZANIE- IBX system: podwójny system działania.**
+**Proponujemy świetne, sprawdzone przez nas rozwiązanie – IBX System: podwójny system działania.**
 
 -   **CHRONI** TWOJE PAZNOKCIE – działa jak tarcza ochronna przed każdą stylizacją hybrydową lub żelową;
 -   **WZMACNIA** TWOJE PAZNOKCIE – wzmacnia oraz odbudowuje naturalne paznokcie.
