@@ -52,4 +52,4 @@ UVC to najkrótsze z promieni ultrafioletowych i prawie w całości są zatrzymy
 
 #### Karnacja a wysokość filtra
 
-Zasada jest prosta, im jaśniejsza karnacja, tym wyższy filtr powinno się stosować. Oznaczenie SPF 1 do 6 oznacza niski stopień ochrony, [7](http://fm.tuba.pl/gatunek/Radio+007) do 15 – średni, powyżej 15 – wysoki. Faktory od wartości SPF 50 określane są mianem *sun blocker’ów*, co nie oznacza jednak, że tworzą całkowicie nieprzepuszczalny ekran ochronny (zatrzymują ok. 98% promieniowania).
+Zasada jest prosta, im jaśniejsza karnacja, tym wyższy filtr powinno się stosować. Oznaczenie SPF 1 do 6 oznacza niski stopień ochrony, 7 do 15 – średni, powyżej 15 – wysoki. Faktory od wartości SPF 50 określane są mianem *sun blocker’ów*, co nie oznacza jednak, że tworzą całkowicie nieprzepuszczalny ekran ochronny (zatrzymują ok. 98% promieniowania).
