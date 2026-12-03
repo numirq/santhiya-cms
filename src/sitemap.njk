@@ -12,6 +12,9 @@ eleventyExcludeFromCollections: true
 {%- for c in cenniki | dictsort %}
   <url><loc>{{ site.url }}/cennik/{{ c[1].slug }}/</loc></url>
 {%- endfor %}
+{%- for p in collections.pakiety %}
+  <url><loc>{{ site.url }}{{ p.url }}</loc></url>
+{%- endfor %}
 {%- for p in collections.porady %}
   <url><loc>{{ site.url }}{{ p.url }}</loc><lastmod>{{ p.date | isoData }}</lastmod></url>
 {%- endfor %}
