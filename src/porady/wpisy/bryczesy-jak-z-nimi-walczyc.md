@@ -1,7 +1,7 @@
 ---
 title: "Bryczesy – jak z nimi walczyć?"
 date: "2022-02-01T10:00:00+01:00"
-image: "/wp-content/uploads/2026/12/f3414766-b.png"
+image: "/wp-content/uploads/2026/12/unsplash-1765063389412-27ecfddaec18.jpg"
 image_alt: "Bryczesy – jak z nimi walczyć?"
 excerpt: "Niektóre z partii ciała są o wiele bardziej oporne na likwidowanie tkanki tłuszczowej za pomocą zbilansowanej diety i aktywności fizycznej. Należą do nich m.in.…"
 ---
