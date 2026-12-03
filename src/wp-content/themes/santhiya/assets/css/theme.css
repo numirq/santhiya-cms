@@ -372,3 +372,9 @@ img { height: auto; }
 .subpages__name { font-weight: 700; font-size: 1.0625rem; }
 .subpages__name::after { content: " →"; color: var(--wp--preset--color--accent-strong); }
 .subpages__excerpt { color: var(--wp--preset--color--muted); font-size: .9375rem; line-height: 1.5; }
+
+.subpages-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr)); gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
+.subpages-cards > li { margin: 0; }
+.subpages-cards .is-style-card,
+.subpages-cards .card-body { display: flex; flex-direction: column; align-items: flex-start; }
+.subpages-cards .card-more { color: var(--wp--preset--color--accent-strong); }
