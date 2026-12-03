@@ -53,7 +53,9 @@ Zdjęcia z panelu trafiają do `src/wp-content/uploads/cms/`.
 ## Narzędzia (`narzedzia/`)
 
 - `migracja.mjs`, `cenniki-na-pola.mjs` — jednorazowe migracje z HTML do danych (już wykonane).
-- `prefiks.mjs` — dopisuje prefiks podfolderu do adresów (używane przez `build:pages`).
+- `prefiks.mjs` — dopisuje prefiks podfolderu do adresów i znacznik `noindex, nofollow` (używane przez `build:pages`,
+  żeby testowa kopia na GitHub Pages nie trafiła do Google). Wersja docelowa (`npm run build`) nie ma `noindex`
+  poza stroną 404 i panelem.
 - `seo.mjs` — uruchamiany automatycznie po każdym budowaniu (`eleventy.after`): dopisuje `meta description`
   stronom, które go nie mają (tekst spod nagłówka H1), i dodaje dopisek do powtarzających się tytułów (np. „Icoone (zabieg)”).
   W poradach opisem jest pole „Krótki opis na liście porad”.

@@ -22,6 +22,9 @@ for (const f of fs.readdirSync(OUT, { recursive: true })) {
       .replace(SRCSET, (m, a, q, v) => a + q + v.split(',').map((s) => s.trim().replace(/^\S+/, fix)).join(', ') + q)
       .replace(CSSURL, (m, a, q, u, b) => a + q + fix(u) + q + b)
       .replace(WPSTR, (m, q, u) => q + fix(u) + q);
+    if (!/<meta name=["']robots["'] content=["']noindex/.test(t)) {
+      t = t.replace(/<head>/, '<head>\n<meta name="robots" content="noindex, nofollow">');
+    }
   } else if (p.endsWith('.css')) {
     t = fs.readFileSync(p, 'utf8').replace(CSSURL, (m, a, q, u, b) => a + q + fix(u) + q + b);
   } else continue;
