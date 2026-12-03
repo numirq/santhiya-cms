@@ -1,0 +1,85 @@
+# Santhiya — strona z panelem do edycji
+
+Strona jest statyczna (szybka, bezpieczna, tani hosting), a treści, które się zmieniają, edytuje się w panelu **/admin**.
+
+| Co | Gdzie edytować |
+|---|---|
+| Porady eksperta (100 wpisów) | panel → **Porady eksperta** (pliki `src/porady/wpisy/*.md`) |
+| 8 cenników | panel → **Cenniki** (pliki `src/_data/cenniki/*.json`) |
+| „Porada miesiąca” na stronie głównej | ustawia się sama — to najnowsza porada |
+| Pozostałe strony (oferta, zabiegi, urządzenia, kontakt, EN…) | na razie zwykły HTML w `src/` — kolejne etapy |
+
+---
+
+## 1. Praca na własnym komputerze
+
+Wymagany Node.js (jest już zainstalowany).
+
+**Najprościej:** kliknij dwukrotnie **`Uruchom panel.cmd`**. Otworzą się dwa okna (nie zamykaj ich), a po chwili panel w przeglądarce: <http://localhost:8080/admin/>.
+Kliknij **Zaloguj się** — lokalnie bez hasła, zmiany zapisują się od razu do plików w `src/`.
+Podgląd strony: <http://localhost:8080/>.
+
+Ręcznie (PowerShell, w folderze projektu):
+
+```powershell
+npm run cms     # serwer zapisu dla panelu (port 8081)
+npm start       # podgląd strony na http://localhost:8080 (odświeża się po każdej zmianie)
+npm run build   # gotowa strona do wgrania -> folder _site/
+```
+
+> Jeśli nowo dodana porada nie pojawi się od razu w podglądzie, zamknij okno „podgląd strony” i uruchom je ponownie. Na hostingu strona i tak buduje się zawsze od zera.
+
+### Jak używać panelu
+- **Nowa porada:** Porady eksperta → „+ poradę”. Tytuł, data, zdjęcie (przeciągnij plik), treść → **Opublikuj → Opublikuj teraz**.
+  Adres powstaje z tytułu (bez polskich znaków). Zajawka jest opcjonalna — pusta = początek treści.
+- **Zmiana ceny:** Cenniki → wybierz cennik → rozwiń sekcję → rozwiń „Tabela cen” → popraw wiersz, np. `Manicure klasyczny | 60`.
+  Kolumny rozdziela znak `|`. Wiersz z mniejszą liczbą komórek niż kolumn rozciąga ostatnią komórkę (np. `Upięcia | od 100`).
+- **Nowa sekcja cennika / nagłówek / uwaga:** „Dodaj nowy zawartość” i wybierz typ bloku.
+
+---
+
+## 2. Uruchomienie na hostingu z panelem (zalecane: Netlify, darmowe)
+
+Panel na prawdziwej stronie zapisuje zmiany w repozytorium GitHub, a hosting po każdej zmianie sam przebudowuje stronę (ok. 1 min).
+
+1. **GitHub:** załóż konto i nowe **prywatne** repozytorium, np. `santhiya-cms`. Wyślij do niego ten folder
+   (`node_modules`, `_site` i `src-kopia-przed-migracja` są pomijane przez `.gitignore`).
+2. **Netlify:** „Add new site → Import from Git” → wybierz repozytorium.
+   - Build command: `npm run build`
+   - Publish directory: `_site`
+3. **Logowanie do panelu przez GitHub:**
+   - GitHub → Settings → Developer settings → OAuth Apps → New:
+     Homepage `https://santhiya.pl`, Callback `https://api.netlify.com/auth/done`.
+   - Netlify → Site configuration → Access & security → OAuth → Install provider → GitHub → wklej Client ID i Secret.
+4. W pliku `src/admin/config.yml` zamień `UZUPELNIJ-LOGIN-GITHUB/santhiya-cms` na swoje repozytorium.
+5. Podepnij domenę **santhiya.pl** w Netlify (Domain management) — certyfikat SSL Netlify wystawia sam.
+6. Panel: **https://santhiya.pl/admin/** → „Zaloguj się przez GitHub”. Osoby edytujące muszą mieć dostęp do repozytorium.
+7. Zgłoś mapę strony w Google Search Console: `https://santhiya.pl/sitemap.xml`.
+
+Przekierowania ze starych adresów (`/cennik/fryzjer.html` → `/cennik/fryzjer/`, 392 reguły) są w `src/_redirects` — Netlify i Cloudflare Pages czytają je same.
+Dla serwera nginx ta sama lista jest w `narzedzia/nginx-przekierowania.conf`.
+
+**Zwykły hosting (FTP) zamiast Netlify:** wgraj zawartość `_site/` po `npm run build`. Strona zadziała, ale panel online nie — zmiany trzeba wtedy robić lokalnie (punkt 1) i wgrywać ponownie.
+
+---
+
+## 3. Budowa projektu (dla programisty)
+
+```
+src/                        źródła
+  _includes/                szablony: porada.njk, karta-porady.njk, cennik
+  _data/cenniki/*.json      dane cenników
+  _data/site.json           adres strony (canonical, sitemap)
+  porady/wpisy/*.md         porady (front matter: title, date, image, image_alt, image_position, excerpt)
+  porady/index.njk          lista porad, 10 na stronę, stronicowanie jak w WordPressie
+  cennik/cennik.njk         strony /cennik/<nazwa>/
+  index.njk                 strona główna (blok „Porada miesiąca” z danych)
+  admin/                    panel Decap CMS (config.yml = pola formularzy)
+  sitemap.njk, robots.txt, _redirects
+  … pozostałe pliki HTML/CSS/zdjęcia kopiowane bez zmian
+eleventy.config.js          filtry: daty po polsku, klasy WordPressa, tabele cen, stronicowanie
+narzedzia/migracja.mjs      jednorazowa migracja z HTML (już wykonana)
+narzedzia/porownaj.py       porównanie zbudowanej strony z wersją wzorcową
+```
+
+Następne etapy: zabiegi i urządzenia (opisy, ceny na kartach), potem pozostałe strony i wersja EN.

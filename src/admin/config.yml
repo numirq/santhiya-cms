@@ -1,0 +1,140 @@
+# Panel Santhiya (Decap CMS) — konfiguracja
+# Dokumentacja: https://decapcms.org/docs/configuration-options/
+
+locale: pl
+
+# Gdzie panel zapisuje zmiany. Przed uruchomieniem na hostingu uzupełnij repozytorium GitHub
+# (patrz INSTRUKCJA.md, „Uruchomienie panelu na hostingu”).
+backend:
+  name: github
+  repo: UZUPELNIJ-LOGIN-GITHUB/santhiya-cms
+  branch: main
+  commit_messages:
+    create: 'Nowa porada: {{slug}}'
+    update: 'Zmiana: {{collection}} / {{slug}}'
+    delete: 'Usunięto: {{collection}} / {{slug}}'
+    uploadMedia: 'Zdjęcie: {{path}}'
+    deleteMedia: 'Usunięto zdjęcie: {{path}}'
+
+# Praca lokalna (bez GitHuba): `npm run cms` + `npm start`, potem http://localhost:8080/admin/
+local_backend: true
+
+site_url: https://santhiya.pl
+display_url: https://santhiya.pl
+logo_url: /wp-content/themes/santhiya/assets/images/logo.png
+
+media_folder: src/wp-content/uploads/cms
+public_folder: /wp-content/uploads/cms
+
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: '-'
+
+collections:
+  # ---------------------------------------------------------------- PORADY
+  - name: porady
+    label: Porady eksperta
+    label_singular: poradę
+    description: Wpisy z działu „Porady eksperta”. Najnowsza porada pokazuje się też na stronie głównej jako „Porada miesiąca”.
+    folder: src/porady/wpisy
+    create: true
+    delete: true
+    extension: md
+    format: frontmatter
+    slug: '{{slug}}'
+    summary: '{{title}}'
+    sortable_fields: ['date', 'title']
+    fields:
+      - { label: Tytuł, name: title, widget: string }
+      - label: Data publikacji
+        name: date
+        widget: datetime
+        format: 'YYYY-MM-DDTHH:mm:ssZ'
+        date_format: 'DD.MM.YYYY'
+        time_format: 'HH:mm'
+        hint: Porady są ułożone od najnowszej. Data w przyszłości też się pokaże.
+      - { label: Zdjęcie główne, name: image, widget: image, required: false, hint: 'Najlepiej poziome, min. 1200 px szerokości.' }
+      - { label: Opis zdjęcia, name: image_alt, widget: string, required: false, hint: 'Co widać na zdjęciu (dla osób niewidomych i Google). Puste = tytuł porady.' }
+      - { label: Kadrowanie zdjęcia, name: image_position, widget: string, required: false, hint: 'Zwykle puste. Np. „62% 50%” przesuwa kadr w prawo.' }
+      - { label: Zajawka, name: excerpt, widget: text, required: false, hint: 'Krótki tekst na liście porad. Puste = początek treści.' }
+      - { label: Treść, name: body, widget: markdown, buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote], editor_components: [image] }
+
+  # ---------------------------------------------------------------- CENNIKI
+  - name: cenniki
+    label: Cenniki
+    label_singular: cennik
+    description: Ceny zabiegów. Tabela — kolumny i wiersze rozdzielaj znakiem „|”.
+    editor: { preview: false }
+    files:
+      - label: Makijaż
+        name: makijaz
+        file: src/_data/cenniki/makijaz.json
+        fields: &pola_cennika
+          - { label: Tytuł strony, name: tytul, widget: string }
+          - { label: Adres strony, name: slug, widget: hidden }
+          - { label: Pokaż menu skrótów do sekcji, name: menu_skrotow, widget: boolean, required: false, default: false }
+          - label: Wstęp
+            name: wstep
+            widget: list
+            required: false
+            collapsed: false
+            field: { label: Akapit, name: akapit, widget: text }
+          - label: Sekcje
+            name: sekcje
+            widget: list
+            summary: '{{fields.tytul}}'
+            fields:
+              - { label: Nazwa sekcji, name: tytul, widget: string }
+              - { label: Identyfikator (do linków), name: id, widget: string, hint: 'Małe litery bez polskich znaków, np. „masaz-twarzy”.' }
+              - { label: Krótka nazwa w menu skrótów, name: skrot, widget: string, required: false }
+              - label: Zawartość
+                name: bloki
+                widget: list
+                types:
+                  - label: Tabela cen
+                    name: tabela
+                    widget: object
+                    summary: '{{fields.kolumny}}'
+                    fields:
+                      - { label: Nagłówki kolumn, name: kolumny, widget: string, default: 'Zabieg | Cena', hint: 'Oddzielone „|”, np. „Zabieg | Cena (zł)”.' }
+                      - label: Wiersze
+                        name: wiersze
+                        widget: list
+                        collapsed: false
+                        add_to_top: false
+                        field: { label: Wiersz, name: wiersz, widget: string }
+                        hint: 'Np. „Manicure klasyczny | 60”. Jeśli wiersz ma mniej komórek niż kolumn, ostatnia komórka rozciąga się na resztę.'
+                  - label: Nagłówek
+                    name: naglowek
+                    widget: object
+                    summary: '{{fields.tekst}}'
+                    fields: [{ label: Tekst, name: tekst, widget: string }]
+                  - label: Opis
+                    name: opis
+                    widget: object
+                    summary: '{{fields.tekst}}'
+                    fields: [{ label: Tekst, name: tekst, widget: text, hint: '**pogrubienie**, *kursywa*' }]
+                  - label: Uwaga (mniejszy tekst)
+                    name: uwaga
+                    widget: object
+                    summary: '{{fields.tekst}}'
+                    fields: [{ label: Tekst, name: tekst, widget: text }]
+                  - label: Własny kod HTML
+                    name: html
+                    widget: object
+                    fields: [{ label: HTML, name: html, widget: text }]
+          - label: Uwagi na końcu
+            name: stopka
+            widget: list
+            required: false
+            collapsed: false
+            field: { label: Uwaga, name: uwaga, widget: text }
+          - { label: Pokaż notkę o bezpłatnej niani, name: notka_niania, widget: boolean, required: false, default: true }
+      - { label: Fryzjer, name: fryzjer, file: src/_data/cenniki/fryzjer.json, fields: *pola_cennika }
+      - { label: Depilacja woskiem, name: depilacja-woskiem, file: src/_data/cenniki/depilacja-woskiem.json, fields: *pola_cennika }
+      - { label: Stylizacja paznokci, name: stylizacja-paznokci, file: src/_data/cenniki/stylizacja-paznokci.json, fields: *pola_cennika }
+      - { label: Zabiegi laserowe, name: zabiegi-laserowe, file: src/_data/cenniki/zabiegi-laserowe.json, fields: *pola_cennika }
+      - { label: Zabiegi na ciało, name: zabiegi-na-cialo, file: src/_data/cenniki/zabiegi-na-cialo.json, fields: *pola_cennika }
+      - { label: Masaż i SPA, name: masaz-spa, file: src/_data/cenniki/masaz-spa.json, fields: *pola_cennika }
+      - { label: Zabiegi na twarz, name: zabiegi-na-twarz, file: src/_data/cenniki/zabiegi-na-twarz.json, fields: *pola_cennika }

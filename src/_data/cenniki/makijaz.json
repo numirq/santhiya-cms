@@ -1,0 +1,27 @@
+{
+  "slug": "makijaz",
+  "tytul": "Cennik — makijaż",
+  "wstep": [],
+  "sekcje": [
+    {
+      "id": "makijaz",
+      "tytul": "Makijaż okolicznościowy",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Profesjonalny makijaż dopasowany do typu urody, wieku i okazji. Podkreśla urodę i maskuje niedoskonałości cery."
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena",
+          "wiersze": [
+            "Makijaż dzienny / wieczorowy | 320"
+          ]
+        }
+      ]
+    }
+  ],
+  "stopka": [],
+  "notka_niania": true,
+  "menu_skrotow": false
+}

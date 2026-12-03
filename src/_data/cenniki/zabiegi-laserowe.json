@@ -1,0 +1,221 @@
+{
+  "slug": "zabiegi-laserowe",
+  "tytul": "Cennik — zabiegi laserowe",
+  "wstep": [],
+  "sekcje": [
+    {
+      "id": "przebarwienia-ipl",
+      "tytul": "Światłoterapia — redukcja przebarwień IPL",
+      "skrot": "Przebarwienia IPL",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Twarz | 250",
+            "Policzki | 200",
+            "Dekolt | 200",
+            "Dłonie | 200",
+            "Pojedyncze przebarwienie 1-3 cm | 70"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naczynia-spider",
+      "tytul": "Zamykanie naczyń laserem Spider",
+      "skrot": "Naczynka Spider",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedyncze naczynko | 100",
+            "Nos | <strong>200-300</strong>",
+            "Broda | <strong>200-300</strong>",
+            "Policzki | <strong>250-350</strong>",
+            "Twarz | <strong>300-400</strong>",
+            "Dekolt | <strong>300-400</strong>",
+            "Uda | <strong>300-500</strong>",
+            "Łydki | <strong>300-450</strong>"
+          ]
+        },
+        {
+          "type": "uwaga",
+          "tekst": "Ceny w przedziałach zależą od wielkości obszaru, na którym występują naczynka."
+        }
+      ]
+    },
+    {
+      "id": "rumien-ipl",
+      "tytul": "Redukcja rumienia IPL",
+      "skrot": "Rumień IPL",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Nos | 100",
+            "Policzki | 150",
+            "Cała twarz | 200",
+            "Dekolt | 200"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naczynia-ipl",
+      "tytul": "Zamykanie naczyń IPL",
+      "skrot": "Naczynka IPL",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedyncze naczynko | 70",
+            "Twarz | 200",
+            "Policzki | 150",
+            "Nos | 100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wlokniaki",
+      "tytul": "Usuwanie włókniaków miękkich i naczyniaków rubinowych laserem Spider",
+      "skrot": "Włókniaki",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Do 5 sztuk | <strong>50zł/szt</strong>",
+            "Powyżej 5 sztuk | <strong>25zł/szt</strong>"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skinfrax",
+      "tytul": "Radiofrekwencja Skinfrax",
+      "skrot": "Skinfrax",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Twarz | 600",
+            "Policzki | 400",
+            "Rozstępy | Od 200",
+            "Blizny | Od 200",
+            "Twarz, szyja dekolt | 1000"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emerge",
+      "tytul": "Laser frakcyjny Emerge Palomar",
+      "skrot": "Emerge",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Twarz | 1000",
+            "Szyja | 380",
+            "Dekolt | 420",
+            "Okolica oczu | 300",
+            "Czoło | 300",
+            "Policzki | 450",
+            "Górna warga | 200",
+            "Bruzdy nosowo-wargowe | 200",
+            "Kurze łapki | 250",
+            "Lwie zmarszczki | 150",
+            "Dłonie | 400",
+            "Rozstępy / Blizny – w zależności od wielkości(1 impuls – ok.1cm2) | <strong>1 impuls – 6 zł</strong>"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-sheer",
+      "tytul": "Depilacja laserowa Light Sheer",
+      "skrot": "Light Sheer",
+      "bloki": [
+        {
+          "type": "naglowek",
+          "tekst": "Twarz"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Wąsik | 139",
+            "Broda | 199",
+            "Baczki* | 139",
+            "Policzki | 199",
+            "Szyja | 249",
+            "Twarz | 269"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Ciało"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Dłonie | 159",
+            "Przedramiona | 269",
+            "Ramiona | 269",
+            "Całe nogi | 599",
+            "Łydki | 349",
+            "Uda | 349",
+            "Stopy | 99",
+            "Kark | 259",
+            "Plecy | <strong>od 379*</strong>",
+            "Klatka piersiowa | <strong>od 349*</strong>",
+            "Okolice sutków | 149",
+            "Brzuch | 299",
+            "Linia brzucha | 169",
+            "Bikini płytkie | 249",
+            "Bikini pełne | 299",
+            "Szpara pośladkowa | 199",
+            "Pośladki | 299",
+            "Pachy | 229"
+          ]
+        },
+        {
+          "type": "uwaga",
+          "tekst": "\\* Cena zależy od wielkości obszaru."
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Pakiety 1+1"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Bikini* + pachy | 528",
+            "Łydki + pachy | 578",
+            "Łydki + bikini* + pachy | 877",
+            "Łydki + bikini* | 648",
+            "Pachy + broda + wąsik | 567",
+            "Broda + wąsik | 338",
+            "Całe nogi, bikini*, pachy | 1127"
+          ]
+        },
+        {
+          "type": "uwaga",
+          "tekst": "\\* Dotyczy depilacji bikini w wersji pełnej."
+        }
+      ]
+    }
+  ],
+  "stopka": [],
+  "notka_niania": true,
+  "menu_skrotow": true
+}

@@ -1,0 +1,344 @@
+{
+  "slug": "zabiegi-na-cialo",
+  "tytul": "Cennik — zabiegi na ciało",
+  "wstep": [
+    "Po ukończeniu serii zabiegów przez 6 miesięcy możesz wykonać zabiegi przypominające w cenie pakietowej."
+  ],
+  "sekcje": [
+    {
+      "id": "sculptor-one-s",
+      "tytul": "Sculptor One S",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Innowacyjna technologia modelująca sylwetkę. Jednoczesne spalanie tkanki tłuszczowej oraz budowanie mięśni jest możliwe! 1 zabieg Sculptor Duo One S równa się 4 treningom sportowym, podczas których mięśnie osiągają bardzo duże napięcie – włókna mięśniowe ulegają zagęszczeniu."
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg na obszar: <strong>brzuch/ boczki/ pośladki/ uda (przód/ tył/ strona wewnętrzna)/ łydki/ ramiona</strong> | 300",
+            "Pakiet 6 zabiegów | 1 200",
+            "Pakiet 10 zabiegów | 1 500",
+            "Pakiet 16 zabiegów | 2 080"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "icoone",
+      "tytul": "Icoone®",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "To opatentowana technologia, pozwalająca na precyzyjną pracę na tkance łącznej. Likwiduje cellulit, zlokalizowany tłuszcz, luźną skórę, obrzęki limfatyczne, blizny, zaparcia, sztywność mięśni, zapalenia ścięgien oraz wszelkie objawy starzenia się skóry. Technologia jest oparta na najnowszych badaniach na tkance łącznej i jako jedyna oferuje zabieg zarówno skuteczny, jak i w pełni bezpieczny dla skóry. <strong>ICOONE®–</strong>pozwala na bardzo precyzyjne wykonanie zabiegu na skórze twarzy, szyi i dekoltu. Praca głowicą na mięśniach twarzy pozwala na uzyskanie efektu widocznego liftingu."
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Pielęgnacja ciała — 30 minut"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg | 280",
+            "Pakiet 5 zabiegów | 1 250",
+            "Pakiet 10 zabiegów | 2 300",
+            "Pakiet 15 zabiegów | 3 100"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Pielęgnacja ciała — 40 minut"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg | 300",
+            "Pakiet 5 zabiegów | 1 400",
+            "Pakiet 10 zabiegów | 2 500",
+            "Pakiet 15 zabiegów | 3 500"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Pielęgnacja ciała — 50 minut"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg | 350",
+            "Pakiet 5 zabiegów | 1 650",
+            "Pakiet 10 zabiegów | 2 900",
+            "Pakiet 15 zabiegów | 3 900"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Pielęgnacja ciała — 60 minut"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg | 400",
+            "Pakiet 5 zabiegów | 1 900",
+            "Pakiet 10 zabiegów | 3 500",
+            "Pakiet 15 zabiegów | 4 800"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Program medyczny — ogólny (30 minut)"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg | 250",
+            "Pakiet 10 zabiegów | 2 100",
+            "Pakiet 15 zabiegów | 2 700"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Program medyczny — blizna (20 minut)"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg | 100",
+            "Pakiet 10 zabiegów | 900",
+            "Pakiet 15 zabiegów | 1 200"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drenaz",
+      "tytul": "Drenaż limfatyczny w kombinezonie",
+      "skrot": "Drenaż",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Masaż sekwencyjny, uciskowy, który przynosi natychmiastowe i widoczne efekty dzięki naturalnej cyrkulacji limfy."
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Drenaż limfatyczny | 90",
+            "Pakiet 6 zabiegów | 480",
+            "Pakiet 12 zabiegów | 840"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eat-skin-shock",
+      "tytul": "Eat Skin Shock",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Redukuje efekty starzenia się skóry oraz regeneruje i odmładza tkankę miękką. Fala akustyczna jest rewolucyjnym rozwiązaniem zaprojektowanym do bezinwazyjnego ujędrniania skóry, redukcji cellulitu w zaawansowanym 3 i 4 stopniu oraz usunięcia zbitej, twardej i ciężkiej do usunięcia tkanki tłuszczowej. Dodatkowym skutkiem fal akustycznych jest redukcja cellulitu w każdym jego stadium, wpływają na rozbicie głębokich złogów tłuszczowych, usprawniają krążenie krwi i limfy. Jest obecnie jedynym zabiegiem który potrafi w bardzo skuteczny sposób rozbić zwłókniałą tkankę tłuszczową. Technologia oparta jest na kombinacji fal akustycznych i elektrycznych oddziałujących równocześnie na wyznaczony obszar tkanki poprzez opatentowaną głowicę. Skuteczność działania terapii falą akustyczną została zbadana i udowodniona na podstawie szeroko zakrojonych badań klinicznych w Szwajcarii. Do badań wykorzystano kilka technologii wpływających na polepszenie jędrności oraz elastyczności skóry."
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Fala akustyczna pojedynczy zabieg <strong>obszar duży: brzuch/ pośladki/ uda (przód/ tył/ strona wewnętrzna)</strong> | 250",
+            "Pakiet 6 zabiegów | 1 200",
+            "Pakiet 12 zabiegów | 2 100",
+            "Fala akustyczna pojedynczy zabieg <strong>obszar mały: ramiona/ bryczesy/ łydki</strong> | 200",
+            "Pakiet 6 zabiegów | 1050",
+            "Pakiet 12 zabiegów | 1800"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zaffiro",
+      "tytul": "Zaffiro",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Zaffiro to urządzenie wyposażone w zaawansowane technologie: światło podczerwone oraz peeling wodny. To nowoczesna, nieinwazyjna technologia Termo-liftingu, dająca natychmiastowe i długotrwałe efekty ujędrnienia skóry. Zabieg dedykowany jest każdemu, kto chce poprawić jędrność i elastyczność skóry, spłycić linie i zmarszczki oraz przywrócić blask swojej skórze."
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg na: <strong>uda (przód/ tył/ wewnętrzna część) lub pośladki</strong> | 850",
+            "Pakiet 4 zabiegów | 3 200",
+            "Pojedynczy zabieg: <strong>biust/ ramiona/ łydki</strong> | 700",
+            "Pakiet 4 zabiegów | 2 400",
+            "Pojedynczy zabieg: <strong>brzuch</strong> | 900",
+            "Pakiet 4 zabiegów | 3 200",
+            "Pojedynczy zabieg: <strong>kolana/ dłonie</strong> | 500",
+            "Pakiet 4 zabiegów | 1 600"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maximus",
+      "tytul": "Maximus",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Opatentowana technologia <strong>MAXIMUS TriLipo™</strong>została z myślą o potrzebach profesjonalistów zajmujących się medycyna estetyczną. Łączy w sobie **dwie skuteczne technologie:** Trójpolarną falę radiową (TriLipo RF); Innowacyjną dynamiczną aktywację mięśni (TriLipo DMA). Pracują one jednocześnie przy użyciu jednej głowicy, tworząc interaktywny efekt nieinwazyjnej redukcji tkanki tłuszczowej, drenażu limfatycznego oraz poprawy napięcia skóry. Trzy rozmiary głowic – mała, średnia i duża – zapewniają efektywność zabiegów na wszystkich obszarach ciała i twarzy."
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Obszar mały"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg <em><strong>*</strong></em> <strong>obszar mały: ramiona/ bryczesy/ łydki</strong> | 350",
+            "Pakiet 4 zabiegów | 1 200",
+            "Pakiet 6 zabiegów | 1 550",
+            "Pakiet 12 zabiegów | 2 600"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Obszar średni"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg <strong>*</strong><em><strong>*</strong></em> <strong>obszar średni: brzuch/ pośladki/ uda (przód/ tył/strona wewnętrzna)</strong> | 450",
+            "Pakiet 4 zabiegów | 1 500",
+            "Pakiet 6 zabiegów | 1 950",
+            "Pakiet 12 zabiegów | 3 300"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Obszar duży"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg <strong>*** obszar duży: brzuch + boczki/ pośladki + uda tył</strong> | 550",
+            "Pakiet 4 zabiegów | 1 900",
+            "Pakiet 6 zabiegów | 2 550",
+            "Pakiet 12 zabiegów | 4 500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vivace",
+      "tytul": "Vivace",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Radiofrekwencja mikroigłowa -innowacyjne połączenie 3 technologii: radiofrekwencji, frakcjonowania mikroigłowego oraz terapii światłem LED. Urządzenie pozwala uzyskać znakomite efekty w terapiach przeciwstarzeniowych, silnie liftingujących czy przebudowujących tkanki w miejscach objętych zmianami potrądzikowymi, bliznami czy rozstępami."
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Cena za obszar"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Ramiona | 1 200",
+            "Brzuch | 1 500",
+            "Pośladki | 1 500",
+            "Wewnętrzna strona ud / przód ud / tył ud | 1 500",
+            "Łydki | 1 500",
+            "Kolana | 1 000",
+            "Dłonie | 900",
+            "Rozstępy / Blizny | <strong>550 &#8211; 1 500</strong>"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Obszar mały i duży"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg <strong>*na mały obszar brzuch/ boczki/ uda (przód/tył/wewnętrzna część)/ pośladki / bryczesy/ ramiona/ dłonie</strong> | 200",
+            "Pakiet 6 zabiegów | 1 050",
+            "Pakiet 12 zabiegów | 1 800",
+            "Pojedynczy zabieg <strong>*na duży obszar: brzuch + boczki/ pośladki + uda tył</strong> | 300",
+            "Pakiet 6 zabiegów | 1 500",
+            "Pakiet 12 zabiegów | 2 400"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Blizny i rozstępy"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg | od 80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mezoterapia",
+      "tytul": "Mezoterapia igłowa",
+      "skrot": "Mezoterapia",
+      "bloki": [
+        {
+          "type": "naglowek",
+          "tekst": "StretchCare marki Revitacare"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Dłonie | 300",
+            "Ciało: obszar | od 450"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Mezoterapia skóry głowy Dr. Cyj Hair Filler"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Skóra głowy | 850",
+            "Pakiet 4 zabiegów | 3100"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Mezoterapia mikroigłowa Dermapen A6"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Blizny | <strong>od 200 do 600</strong>",
+            "Rozstępy | <strong>od 200 do 600</strong>",
+            "Pośladki / brzuch | 400",
+            "Dłonie | 350",
+            "Uda | 500",
+            "Uda Przód + Tył | 800"
+          ]
+        }
+      ]
+    }
+  ],
+  "stopka": [],
+  "notka_niania": true,
+  "menu_skrotow": true
+}

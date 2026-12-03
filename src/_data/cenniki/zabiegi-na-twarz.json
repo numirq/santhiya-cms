@@ -1,0 +1,285 @@
+{
+  "slug": "zabiegi-na-twarz",
+  "tytul": "Cennik — zabiegi na twarz",
+  "wstep": [],
+  "sekcje": [
+    {
+      "id": "icoone",
+      "tytul": "Icoone",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Mikrostymulacja skóry twarzy, szyi i dekoltu z efektem liftingu."
+        },
+        {
+          "type": "naglowek",
+          "tekst": "20 minut"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Wariant | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg | 280",
+            "Pakiet 5 zabiegów | 1 350",
+            "Pakiet 10 zabiegów | 2 500"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "40 minut"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Wariant | Cena (zł)",
+          "wiersze": [
+            "Pojedynczy zabieg | 300",
+            "Pakiet 5 zabiegów | 1 450",
+            "Pakiet 10 zabiegów | 2 800"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zaffiro",
+      "tytul": "Zaffiro",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Termolifting światłem podczerwonym połączony z peelingiem wodnym."
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Obszar | Zabieg | Pakiet 4",
+          "wiersze": [
+            "Twarz / dekolt | 700 | 2 600",
+            "Szyja / owal | 500 | 1 800",
+            "Usta / podbródek | 400 | 1 400"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Pakiety obszarów"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Obszar | Zabieg | Pakiet 4",
+          "wiersze": [
+            "Twarz + szyja | 1 100 | 4 200",
+            "Twarz + podbródek | 900 | 3 300",
+            "Szyja + podbródek | 700 | 2 400",
+            "Twarz + szyja + dekolt | 1 400 | 4 800",
+            "Szyja + dekolt + biust | 1 400 | 4 800"
+          ]
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Dodatek | Cena",
+          "wiersze": [
+            "Peeling wodny | 100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maximus",
+      "tytul": "TriLipo Maximus",
+      "skrot": "Maximus",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Fala radiowa i dynamiczna aktywacja mięśni."
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Obszar | Zabieg | Pakiet 4 | Pakiet 6",
+          "wiersze": [
+            "Twarz | 450 | 1 600 | 2 150",
+            "Twarz + szyja | 600 | 2 200 | 3 150",
+            "Twarz + szyja + dekolt | 800 | 3 000 | 4 350",
+            "Szyja / owal | 350 | 1 200 | 1 500",
+            "Oczy / usta / podbródek / dekolt | 250 | 920 | 1 200"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vivace",
+      "tytul": "Vivace — radiofrekwencja mikroigłowa",
+      "skrot": "Vivace",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Radiofrekwencja, mikronakłuwanie i światło LED. Na zmarszczki, wiotkość, blizny potrądzikowe i rozstępy."
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Obszar | Cena",
+          "wiersze": [
+            "Twarz | 1 200",
+            "Twarz + szyja | 1 400",
+            "Twarz + szyja + dekolt | 1 600",
+            "Szyja | 1 000",
+            "Dekolt | 1 200",
+            "Owal | 700",
+            "Okolica oka | 550",
+            "Skóra głowy | 900"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intraceuticals",
+      "tytul": "Intraceuticals",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Serum wtłaczane tlenem hiperbarycznym — nawilża i rozświetla od razu."
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena",
+          "wiersze": [
+            "Rejuvenate — z kwasem hialuronowym | 550",
+            "Booster Antioxidant — z witaminą C lub kolagenem | 600"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Anti-Age Oxygen Therapy"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Obszar | Cena",
+          "wiersze": [
+            "Twarz | 300",
+            "Twarz — pakiet 3 zabiegów | 750",
+            "Twarz + szyja | 400",
+            "Twarz + szyja + dekolt | 500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquapure",
+      "tytul": "Aquapure",
+      "bloki": [
+        {
+          "type": "opis",
+          "tekst": "Oczyszczanie z nawilżaniem, program dobierany do problemu skóry."
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Obszar | Cena",
+          "wiersze": [
+            "Twarz | 350",
+            "Twarz + szyja | 450",
+            "Twarz + szyja + dekolt | 550",
+            "Ampułka do zabiegu | 50"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Zabiegi bankietowe"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena",
+          "wiersze": [
+            "GlowMe — kwas ferulowy, mezokoktajl z witaminą C i maska nawilżająca | 290",
+            "Relaksujący zabieg witaminowy — peeling, masaż z ampułką witaminową i maska | 200"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peelingi",
+      "tytul": "Peelingi chemiczne (kwasy)",
+      "skrot": "Peelingi",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Peeling | Cena",
+          "wiersze": [
+            "M-Peel Exfoliation (30% mandelic, 10% azelaic) | 220",
+            "G-Peel (40% glycolic) | 220",
+            "P-Peel (39% pyruvic, 5% lactic) | 220",
+            "A-Peel (arginine 20%, lactic 20%, urea 5%) | 220",
+            "F-Peel (10% ferulic, 5% phloretin, 5% lactic) | 220",
+            "R-Peel (retinol 4%, Age-Defying Complex) | 290",
+            "Plecy | od 250",
+            "Kwasy do zabiegu | 110"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oczyszczanie",
+      "tytul": "Oczyszczanie i złuszczanie",
+      "skrot": "Oczyszczanie",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena",
+          "wiersze": [
+            "Manualne oczyszczanie cery z maską | 220",
+            "Manualne oczyszczanie pleców z maską | 350",
+            "Peeling kawitacyjny | 140",
+            "Peeling kawitacyjny z mezoterapią bezigłową | 210",
+            "Peeling kawitacyjny do zabiegu | 80",
+            "Dodatkowa maska do zabiegu | 60"
+          ]
+        },
+        {
+          "type": "naglowek",
+          "tekst": "Mikrodermabrazja diamentowa"
+        },
+        {
+          "type": "tabela",
+          "kolumny": "Obszar | Osobno | Do zabiegu",
+          "wiersze": [
+            "Twarz | 140 | 100",
+            "Twarz + szyja | 160 | 125",
+            "Twarz + szyja + dekolt | 190 | 150"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "masaz-twarzy",
+      "tytul": "Masaż twarzy",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Czas (min) | Cena",
+          "wiersze": [
+            "Masaż twarzy | 25 | 80",
+            "Masaż twarzy | 35 | 90",
+            "Masaż twarzy z maską | 45 | 120",
+            "Masaż twarzy z maską | 55 | 140"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "henna",
+      "tytul": "Henna i regulacja brwi",
+      "skrot": "Henna",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Usługa | Cena",
+          "wiersze": [
+            "Henna brwi | 35",
+            "Henna rzęs | 30",
+            "Regulacja | 25",
+            "Henna komplet (regulacja pęsetą) | 50",
+            "Henna komplet (regulacja woskiem) | 80"
+          ]
+        }
+      ]
+    }
+  ],
+  "stopka": [],
+  "notka_niania": false,
+  "menu_skrotow": true
+}

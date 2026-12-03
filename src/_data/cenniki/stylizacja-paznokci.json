@@ -1,0 +1,49 @@
+{
+  "slug": "stylizacja-paznokci",
+  "tytul": "Cennik — stylizacja paznokci",
+  "wstep": [],
+  "sekcje": [
+    {
+      "id": "manicure",
+      "tytul": "Manicure",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Manicure klasyczny | 60",
+            "Manicure klasyczny bez malowania | 40",
+            "Manicure z odżywką | 50",
+            "Manicure hybrydowy | 90",
+            "Manicure japoński | 70",
+            "Malowanie paznokci | 30",
+            "Malowanie paznokci hybryda | 60",
+            "Zdjęcie hybrydy | 20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pedicure",
+      "tytul": "Pedicure",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Pedicure klasyczny | 100",
+            "Pedicure z odżywką | 100",
+            "Pedicure hybrydowy | 140",
+            "Pół pedicure (pięty) | 70",
+            "Pół pedicure klasyczny | 80",
+            "Pół pedicure hybrydowy | 100",
+            "Pedicure japoński | 130"
+          ]
+        }
+      ]
+    }
+  ],
+  "stopka": [],
+  "notka_niania": true,
+  "menu_skrotow": false
+}

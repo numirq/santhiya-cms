@@ -1,0 +1,49 @@
+{
+  "slug": "fryzjer",
+  "tytul": "Cennik — fryzjer",
+  "wstep": [],
+  "sekcje": [
+    {
+      "id": "damskie",
+      "tytul": "Fryzjerstwo damskie",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Włosy Krótkie | Włosy Średnie | Włosy Długie",
+          "wiersze": [
+            "Koloryzacja 1 kolor | 220 | 240 | 260",
+            "Koloryzacja wegańska 1 kolor | 260 | 280 | 310",
+            "Koloryzacja + refleksy | od 280",
+            "Strzyżenie damskie | 80 | 90 | 100",
+            "Upięcia | od 100",
+            "Dekoloryzacja + koloryzacja | od 300",
+            "Modelowanie | 80",
+            "Strzyżenie grzywki | 20",
+            "Loki | 100",
+            "OMBRE/SOMBRE | od 300",
+            "BALAYAGE | od 290",
+            "Zabieg nawilżający <br>i regenerujący włosy | 100",
+            "Peeling skóry głowy + zabieg odżywiający | 120",
+            "Strzyżenie męskie | 60"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dzieci",
+      "tytul": "Fryzjer dla dzieci",
+      "bloki": [
+        {
+          "type": "tabela",
+          "kolumny": "Zabieg | Cena (zł)",
+          "wiersze": [
+            "Strzyżenie dziecięce (dzieci do 6 lat) | 50"
+          ]
+        }
+      ]
+    }
+  ],
+  "stopka": [],
+  "notka_niania": true,
+  "menu_skrotow": false
+}

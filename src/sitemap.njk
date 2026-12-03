@@ -1,0 +1,18 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ site.url }}/</loc></url>
+  <url><loc>{{ site.url }}/porady/</loc></url>
+{%- for u in stronyStatyczne %}
+  <url><loc>{{ site.url }}{{ u }}</loc></url>
+{%- endfor %}
+{%- for c in cenniki | dictsort %}
+  <url><loc>{{ site.url }}/cennik/{{ c[1].slug }}/</loc></url>
+{%- endfor %}
+{%- for p in collections.porady %}
+  <url><loc>{{ site.url }}{{ p.url }}</loc><lastmod>{{ p.date | isoData }}</lastmod></url>
+{%- endfor %}
+</urlset>
