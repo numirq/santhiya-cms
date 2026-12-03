@@ -158,6 +158,14 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 .card-body .pakiet-lista{margin:0;padding-left:1.1rem;font-size:.9375rem;color:var(--wp--preset--color--muted)}
 .card-body .card-more{margin-top:auto}
 .pakiety-uwaga{margin-top:var(--wp--preset--spacing--50)}
+.pakiety-zakladki-wrap{margin-top:var(--wp--preset--spacing--50)}
+.pakiety-zakladki{display:inline-flex;gap:.25rem;padding:.3rem;border-radius:999px;background:var(--wp--preset--color--surface);border:1px solid var(--wp--preset--color--line)}
+.pakiety-zakladka{display:inline-block;padding:.65rem 1.6rem;border-radius:999px;text-decoration:none;font-weight:600;color:var(--wp--preset--color--ink);line-height:1.2;transition:background-color .15s,color .15s}
+.pakiety-zakladka:hover{color:var(--wp--preset--color--accent-strong)}
+.pakiety-zakladka.is-active,.pakiety-zakladka.is-active:hover{background:var(--wp--preset--color--accent-strong);color:#fff}
+.pakiety-zakladka:focus-visible{outline:2px solid var(--wp--preset--color--accent-strong);outline-offset:2px}
+.pakiety-zakladki-wrap~.pakiety-grupa{margin-top:var(--wp--preset--spacing--40)}
+.pakiety-grupa[hidden]{display:none}
 </style>
 </head>
 
@@ -241,15 +249,16 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 </div>
 </div>
 
-<section class="pakiety-grupa alignwide">
-<div class="section-head"><h2 class="wp-block-heading">Dla Niej</h2><p class="section-head__link wp-block-paragraph"><a href="/pakiety-zabiegowe/pakiety-dla-niej/">Zobacz wszystkie</a></p></div>
+<div class="pakiety-zakladki-wrap alignwide"><div class="pakiety-zakladki" role="tablist" aria-label="Wybierz pakiety"><a class="pakiety-zakladka is-active" href="/pakiety-zabiegowe/pakiety-dla-niej/" role="tab" id="tab-niej" aria-controls="panel-niej" aria-selected="true" data-tab="niej">Dla Niej</a><a class="pakiety-zakladka" href="/pakiety-zabiegowe/pakiety-dla-niego/" role="tab" id="tab-niego" aria-controls="panel-niego" aria-selected="false" data-tab="niego">Dla Niego</a></div></div>
+<section class="pakiety-grupa alignwide" id="panel-niej" role="tabpanel" aria-labelledby="tab-niej">
+<h2 class="screen-reader-text">Dla Niej</h2>
 <div class="wp-block-query alignwide is-layout-flow wp-block-query-is-layout-flow">
 <ul class="card-grid wp-block-post-template is-layout-grid wp-container-core-post-template-is-layout-641aaf77 wp-block-post-template-is-layout-grid">{% for p in collections.pakiety %}{% if p.data.kategoria != 'niego' %}{% include "karta-pakietu.njk" %}{% endif %}{% endfor %}</ul>
 </div>
 </section>
 
-<section class="pakiety-grupa alignwide">
-<div class="section-head"><h2 class="wp-block-heading">Dla Niego</h2><p class="section-head__link wp-block-paragraph"><a href="/pakiety-zabiegowe/pakiety-dla-niego/">Zobacz wszystkie</a></p></div>
+<section class="pakiety-grupa alignwide" id="panel-niego" role="tabpanel" aria-labelledby="tab-niego" hidden>
+<h2 class="screen-reader-text">Dla Niego</h2>
 <div class="wp-block-query alignwide is-layout-flow wp-block-query-is-layout-flow">
 <ul class="card-grid wp-block-post-template is-layout-grid wp-container-core-post-template-is-layout-641aaf77 wp-block-post-template-is-layout-grid">{% for p in collections.pakiety %}{% if p.data.kategoria == 'niego' or p.data.dla_niego %}{% include "karta-pakietu.njk" %}{% endif %}{% endfor %}</ul>
 </div>
@@ -257,6 +266,31 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 
 <p class="note wp-block-paragraph pakiety-uwaga alignwide">{{ pakietyStrony.uwaga }} Każdy pakiet możesz też podarować jako <a href="/voucher-na-prezent/">voucher na prezent</a>.</p>
 
+<script>
+(() => {
+  const tabs = [...document.querySelectorAll('.pakiety-zakladki [role="tab"]')];
+  if (!tabs.length) return;
+  const pokaz = (key, zmienAdres) => {
+    tabs.forEach((t) => {
+      const on = t.dataset.tab === key;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById('panel-' + t.dataset.tab).hidden = !on;
+    });
+    if (zmienAdres) history.replaceState(null, '', '#dla-' + key);
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', (e) => { e.preventDefault(); pokaz(t.dataset.tab, true); });
+    t.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+      n.focus(); pokaz(n.dataset.tab, true);
+    });
+  });
+  pokaz(location.hash === '#dla-niego' ? 'niego' : 'niej', false);
+})();
+</script>
 </main>
 
 

@@ -158,6 +158,14 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 .card-body .pakiet-lista{margin:0;padding-left:1.1rem;font-size:.9375rem;color:var(--wp--preset--color--muted)}
 .card-body .card-more{margin-top:auto}
 .pakiety-uwaga{margin-top:var(--wp--preset--spacing--50)}
+.pakiety-zakladki-wrap{margin-top:var(--wp--preset--spacing--50)}
+.pakiety-zakladki{display:inline-flex;gap:.25rem;padding:.3rem;border-radius:999px;background:var(--wp--preset--color--surface);border:1px solid var(--wp--preset--color--line)}
+.pakiety-zakladka{display:inline-block;padding:.65rem 1.6rem;border-radius:999px;text-decoration:none;font-weight:600;color:var(--wp--preset--color--ink);line-height:1.2;transition:background-color .15s,color .15s}
+.pakiety-zakladka:hover{color:var(--wp--preset--color--accent-strong)}
+.pakiety-zakladka.is-active,.pakiety-zakladka.is-active:hover{background:var(--wp--preset--color--accent-strong);color:#fff}
+.pakiety-zakladka:focus-visible{outline:2px solid var(--wp--preset--color--accent-strong);outline-offset:2px}
+.pakiety-zakladki-wrap~.pakiety-grupa{margin-top:var(--wp--preset--spacing--40)}
+.pakiety-grupa[hidden]{display:none}
 </style>
 </head>
 
@@ -241,6 +249,7 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 </div>
 </div>
 
+<div class="pakiety-zakladki-wrap alignwide"><div class="pakiety-zakladki" aria-label="Wybierz pakiety"><a class="pakiety-zakladka" href="/pakiety-zabiegowe/pakiety-dla-niej/">Dla Niej</a><a class="pakiety-zakladka is-active" href="/pakiety-zabiegowe/pakiety-dla-niego/" aria-current="page">Dla Niego</a></div></div>
 <section class="pakiety-grupa alignwide">
 
 <div class="wp-block-query alignwide is-layout-flow wp-block-query-is-layout-flow">
