@@ -84,6 +84,85 @@ collections:
       # pole techniczne — zachowuje istniejące ustawienie kadru zdjęcia
       - { label: Kadrowanie zdjęcia, name: image_position, widget: hidden }
 
+  # ================================================================ PROMOCJE
+  - name: promocje
+    label: Promocje
+    label_singular: promocje
+    icon: sell
+    description: Strona „Promocje”. Dodawaj, zmieniaj i usuwaj promocje; ceny wpisuj bez „zł”.
+    editor: { preview: false }
+    files:
+      - label: Strona Promocje
+        name: promocje
+        file: src/_data/promocje.json
+        fields:
+          - { label: Tytuł strony, name: tytul, widget: string, default: Promocje }
+          - label: Okres promocji
+            name: okres
+            widget: string
+            required: false
+            hint: Np. „Grudzień 2026” albo „Do 31 stycznia”. Puste = nie pokazuje się.
+          - label: Tekst pod tytułem
+            name: wstep
+            widget: text
+            required: false
+          - label: Duży różowy kafelek na górze
+            name: wyroznienie
+            widget: object
+            collapsed: true
+            summary: '{{fields.rabat}} {{fields.tytul}}'
+            fields:
+              - { label: Pokaż kafelek, name: pokaz, widget: boolean, default: true }
+              - { label: Duży napis, name: rabat, widget: string, required: false, hint: 'Np. „−40%”.' }
+              - { label: Tytuł, name: tytul, widget: string, required: false }
+              - { label: Opis, name: opis, widget: text, required: false }
+          - label: Grupy promocji
+            name: grupy
+            widget: list
+            label_singular: grupę
+            summary: '{{fields.nazwa}}'
+            collapsed: true
+            hint: Np. „Rewitalizacja twarzy”, „Modeluj swoje ciało”.
+            fields:
+              - { label: Nazwa grupy, name: nazwa, widget: string }
+              - label: Promocje w tej grupie
+                name: promocje
+                widget: list
+                label_singular: promocję
+                summary: '{{fields.nazwa}}'
+                collapsed: true
+                fields:
+                  - { label: Nazwa promocji, name: nazwa, widget: string, hint: 'Np. „Pakiet 10 × Icoone”.' }
+                  - label: Plakietka
+                    name: rabat
+                    widget: string
+                    required: false
+                    hint: Krótki napis w różowym dymku, np. „−15%” albo „2 gratis”. Puste = bez plakietki.
+                  - { label: Opis, name: opis, widget: text, required: false }
+                  - label: Dodatek
+                    name: gratis
+                    widget: string
+                    required: false
+                    hint: Wyróżniony dopisek, np. „+ voucher na zabieg na ciało gratis”.
+                  - label: Cena regularna (przekreślona)
+                    name: cena_przed
+                    widget: string
+                    required: false
+                    hint: Sama liczba, np. 1100. Puste = bez przekreślonej ceny.
+                  - { label: Cena w promocji, name: cena_po, widget: string, required: false, hint: 'Sama liczba, np. 929.' }
+          - label: Uwagi pod promocjami
+            name: uwagi
+            widget: list
+            required: false
+            label_singular: uwagę
+            hint: Przypisy z gwiazdkami i zastrzeżenia, np. „* Dotyczy jednej partii ciała.”
+            field: { label: Uwaga, name: uwaga, widget: text }
+          - label: Zaproszenie na końcu strony
+            name: wezwanie
+            widget: string
+            required: false
+            hint: Pod nim zawsze jest przycisk „Zadzwoń”.
+
   # ================================================================ CENNIKI
   - name: cenniki
     label: Cenniki

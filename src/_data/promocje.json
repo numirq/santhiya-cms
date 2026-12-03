@@ -1,0 +1,86 @@
+{
+  "tytul": "Promocje",
+  "okres": "",
+  "wstep": "Aktualne promocje w Santhiya. Zadzwoń, a dobierzemy zabieg i termin.",
+  "wyroznienie": {
+    "pokaz": true,
+    "rabat": "−40%",
+    "tytul": "na pierwszy zabieg testowy",
+    "opis": "Sculptor, TriLipo Maximus Med, Icoone, Eat Skin Shock, karboksyterapia i Biopress.*"
+  },
+  "grupy": [
+    {
+      "nazwa": "Rewitalizacja twarzy",
+      "promocje": [
+        {
+          "nazwa": "Vivace — radiofrekwencja mikroigłowa, twarz",
+          "rabat": "",
+          "opis": "Terapia światłem LED z frakcjonowaniem mikroigłowym — w terapiach liftingujących, przeciwstarzeniowych i na zmiany potrądzikowe, blizny czy rozstępy.",
+          "gratis": "+ voucher na zabieg na ciało gratis***",
+          "cena_przed": "",
+          "cena_po": "1200"
+        },
+        {
+          "nazwa": "Intraceuticals Rejuvenate",
+          "rabat": "−10%",
+          "opis": "",
+          "gratis": "",
+          "cena_przed": "550",
+          "cena_po": "489"
+        },
+        {
+          "nazwa": "Termolifting Zaffiro — twarz i szyja",
+          "rabat": "−15%",
+          "opis": "Poprawa jędrności i elastyczności skóry, spłycenie zmarszczek.",
+          "gratis": "",
+          "cena_przed": "1100",
+          "cena_po": "929"
+        }
+      ]
+    },
+    {
+      "nazwa": "Modeluj swoje ciało",
+      "promocje": [
+        {
+          "nazwa": "Termolifting Zaffiro — okolica dłoni",
+          "rabat": "−30%",
+          "opis": "",
+          "gratis": "",
+          "cena_przed": "500",
+          "cena_po": "349"
+        },
+        {
+          "nazwa": "Pakiet 10 × Icoone",
+          "rabat": "−25%",
+          "opis": "Redukuje cellulit, likwiduje obrzęki limfatyczne, zlokalizowaną tkankę tłuszczową, luźną skórę oraz blizny.",
+          "gratis": "",
+          "cena_przed": "2300",
+          "cena_po": "1725"
+        },
+        {
+          "nazwa": "4 × Maximus + 2 zabiegi gratis**",
+          "rabat": "2 gratis",
+          "opis": "Połączenie fali radiowej z dynamiczną aktywacją mięśni: redukcja tkanki tłuszczowej, drenaż limfatyczny i poprawa jędrności skóry.",
+          "gratis": "",
+          "cena_przed": "1950",
+          "cena_po": "1499"
+        },
+        {
+          "nazwa": "Karboksyterapia — mały obszar",
+          "rabat": "",
+          "opis": "Brzuch, boczki, uda (przód, tył, wewnętrzna część), pośladki, bryczesy, ramiona lub dłonie.",
+          "gratis": "",
+          "cena_przed": "200",
+          "cena_po": "129"
+        }
+      ]
+    }
+  ],
+  "uwagi": [
+    "* Dotyczy jednej partii ciała.",
+    "** Zabiegi muszą być wykonane podczas tej samej wizyty.",
+    "*** Dotyczy zabiegów: Sculptor, Maximus, Icoone, Eat Skin Shock, karboksyterapia, Biopress.",
+    "Promocje nie łączą się z innymi rabatami i promocjami aktualnie obowiązującymi w salonie."
+  ],
+  "wezwanie": "Umów się na konsultację i zbuduj z terapeutą pakiet szyty na miarę!"
+}

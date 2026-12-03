@@ -94,6 +94,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter('stronicowanie', stronicowanie);
   eleventyConfig.addFilter('mdInline', (s) => md.renderInline(String(s || '')));
   eleventyConfig.addFilter('slugify', slugify);
+  // cena z panelu: „1200” -> „1200 zł”; jeśli ktoś wpisze „zł” sam, nie dublujemy
+  eleventyConfig.addFilter('cena', (s) => {
+    const t = String(s ?? '').trim().replace(/\s*zł\.?$/i, '');
+    return t ? `${t} zł` : '';
+  });
   // tekst z edytora (może mieć kilka akapitów/list) -> HTML z klasami motywu; klasa „note” = mniejszy tekst uwagi
   eleventyConfig.addFilter('mdBlok', (s, note) => {
     const html = wpBloki(md.render(String(s || '')));
