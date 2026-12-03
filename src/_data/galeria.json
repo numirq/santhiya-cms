@@ -1,0 +1,73 @@
+{
+  "tytul": "Galeria",
+  "wstep": "Zajrzyj do środka, zanim przyjdziesz. Zdjęcia pokazują recepcję, gabinety zabiegowe i strefę relaksu.",
+  "naglowek": "Nasze wnętrza",
+  "zdjecia": [
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/21775b6b-santhiya-spa-wilanow-x2016-mg-7249m.jpg",
+      "opis": "Recepcja z białą, pikowaną ścianą i podświetlanymi półkami z kosmetykami"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/fdbb02d3-santhiya-spa-wilanow-x2016-mg-7221m.jpg",
+      "opis": "Poczekalnia z beżową kanapą, różowym krzesłem i lustrami"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/0d410323-santhiya-spa-wilanow-x2016-4m.jpg",
+      "opis": "Korytarz z certyfikatami na ścianie i różowym fotelem"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/da59f913-santhiya-spa-wilanow-x2016-mg-7244m.jpg",
+      "opis": "Stanowiska fryzjerskie z lustrami w srebrnych ramach"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/edbac586-santhiya-spa-wilanow-x2016-mg-7232m.jpg",
+      "opis": "Myjnia fryzjerska z pikowanym fotelem i czarno-białą grafiką"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/39dd22b3-santhiya-spa-wilanow-x2016-mg-7199m.jpg",
+      "opis": "Stanowisko manicure z kolekcją lakierów do paznokci"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/122c01c3-santhiya-spa-wilanow-x2016-30m.jpg",
+      "opis": "Gabinet zabiegowy z białym łóżkiem kosmetycznym i urządzeniem do zabiegów"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/3e021228-santhiya-spa-wilanow-x2016-6m.jpg",
+      "opis": "Jasny gabinet z łóżkiem zabiegowym, urządzeniami i akcentami w kolorze fuksji"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/08ab0341-santhiya-spa-wilanow-x2016-7m.jpg",
+      "opis": "Łóżko zabiegowe z ręcznikiem i szlafrokiem Santhiya"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/0d83745c-santhiya-spa-wilanow-x2016-20m.jpg",
+      "opis": "Gabinet z urządzeniem do modelowania ciała"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/08c1e8a7-santhiya-spa-wilanow-x2016-22m.jpg",
+      "opis": "Widok na gabinet SPA i gabinet kosmetyczny"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/af23582b-santhiya-spa-wilanow-x2016-81m.jpg",
+      "opis": "Gabinet SPA z ażurowymi ścianami, kominkiem i umywalką"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/cc56e6c0-santhiya-spa-wilanow-x2016-73m.jpg",
+      "opis": "Łóżko do masażu przy kominku w gabinecie SPA"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/e7e997bb-santhiya-spa-wilanow-x2016-mg-7192m.jpg",
+      "opis": "Przebieralnia z różowym krzesłem i szlafrokiem"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/adb58437-santhiya-spa-wilanow-x2016-mg-7184m.jpg",
+      "opis": "Łazienka z prysznicem i podświetleniem w kolorze fuksji"
+    },
+    {
+      "zdjecie": "/wp-content/uploads/2026/12/bacac369-santhiya-spa-wilanow-x2016-mg-7185m.jpg",
+      "opis": "Korytarz ze schodami i certyfikatami na ścianie"
+    }
+  ],
+  "spacer_tekst": "Wirtualny spacer po salonie",
+  "spacer_link": ""
+}

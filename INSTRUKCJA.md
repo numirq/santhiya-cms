@@ -7,6 +7,7 @@ Strona jest statyczna (szybka, bezpieczna, tani hosting), a treści, które się
 | Porady eksperta (100 wpisów) | panel → **Porady eksperta** (pliki `src/porady/wpisy/*.md`) |
 | 8 cenników | panel → **Cenniki** (pliki `src/_data/cenniki/*.json`) |
 | Strona Promocje (karty z rabatem i cenami) | panel → **Promocje** (plik `src/_data/promocje.json`) |
+| Galeria (16 zdjęć salonu, powiększanie po kliknięciu) | panel → **Galeria** (plik `src/_data/galeria.json`) |
 | Pakiety zabiegowe (5 pakietów, każdy z własną stroną) | panel → **Pakiety zabiegowe** (pliki `src/pakiety-zabiegowe/wpisy/*.md`) i **Pakiety — teksty stron** |
 | „Porada miesiąca” na stronie głównej | ustawia się sama — to najnowsza porada |
 | Pozostałe strony (oferta, zabiegi, urządzenia, kontakt, EN…) | na razie zwykły HTML w `src/` — kolejne etapy |

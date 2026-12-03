@@ -163,6 +163,40 @@ collections:
             required: false
             hint: Pod nim zawsze jest przycisk „Zadzwoń”.
 
+  # ================================================================ GALERIA
+  - name: galeria
+    label: Galeria
+    label_singular: galerię
+    icon: photo_library
+    description: Zdjęcia salonu na stronie „Galeria”. Kolejność zmienisz, przeciągając zdjęcia na liście.
+    editor: { preview: false }
+    files:
+      - label: Strona Galeria
+        name: galeria
+        file: src/_data/galeria.json
+        fields:
+          - { label: Tytuł strony, name: tytul, widget: string, default: Galeria }
+          - { label: Tekst pod tytułem, name: wstep, widget: text, required: false }
+          - { label: Nagłówek nad zdjęciami, name: naglowek, widget: string, required: false }
+          - label: Zdjęcia
+            name: zdjecia
+            widget: list
+            label_singular: zdjęcie
+            summary: '{{fields.opis}}'
+            collapsed: true
+            fields:
+              - { label: Zdjęcie, name: zdjecie, widget: image, hint: Pionowe i poziome — wszystkie wyświetlą się bez przycinania. }
+              - label: Co widać na zdjęciu?
+                name: opis
+                widget: string
+                hint: Krótki opis, np. „Recepcja salonu”. Pokazuje się pod powiększonym zdjęciem i pomaga w Google.
+          - label: Link do wirtualnego spaceru
+            name: spacer_link
+            widget: string
+            required: false
+            hint: Adres panoramy 360° wnętrza (np. z Google Maps). Puste = przycisk się nie pokazuje.
+          - { label: Napis na przycisku spaceru, name: spacer_tekst, widget: string, required: false, default: Wirtualny spacer po salonie }
+
   # ================================================================ PAKIETY ZABIEGOWE
   - name: pakiety
     label: Pakiety zabiegowe
