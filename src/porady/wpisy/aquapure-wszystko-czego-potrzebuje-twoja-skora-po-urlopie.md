@@ -1,7 +1,7 @@
 ---
 title: "Aquapure- wszystko czego potrzebuje Twoja skóra po urlopie"
 date: "2021-10-02T10:00:00+02:00"
-image: "/wp-content/uploads/2026/12/d8895c5e-aquapure-urzadzenie-classys.png"
+image: "/wp-content/uploads/2026/12/d8895c5e-aquapure-urzadzenie-classys.jpg"
 image_alt: "Aquapure- wszystko czego potrzebuje Twoja skóra po urlopie"
 image_position: "62% 50%"
 excerpt: "Po wakacjach skóra naszej twarzy jest przesuszona i odwodniona , ale jest na to sposób! Idealnym rozwiązaniem będzie zabieg Aquapure, który nie tylko odżywi…"
