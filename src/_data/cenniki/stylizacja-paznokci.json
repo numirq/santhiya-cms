@@ -9,16 +9,43 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Manicure klasyczny | 60",
-            "Manicure klasyczny bez malowania | 40",
-            "Manicure z odżywką | 50",
-            "Manicure hybrydowy | 90",
-            "Manicure japoński | 70",
-            "Malowanie paznokci | 30",
-            "Malowanie paznokci hybryda | 60",
-            "Zdjęcie hybrydy | 20"
+            {
+              "nazwa": "Manicure klasyczny",
+              "cena": "60"
+            },
+            {
+              "nazwa": "Manicure klasyczny bez malowania",
+              "cena": "40"
+            },
+            {
+              "nazwa": "Manicure z odżywką",
+              "cena": "50"
+            },
+            {
+              "nazwa": "Manicure hybrydowy",
+              "cena": "90"
+            },
+            {
+              "nazwa": "Manicure japoński",
+              "cena": "70"
+            },
+            {
+              "nazwa": "Malowanie paznokci",
+              "cena": "30"
+            },
+            {
+              "nazwa": "Malowanie paznokci hybryda",
+              "cena": "60"
+            },
+            {
+              "nazwa": "Zdjęcie hybrydy",
+              "cena": "20"
+            }
           ]
         }
       ]
@@ -29,15 +56,39 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pedicure klasyczny | 100",
-            "Pedicure z odżywką | 100",
-            "Pedicure hybrydowy | 140",
-            "Pół pedicure (pięty) | 70",
-            "Pół pedicure klasyczny | 80",
-            "Pół pedicure hybrydowy | 100",
-            "Pedicure japoński | 130"
+            {
+              "nazwa": "Pedicure klasyczny",
+              "cena": "100"
+            },
+            {
+              "nazwa": "Pedicure z odżywką",
+              "cena": "100"
+            },
+            {
+              "nazwa": "Pedicure hybrydowy",
+              "cena": "140"
+            },
+            {
+              "nazwa": "Pół pedicure (pięty)",
+              "cena": "70"
+            },
+            {
+              "nazwa": "Pół pedicure klasyczny",
+              "cena": "80"
+            },
+            {
+              "nazwa": "Pół pedicure hybrydowy",
+              "cena": "100"
+            },
+            {
+              "nazwa": "Pedicure japoński",
+              "cena": "130"
+            }
           ]
         }
       ]

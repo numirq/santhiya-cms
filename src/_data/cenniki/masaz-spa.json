@@ -13,20 +13,50 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Masaż | 30 min | 60 min | 90 min",
+          "kolumna_nazwa": "Masaż",
+          "kolumny_cen": [
+            "30 min",
+            "60 min",
+            "90 min"
+          ],
           "wiersze": [
-            "Klasyczny | 130 | 170 | 210",
-            "Relaksacyjny | 130 | 170 | 210"
+            {
+              "nazwa": "Klasyczny",
+              "cena": "130",
+              "cena_2": "170",
+              "cena_3": "210"
+            },
+            {
+              "nazwa": "Relaksacyjny",
+              "cena": "130",
+              "cena_2": "170",
+              "cena_3": "210"
+            }
           ]
         },
         {
           "type": "tabela",
-          "kolumny": "Masaż bańką chińską | Cena",
+          "kolumna_nazwa": "Masaż bańką chińską",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "30 minut | 100",
-            "45 minut | 140",
-            "60 minut | 180",
-            "Do zabiegu lub masażu na ciało | 80"
+            {
+              "nazwa": "30 minut",
+              "cena": "100"
+            },
+            {
+              "nazwa": "45 minut",
+              "cena": "140"
+            },
+            {
+              "nazwa": "60 minut",
+              "cena": "180"
+            },
+            {
+              "nazwa": "Do zabiegu lub masażu na ciało",
+              "cena": "80"
+            }
           ]
         }
       ]
@@ -37,14 +67,35 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "Peeling ciała | 150",
-            "Peeling ciała z masażem | 290",
-            "Rytuał SPA (peeling, maska, masaż) | 350",
-            "Zabieg algowy Andre Zagozda | 290",
-            "Parafina na dłonie | 40",
-            "Parafina na dłonie do zabiegu SPA | 30"
+            {
+              "nazwa": "Peeling ciała",
+              "cena": "150"
+            },
+            {
+              "nazwa": "Peeling ciała z masażem",
+              "cena": "290"
+            },
+            {
+              "nazwa": "Rytuał SPA (peeling, maska, masaż)",
+              "cena": "350"
+            },
+            {
+              "nazwa": "Zabieg algowy Andre Zagozda",
+              "cena": "290"
+            },
+            {
+              "nazwa": "Parafina na dłonie",
+              "cena": "40"
+            },
+            {
+              "nazwa": "Parafina na dłonie do zabiegu SPA",
+              "cena": "30"
+            }
           ]
         }
       ]

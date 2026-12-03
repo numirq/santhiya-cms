@@ -35,18 +35,28 @@ function zajawka(p) {
   return words.length > 25 ? words.slice(0, 25).join(' ') + '…' : txt;
 }
 
-// tabela cen: "Zabieg | Cena" + wiersze "Nazwa | 120"; krótszy wiersz -> ostatnia komórka rozciąga się na resztę kolumn
-function tabelaCen(b) {
-  const kol = String(b.kolumny || '').split('|').map((s) => s.trim());
-  const th = kol.map((k) => `<th>${k}</th>`).join('');
+// tabela cen z panelu: nagłówek 1. kolumny + nagłówki kolumn z cenami; wiersz = { nazwa, cena, cena_2, cena_3 }.
+// Wiersz z mniejszą liczbą cen niż kolumn -> ostatnia komórka rozciąga się na resztę (np. „Upięcia | od 100”).
+function tabelaCen(b, md) {
+  const inl = (s) => md.renderInline(String(s ?? '').trim());
+  const kol = [b.kolumna_nazwa || 'Zabieg', ...((b.kolumny_cen && b.kolumny_cen.length) ? b.kolumny_cen : ['Cena'])];
+  const th = kol.map((k) => `<th>${inl(k)}</th>`).join('');
   const tr = (b.wiersze || []).map((w) => {
-    const c = String(w).split('|').map((s) => s.trim());
+    const c = [w.nazwa, w.cena, w.cena_2, w.cena_3].slice(0, kol.length);
+    while (c.length > 1 && (c[c.length - 1] === undefined || String(c[c.length - 1]).trim() === '')) c.pop();
     const tds = c.map((x, i) => (i === c.length - 1 && c.length < kol.length)
-      ? `<td colspan="${kol.length - c.length + 1}">${x}</td>` : `<td>${x}</td>`).join('');
+      ? `<td colspan="${kol.length - c.length + 1}">${inl(x)}</td>` : `<td>${inl(x)}</td>`).join('');
     return `<tr>${tds}</tr>`;
   }).join('');
   return `<figure class="wp-block-table is-style-price-list"><table><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></figure>`;
 }
+
+// identyfikator sekcji z nazwy (do menu skrótów), gdy w danych go nie ma
+const slugify = (s) => String(s || '').toLowerCase()
+  .replace(/ą/g, 'a').replace(/ć/g, 'c').replace(/ę/g, 'e').replace(/ł/g, 'l').replace(/ń/g, 'n')
+  .replace(/ó/g, 'o').replace(/ś/g, 's').replace(/[źż]/g, 'z')
+  .normalize('NFD').replace(/[̀-ͯ]/g, '')
+  .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'sekcja';
 
 // stronicowanie w stylu WordPressa (end_size 1, mid_size 2)
 function stronicowanie(pg) {
@@ -80,9 +90,15 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter('miesiacPL', miesiacPL);
   eleventyConfig.addFilter('wpBloki', wpBloki);
   eleventyConfig.addFilter('zajawka', zajawka);
-  eleventyConfig.addFilter('tabelaCen', tabelaCen);
+  eleventyConfig.addFilter('tabelaCen', (b) => tabelaCen(b, md));
   eleventyConfig.addFilter('stronicowanie', stronicowanie);
   eleventyConfig.addFilter('mdInline', (s) => md.renderInline(String(s || '')));
+  eleventyConfig.addFilter('slugify', slugify);
+  // tekst z edytora (może mieć kilka akapitów/list) -> HTML z klasami motywu; klasa „note” = mniejszy tekst uwagi
+  eleventyConfig.addFilter('mdBlok', (s, note) => {
+    const html = wpBloki(md.render(String(s || '')));
+    return note ? html.replace(/<p class="wp-block-paragraph">/g, '<p class="note wp-block-paragraph">') : html;
+  });
   eleventyConfig.addFilter('isoData', (d) => new Date(d).toISOString().slice(0, 10));
 
   eleventyConfig.addCollection('porady', (api) =>

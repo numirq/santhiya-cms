@@ -9,27 +9,87 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Twarz (broda, wąsik, baczki) | 120",
-            "Brwi | 40",
-            "Nos | 30",
-            "Wąsik | 50",
-            "Broda | 50",
-            "Szyja | 40",
-            "Pachy | 60",
-            "Ręce | 85",
-            "Klatka piersiowa | 100",
-            "Plecy | 145",
-            "Brzuch | 100",
-            "Bikini płytkie | 95",
-            "Bikini francuskie | 140",
-            "Bikini brazylijskie | 160",
-            "Bikini hollywood | 180",
-            "Pośladki | 120",
-            "Uda | 120",
-            "Łydki | 90",
-            "Całe nogi | 170"
+            {
+              "nazwa": "Twarz (broda, wąsik, baczki)",
+              "cena": "120"
+            },
+            {
+              "nazwa": "Brwi",
+              "cena": "40"
+            },
+            {
+              "nazwa": "Nos",
+              "cena": "30"
+            },
+            {
+              "nazwa": "Wąsik",
+              "cena": "50"
+            },
+            {
+              "nazwa": "Broda",
+              "cena": "50"
+            },
+            {
+              "nazwa": "Szyja",
+              "cena": "40"
+            },
+            {
+              "nazwa": "Pachy",
+              "cena": "60"
+            },
+            {
+              "nazwa": "Ręce",
+              "cena": "85"
+            },
+            {
+              "nazwa": "Klatka piersiowa",
+              "cena": "100"
+            },
+            {
+              "nazwa": "Plecy",
+              "cena": "145"
+            },
+            {
+              "nazwa": "Brzuch",
+              "cena": "100"
+            },
+            {
+              "nazwa": "Bikini płytkie",
+              "cena": "95"
+            },
+            {
+              "nazwa": "Bikini francuskie",
+              "cena": "140"
+            },
+            {
+              "nazwa": "Bikini brazylijskie",
+              "cena": "160"
+            },
+            {
+              "nazwa": "Bikini hollywood",
+              "cena": "180"
+            },
+            {
+              "nazwa": "Pośladki",
+              "cena": "120"
+            },
+            {
+              "nazwa": "Uda",
+              "cena": "120"
+            },
+            {
+              "nazwa": "Łydki",
+              "cena": "90"
+            },
+            {
+              "nazwa": "Całe nogi",
+              "cena": "170"
+            }
           ]
         }
       ]
@@ -40,18 +100,51 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pachy | 50",
-            "Ręce | 80",
-            "Przedramiona | 50",
-            "Klatka piersiowa | <strong>60-100</strong>",
-            "Plecy | <strong>80-120</strong>",
-            "Brzuch | 60",
-            "Pośladki | 70",
-            "Uda | 90",
-            "Łydki | 70",
-            "Całe nogi | 130"
+            {
+              "nazwa": "Pachy",
+              "cena": "50"
+            },
+            {
+              "nazwa": "Ręce",
+              "cena": "80"
+            },
+            {
+              "nazwa": "Przedramiona",
+              "cena": "50"
+            },
+            {
+              "nazwa": "Klatka piersiowa",
+              "cena": "**60-100**"
+            },
+            {
+              "nazwa": "Plecy",
+              "cena": "**80-120**"
+            },
+            {
+              "nazwa": "Brzuch",
+              "cena": "60"
+            },
+            {
+              "nazwa": "Pośladki",
+              "cena": "70"
+            },
+            {
+              "nazwa": "Uda",
+              "cena": "90"
+            },
+            {
+              "nazwa": "Łydki",
+              "cena": "70"
+            },
+            {
+              "nazwa": "Całe nogi",
+              "cena": "130"
+            }
           ]
         }
       ]

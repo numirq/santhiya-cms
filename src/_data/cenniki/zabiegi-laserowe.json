@@ -10,13 +10,31 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Twarz | 250",
-            "Policzki | 200",
-            "Dekolt | 200",
-            "Dłonie | 200",
-            "Pojedyncze przebarwienie 1-3 cm | 70"
+            {
+              "nazwa": "Twarz",
+              "cena": "250"
+            },
+            {
+              "nazwa": "Policzki",
+              "cena": "200"
+            },
+            {
+              "nazwa": "Dekolt",
+              "cena": "200"
+            },
+            {
+              "nazwa": "Dłonie",
+              "cena": "200"
+            },
+            {
+              "nazwa": "Pojedyncze przebarwienie 1-3 cm",
+              "cena": "70"
+            }
           ]
         }
       ]
@@ -28,16 +46,43 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedyncze naczynko | 100",
-            "Nos | <strong>200-300</strong>",
-            "Broda | <strong>200-300</strong>",
-            "Policzki | <strong>250-350</strong>",
-            "Twarz | <strong>300-400</strong>",
-            "Dekolt | <strong>300-400</strong>",
-            "Uda | <strong>300-500</strong>",
-            "Łydki | <strong>300-450</strong>"
+            {
+              "nazwa": "Pojedyncze naczynko",
+              "cena": "100"
+            },
+            {
+              "nazwa": "Nos",
+              "cena": "**200-300**"
+            },
+            {
+              "nazwa": "Broda",
+              "cena": "**200-300**"
+            },
+            {
+              "nazwa": "Policzki",
+              "cena": "**250-350**"
+            },
+            {
+              "nazwa": "Twarz",
+              "cena": "**300-400**"
+            },
+            {
+              "nazwa": "Dekolt",
+              "cena": "**300-400**"
+            },
+            {
+              "nazwa": "Uda",
+              "cena": "**300-500**"
+            },
+            {
+              "nazwa": "Łydki",
+              "cena": "**300-450**"
+            }
           ]
         },
         {
@@ -53,12 +98,27 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Nos | 100",
-            "Policzki | 150",
-            "Cała twarz | 200",
-            "Dekolt | 200"
+            {
+              "nazwa": "Nos",
+              "cena": "100"
+            },
+            {
+              "nazwa": "Policzki",
+              "cena": "150"
+            },
+            {
+              "nazwa": "Cała twarz",
+              "cena": "200"
+            },
+            {
+              "nazwa": "Dekolt",
+              "cena": "200"
+            }
           ]
         }
       ]
@@ -70,12 +130,27 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedyncze naczynko | 70",
-            "Twarz | 200",
-            "Policzki | 150",
-            "Nos | 100"
+            {
+              "nazwa": "Pojedyncze naczynko",
+              "cena": "70"
+            },
+            {
+              "nazwa": "Twarz",
+              "cena": "200"
+            },
+            {
+              "nazwa": "Policzki",
+              "cena": "150"
+            },
+            {
+              "nazwa": "Nos",
+              "cena": "100"
+            }
           ]
         }
       ]
@@ -87,10 +162,19 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Do 5 sztuk | <strong>50zł/szt</strong>",
-            "Powyżej 5 sztuk | <strong>25zł/szt</strong>"
+            {
+              "nazwa": "Do 5 sztuk",
+              "cena": "**50zł/szt**"
+            },
+            {
+              "nazwa": "Powyżej 5 sztuk",
+              "cena": "**25zł/szt**"
+            }
           ]
         }
       ]
@@ -102,13 +186,31 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Twarz | 600",
-            "Policzki | 400",
-            "Rozstępy | Od 200",
-            "Blizny | Od 200",
-            "Twarz, szyja dekolt | 1000"
+            {
+              "nazwa": "Twarz",
+              "cena": "600"
+            },
+            {
+              "nazwa": "Policzki",
+              "cena": "400"
+            },
+            {
+              "nazwa": "Rozstępy",
+              "cena": "Od 200"
+            },
+            {
+              "nazwa": "Blizny",
+              "cena": "Od 200"
+            },
+            {
+              "nazwa": "Twarz, szyja dekolt",
+              "cena": "1000"
+            }
           ]
         }
       ]
@@ -120,20 +222,59 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Twarz | 1000",
-            "Szyja | 380",
-            "Dekolt | 420",
-            "Okolica oczu | 300",
-            "Czoło | 300",
-            "Policzki | 450",
-            "Górna warga | 200",
-            "Bruzdy nosowo-wargowe | 200",
-            "Kurze łapki | 250",
-            "Lwie zmarszczki | 150",
-            "Dłonie | 400",
-            "Rozstępy / Blizny – w zależności od wielkości(1 impuls – ok.1cm2) | <strong>1 impuls – 6 zł</strong>"
+            {
+              "nazwa": "Twarz",
+              "cena": "1000"
+            },
+            {
+              "nazwa": "Szyja",
+              "cena": "380"
+            },
+            {
+              "nazwa": "Dekolt",
+              "cena": "420"
+            },
+            {
+              "nazwa": "Okolica oczu",
+              "cena": "300"
+            },
+            {
+              "nazwa": "Czoło",
+              "cena": "300"
+            },
+            {
+              "nazwa": "Policzki",
+              "cena": "450"
+            },
+            {
+              "nazwa": "Górna warga",
+              "cena": "200"
+            },
+            {
+              "nazwa": "Bruzdy nosowo-wargowe",
+              "cena": "200"
+            },
+            {
+              "nazwa": "Kurze łapki",
+              "cena": "250"
+            },
+            {
+              "nazwa": "Lwie zmarszczki",
+              "cena": "150"
+            },
+            {
+              "nazwa": "Dłonie",
+              "cena": "400"
+            },
+            {
+              "nazwa": "Rozstępy / Blizny – w zależności od wielkości(1 impuls – ok.1cm2)",
+              "cena": "**1 impuls – 6 zł**"
+            }
           ]
         }
       ]
@@ -149,14 +290,35 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Wąsik | 139",
-            "Broda | 199",
-            "Baczki* | 139",
-            "Policzki | 199",
-            "Szyja | 249",
-            "Twarz | 269"
+            {
+              "nazwa": "Wąsik",
+              "cena": "139"
+            },
+            {
+              "nazwa": "Broda",
+              "cena": "199"
+            },
+            {
+              "nazwa": "Baczki*",
+              "cena": "139"
+            },
+            {
+              "nazwa": "Policzki",
+              "cena": "199"
+            },
+            {
+              "nazwa": "Szyja",
+              "cena": "249"
+            },
+            {
+              "nazwa": "Twarz",
+              "cena": "269"
+            }
           ]
         },
         {
@@ -165,26 +327,83 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Dłonie | 159",
-            "Przedramiona | 269",
-            "Ramiona | 269",
-            "Całe nogi | 599",
-            "Łydki | 349",
-            "Uda | 349",
-            "Stopy | 99",
-            "Kark | 259",
-            "Plecy | <strong>od 379*</strong>",
-            "Klatka piersiowa | <strong>od 349*</strong>",
-            "Okolice sutków | 149",
-            "Brzuch | 299",
-            "Linia brzucha | 169",
-            "Bikini płytkie | 249",
-            "Bikini pełne | 299",
-            "Szpara pośladkowa | 199",
-            "Pośladki | 299",
-            "Pachy | 229"
+            {
+              "nazwa": "Dłonie",
+              "cena": "159"
+            },
+            {
+              "nazwa": "Przedramiona",
+              "cena": "269"
+            },
+            {
+              "nazwa": "Ramiona",
+              "cena": "269"
+            },
+            {
+              "nazwa": "Całe nogi",
+              "cena": "599"
+            },
+            {
+              "nazwa": "Łydki",
+              "cena": "349"
+            },
+            {
+              "nazwa": "Uda",
+              "cena": "349"
+            },
+            {
+              "nazwa": "Stopy",
+              "cena": "99"
+            },
+            {
+              "nazwa": "Kark",
+              "cena": "259"
+            },
+            {
+              "nazwa": "Plecy",
+              "cena": "**od 379\\***"
+            },
+            {
+              "nazwa": "Klatka piersiowa",
+              "cena": "**od 349\\***"
+            },
+            {
+              "nazwa": "Okolice sutków",
+              "cena": "149"
+            },
+            {
+              "nazwa": "Brzuch",
+              "cena": "299"
+            },
+            {
+              "nazwa": "Linia brzucha",
+              "cena": "169"
+            },
+            {
+              "nazwa": "Bikini płytkie",
+              "cena": "249"
+            },
+            {
+              "nazwa": "Bikini pełne",
+              "cena": "299"
+            },
+            {
+              "nazwa": "Szpara pośladkowa",
+              "cena": "199"
+            },
+            {
+              "nazwa": "Pośladki",
+              "cena": "299"
+            },
+            {
+              "nazwa": "Pachy",
+              "cena": "229"
+            }
           ]
         },
         {
@@ -197,15 +416,39 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Bikini* + pachy | 528",
-            "Łydki + pachy | 578",
-            "Łydki + bikini* + pachy | 877",
-            "Łydki + bikini* | 648",
-            "Pachy + broda + wąsik | 567",
-            "Broda + wąsik | 338",
-            "Całe nogi, bikini*, pachy | 1127"
+            {
+              "nazwa": "Bikini* + pachy",
+              "cena": "528"
+            },
+            {
+              "nazwa": "Łydki + pachy",
+              "cena": "578"
+            },
+            {
+              "nazwa": "Łydki + bikini* + pachy",
+              "cena": "877"
+            },
+            {
+              "nazwa": "Łydki + bikini*",
+              "cena": "648"
+            },
+            {
+              "nazwa": "Pachy + broda + wąsik",
+              "cena": "567"
+            },
+            {
+              "nazwa": "Broda + wąsik",
+              "cena": "338"
+            },
+            {
+              "nazwa": "Całe nogi, bikini*, pachy",
+              "cena": "1127"
+            }
           ]
         },
         {

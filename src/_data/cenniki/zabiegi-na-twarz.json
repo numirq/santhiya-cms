@@ -17,11 +17,23 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Wariant | Cena (zł)",
+          "kolumna_nazwa": "Wariant",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg | 280",
-            "Pakiet 5 zabiegów | 1 350",
-            "Pakiet 10 zabiegów | 2 500"
+            {
+              "nazwa": "Pojedynczy zabieg",
+              "cena": "280"
+            },
+            {
+              "nazwa": "Pakiet 5 zabiegów",
+              "cena": "1 350"
+            },
+            {
+              "nazwa": "Pakiet 10 zabiegów",
+              "cena": "2 500"
+            }
           ]
         },
         {
@@ -30,11 +42,23 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Wariant | Cena (zł)",
+          "kolumna_nazwa": "Wariant",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg | 300",
-            "Pakiet 5 zabiegów | 1 450",
-            "Pakiet 10 zabiegów | 2 800"
+            {
+              "nazwa": "Pojedynczy zabieg",
+              "cena": "300"
+            },
+            {
+              "nazwa": "Pakiet 5 zabiegów",
+              "cena": "1 450"
+            },
+            {
+              "nazwa": "Pakiet 10 zabiegów",
+              "cena": "2 800"
+            }
           ]
         }
       ]
@@ -49,11 +73,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Obszar | Zabieg | Pakiet 4",
+          "kolumna_nazwa": "Obszar",
+          "kolumny_cen": [
+            "Zabieg",
+            "Pakiet 4"
+          ],
           "wiersze": [
-            "Twarz / dekolt | 700 | 2 600",
-            "Szyja / owal | 500 | 1 800",
-            "Usta / podbródek | 400 | 1 400"
+            {
+              "nazwa": "Twarz / dekolt",
+              "cena": "700",
+              "cena_2": "2 600"
+            },
+            {
+              "nazwa": "Szyja / owal",
+              "cena": "500",
+              "cena_2": "1 800"
+            },
+            {
+              "nazwa": "Usta / podbródek",
+              "cena": "400",
+              "cena_2": "1 400"
+            }
           ]
         },
         {
@@ -62,20 +102,50 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Obszar | Zabieg | Pakiet 4",
+          "kolumna_nazwa": "Obszar",
+          "kolumny_cen": [
+            "Zabieg",
+            "Pakiet 4"
+          ],
           "wiersze": [
-            "Twarz + szyja | 1 100 | 4 200",
-            "Twarz + podbródek | 900 | 3 300",
-            "Szyja + podbródek | 700 | 2 400",
-            "Twarz + szyja + dekolt | 1 400 | 4 800",
-            "Szyja + dekolt + biust | 1 400 | 4 800"
+            {
+              "nazwa": "Twarz + szyja",
+              "cena": "1 100",
+              "cena_2": "4 200"
+            },
+            {
+              "nazwa": "Twarz + podbródek",
+              "cena": "900",
+              "cena_2": "3 300"
+            },
+            {
+              "nazwa": "Szyja + podbródek",
+              "cena": "700",
+              "cena_2": "2 400"
+            },
+            {
+              "nazwa": "Twarz + szyja + dekolt",
+              "cena": "1 400",
+              "cena_2": "4 800"
+            },
+            {
+              "nazwa": "Szyja + dekolt + biust",
+              "cena": "1 400",
+              "cena_2": "4 800"
+            }
           ]
         },
         {
           "type": "tabela",
-          "kolumny": "Dodatek | Cena",
+          "kolumna_nazwa": "Dodatek",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "Peeling wodny | 100"
+            {
+              "nazwa": "Peeling wodny",
+              "cena": "100"
+            }
           ]
         }
       ]
@@ -91,13 +161,43 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Obszar | Zabieg | Pakiet 4 | Pakiet 6",
+          "kolumna_nazwa": "Obszar",
+          "kolumny_cen": [
+            "Zabieg",
+            "Pakiet 4",
+            "Pakiet 6"
+          ],
           "wiersze": [
-            "Twarz | 450 | 1 600 | 2 150",
-            "Twarz + szyja | 600 | 2 200 | 3 150",
-            "Twarz + szyja + dekolt | 800 | 3 000 | 4 350",
-            "Szyja / owal | 350 | 1 200 | 1 500",
-            "Oczy / usta / podbródek / dekolt | 250 | 920 | 1 200"
+            {
+              "nazwa": "Twarz",
+              "cena": "450",
+              "cena_2": "1 600",
+              "cena_3": "2 150"
+            },
+            {
+              "nazwa": "Twarz + szyja",
+              "cena": "600",
+              "cena_2": "2 200",
+              "cena_3": "3 150"
+            },
+            {
+              "nazwa": "Twarz + szyja + dekolt",
+              "cena": "800",
+              "cena_2": "3 000",
+              "cena_3": "4 350"
+            },
+            {
+              "nazwa": "Szyja / owal",
+              "cena": "350",
+              "cena_2": "1 200",
+              "cena_3": "1 500"
+            },
+            {
+              "nazwa": "Oczy / usta / podbródek / dekolt",
+              "cena": "250",
+              "cena_2": "920",
+              "cena_3": "1 200"
+            }
           ]
         }
       ]
@@ -113,16 +213,43 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Obszar | Cena",
+          "kolumna_nazwa": "Obszar",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "Twarz | 1 200",
-            "Twarz + szyja | 1 400",
-            "Twarz + szyja + dekolt | 1 600",
-            "Szyja | 1 000",
-            "Dekolt | 1 200",
-            "Owal | 700",
-            "Okolica oka | 550",
-            "Skóra głowy | 900"
+            {
+              "nazwa": "Twarz",
+              "cena": "1 200"
+            },
+            {
+              "nazwa": "Twarz + szyja",
+              "cena": "1 400"
+            },
+            {
+              "nazwa": "Twarz + szyja + dekolt",
+              "cena": "1 600"
+            },
+            {
+              "nazwa": "Szyja",
+              "cena": "1 000"
+            },
+            {
+              "nazwa": "Dekolt",
+              "cena": "1 200"
+            },
+            {
+              "nazwa": "Owal",
+              "cena": "700"
+            },
+            {
+              "nazwa": "Okolica oka",
+              "cena": "550"
+            },
+            {
+              "nazwa": "Skóra głowy",
+              "cena": "900"
+            }
           ]
         }
       ]
@@ -137,10 +264,19 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "Rejuvenate — z kwasem hialuronowym | 550",
-            "Booster Antioxidant — z witaminą C lub kolagenem | 600"
+            {
+              "nazwa": "Rejuvenate — z kwasem hialuronowym",
+              "cena": "550"
+            },
+            {
+              "nazwa": "Booster Antioxidant — z witaminą C lub kolagenem",
+              "cena": "600"
+            }
           ]
         },
         {
@@ -149,12 +285,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Obszar | Cena",
+          "kolumna_nazwa": "Obszar",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "Twarz | 300",
-            "Twarz — pakiet 3 zabiegów | 750",
-            "Twarz + szyja | 400",
-            "Twarz + szyja + dekolt | 500"
+            {
+              "nazwa": "Twarz",
+              "cena": "300"
+            },
+            {
+              "nazwa": "Twarz — pakiet 3 zabiegów",
+              "cena": "750"
+            },
+            {
+              "nazwa": "Twarz + szyja",
+              "cena": "400"
+            },
+            {
+              "nazwa": "Twarz + szyja + dekolt",
+              "cena": "500"
+            }
           ]
         }
       ]
@@ -169,12 +320,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Obszar | Cena",
+          "kolumna_nazwa": "Obszar",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "Twarz | 350",
-            "Twarz + szyja | 450",
-            "Twarz + szyja + dekolt | 550",
-            "Ampułka do zabiegu | 50"
+            {
+              "nazwa": "Twarz",
+              "cena": "350"
+            },
+            {
+              "nazwa": "Twarz + szyja",
+              "cena": "450"
+            },
+            {
+              "nazwa": "Twarz + szyja + dekolt",
+              "cena": "550"
+            },
+            {
+              "nazwa": "Ampułka do zabiegu",
+              "cena": "50"
+            }
           ]
         },
         {
@@ -183,10 +349,19 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "GlowMe — kwas ferulowy, mezokoktajl z witaminą C i maska nawilżająca | 290",
-            "Relaksujący zabieg witaminowy — peeling, masaż z ampułką witaminową i maska | 200"
+            {
+              "nazwa": "GlowMe — kwas ferulowy, mezokoktajl z witaminą C i maska nawilżająca",
+              "cena": "290"
+            },
+            {
+              "nazwa": "Relaksujący zabieg witaminowy — peeling, masaż z ampułką witaminową i maska",
+              "cena": "200"
+            }
           ]
         }
       ]
@@ -198,16 +373,43 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Peeling | Cena",
+          "kolumna_nazwa": "Peeling",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "M-Peel Exfoliation (30% mandelic, 10% azelaic) | 220",
-            "G-Peel (40% glycolic) | 220",
-            "P-Peel (39% pyruvic, 5% lactic) | 220",
-            "A-Peel (arginine 20%, lactic 20%, urea 5%) | 220",
-            "F-Peel (10% ferulic, 5% phloretin, 5% lactic) | 220",
-            "R-Peel (retinol 4%, Age-Defying Complex) | 290",
-            "Plecy | od 250",
-            "Kwasy do zabiegu | 110"
+            {
+              "nazwa": "M-Peel Exfoliation (30% mandelic, 10% azelaic)",
+              "cena": "220"
+            },
+            {
+              "nazwa": "G-Peel (40% glycolic)",
+              "cena": "220"
+            },
+            {
+              "nazwa": "P-Peel (39% pyruvic, 5% lactic)",
+              "cena": "220"
+            },
+            {
+              "nazwa": "A-Peel (arginine 20%, lactic 20%, urea 5%)",
+              "cena": "220"
+            },
+            {
+              "nazwa": "F-Peel (10% ferulic, 5% phloretin, 5% lactic)",
+              "cena": "220"
+            },
+            {
+              "nazwa": "R-Peel (retinol 4%, Age-Defying Complex)",
+              "cena": "290"
+            },
+            {
+              "nazwa": "Plecy",
+              "cena": "od 250"
+            },
+            {
+              "nazwa": "Kwasy do zabiegu",
+              "cena": "110"
+            }
           ]
         }
       ]
@@ -219,14 +421,35 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "Manualne oczyszczanie cery z maską | 220",
-            "Manualne oczyszczanie pleców z maską | 350",
-            "Peeling kawitacyjny | 140",
-            "Peeling kawitacyjny z mezoterapią bezigłową | 210",
-            "Peeling kawitacyjny do zabiegu | 80",
-            "Dodatkowa maska do zabiegu | 60"
+            {
+              "nazwa": "Manualne oczyszczanie cery z maską",
+              "cena": "220"
+            },
+            {
+              "nazwa": "Manualne oczyszczanie pleców z maską",
+              "cena": "350"
+            },
+            {
+              "nazwa": "Peeling kawitacyjny",
+              "cena": "140"
+            },
+            {
+              "nazwa": "Peeling kawitacyjny z mezoterapią bezigłową",
+              "cena": "210"
+            },
+            {
+              "nazwa": "Peeling kawitacyjny do zabiegu",
+              "cena": "80"
+            },
+            {
+              "nazwa": "Dodatkowa maska do zabiegu",
+              "cena": "60"
+            }
           ]
         },
         {
@@ -235,11 +458,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Obszar | Osobno | Do zabiegu",
+          "kolumna_nazwa": "Obszar",
+          "kolumny_cen": [
+            "Osobno",
+            "Do zabiegu"
+          ],
           "wiersze": [
-            "Twarz | 140 | 100",
-            "Twarz + szyja | 160 | 125",
-            "Twarz + szyja + dekolt | 190 | 150"
+            {
+              "nazwa": "Twarz",
+              "cena": "140",
+              "cena_2": "100"
+            },
+            {
+              "nazwa": "Twarz + szyja",
+              "cena": "160",
+              "cena_2": "125"
+            },
+            {
+              "nazwa": "Twarz + szyja + dekolt",
+              "cena": "190",
+              "cena_2": "150"
+            }
           ]
         }
       ]
@@ -250,12 +489,32 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Czas (min) | Cena",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Czas (min)",
+            "Cena"
+          ],
           "wiersze": [
-            "Masaż twarzy | 25 | 80",
-            "Masaż twarzy | 35 | 90",
-            "Masaż twarzy z maską | 45 | 120",
-            "Masaż twarzy z maską | 55 | 140"
+            {
+              "nazwa": "Masaż twarzy",
+              "cena": "25",
+              "cena_2": "80"
+            },
+            {
+              "nazwa": "Masaż twarzy",
+              "cena": "35",
+              "cena_2": "90"
+            },
+            {
+              "nazwa": "Masaż twarzy z maską",
+              "cena": "45",
+              "cena_2": "120"
+            },
+            {
+              "nazwa": "Masaż twarzy z maską",
+              "cena": "55",
+              "cena_2": "140"
+            }
           ]
         }
       ]
@@ -267,13 +526,31 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Usługa | Cena",
+          "kolumna_nazwa": "Usługa",
+          "kolumny_cen": [
+            "Cena"
+          ],
           "wiersze": [
-            "Henna brwi | 35",
-            "Henna rzęs | 30",
-            "Regulacja | 25",
-            "Henna komplet (regulacja pęsetą) | 50",
-            "Henna komplet (regulacja woskiem) | 80"
+            {
+              "nazwa": "Henna brwi",
+              "cena": "35"
+            },
+            {
+              "nazwa": "Henna rzęs",
+              "cena": "30"
+            },
+            {
+              "nazwa": "Regulacja",
+              "cena": "25"
+            },
+            {
+              "nazwa": "Henna komplet (regulacja pęsetą)",
+              "cena": "50"
+            },
+            {
+              "nazwa": "Henna komplet (regulacja woskiem)",
+              "cena": "80"
+            }
           ]
         }
       ]

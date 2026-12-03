@@ -220,24 +220,24 @@ ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:
 <p class="wp-block-paragraph"><a href="/cennik/">← Wszystkie cenniki</a></p>
 {% if c.menu_skrotow %}
 <ul class="wp-block-list chip-nav is-scroll">
-{% for s in c.sekcje %}<li><a href="#{{ s.id }}">{{ s.skrot or s.tytul }}</a></li>
+{% for s in c.sekcje %}<li><a href="#{{ s.id or (s.tytul | slugify) }}">{{ s.skrot or s.tytul }}</a></li>
 {% endfor %}</ul>
 {% endif %}
-{% for w in c.wstep %}<p class="wp-block-paragraph">{{ w | mdInline | safe }}</p>
+{% for w in c.wstep %}{{ w | mdBlok | safe }}
 {% endfor %}
 {% for s in c.sekcje %}
 <div class="wp-block-group price-section has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<h2 class="wp-block-heading" id="{{ s.id }}">{{ s.tytul }}</h2>
+<h2 class="wp-block-heading" id="{{ s.id or (s.tytul | slugify) }}">{{ s.tytul }}</h2>
 {% for b in s.bloki %}
 {% if b.type == "naglowek" %}<h3 class="wp-block-heading">{{ b.tekst }}</h3>
-{% elif b.type == "opis" %}<p class="wp-block-paragraph">{{ b.tekst | mdInline | safe }}</p>
-{% elif b.type == "uwaga" %}<p class="note wp-block-paragraph">{{ b.tekst | mdInline | safe }}</p>
+{% elif b.type == "opis" %}{{ b.tekst | mdBlok | safe }}
+{% elif b.type == "uwaga" %}{{ b.tekst | mdBlok(true) | safe }}
 {% elif b.type == "tabela" %}{{ b | tabelaCen | safe }}
 {% elif b.type == "html" %}{{ b.html | safe }}
 {% endif %}{% endfor %}
 </div>
 {% endfor %}
-{% for n in c.stopka %}<p class="note wp-block-paragraph">{{ n | mdInline | safe }}</p>
+{% for n in c.stopka %}{{ n | mdBlok(true) | safe }}
 {% endfor %}
 {% if c.notka_niania %}<p class="note wp-block-paragraph">W czasie wizyty dzieckiem bezpłatnie zajmie się doświadczona niania. Zgłoś to przy umawianiu wizyty.</p>{% endif %}
 </div>

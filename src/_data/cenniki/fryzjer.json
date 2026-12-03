@@ -9,22 +9,75 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Włosy Krótkie | Włosy Średnie | Włosy Długie",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Włosy Krótkie",
+            "Włosy Średnie",
+            "Włosy Długie"
+          ],
           "wiersze": [
-            "Koloryzacja 1 kolor | 220 | 240 | 260",
-            "Koloryzacja wegańska 1 kolor | 260 | 280 | 310",
-            "Koloryzacja + refleksy | od 280",
-            "Strzyżenie damskie | 80 | 90 | 100",
-            "Upięcia | od 100",
-            "Dekoloryzacja + koloryzacja | od 300",
-            "Modelowanie | 80",
-            "Strzyżenie grzywki | 20",
-            "Loki | 100",
-            "OMBRE/SOMBRE | od 300",
-            "BALAYAGE | od 290",
-            "Zabieg nawilżający <br>i regenerujący włosy | 100",
-            "Peeling skóry głowy + zabieg odżywiający | 120",
-            "Strzyżenie męskie | 60"
+            {
+              "nazwa": "Koloryzacja 1 kolor",
+              "cena": "220",
+              "cena_2": "240",
+              "cena_3": "260"
+            },
+            {
+              "nazwa": "Koloryzacja wegańska 1 kolor",
+              "cena": "260",
+              "cena_2": "280",
+              "cena_3": "310"
+            },
+            {
+              "nazwa": "Koloryzacja + refleksy",
+              "cena": "od 280"
+            },
+            {
+              "nazwa": "Strzyżenie damskie",
+              "cena": "80",
+              "cena_2": "90",
+              "cena_3": "100"
+            },
+            {
+              "nazwa": "Upięcia",
+              "cena": "od 100"
+            },
+            {
+              "nazwa": "Dekoloryzacja + koloryzacja",
+              "cena": "od 300"
+            },
+            {
+              "nazwa": "Modelowanie",
+              "cena": "80"
+            },
+            {
+              "nazwa": "Strzyżenie grzywki",
+              "cena": "20"
+            },
+            {
+              "nazwa": "Loki",
+              "cena": "100"
+            },
+            {
+              "nazwa": "OMBRE/SOMBRE",
+              "cena": "od 300"
+            },
+            {
+              "nazwa": "BALAYAGE",
+              "cena": "od 290"
+            },
+            {
+              "nazwa": "Zabieg nawilżający i regenerujący włosy",
+              "cena": "100"
+            },
+            {
+              "nazwa": "Peeling skóry głowy + zabieg odżywiający",
+              "cena": "120"
+            },
+            {
+              "nazwa": "Strzyżenie męskie",
+              "cena": "60"
+            }
           ]
         }
       ]
@@ -35,9 +88,15 @@
       "bloki": [
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Strzyżenie dziecięce (dzieci do 6 lat) | 50"
+            {
+              "nazwa": "Strzyżenie dziecięce (dzieci do 6 lat)",
+              "cena": "50"
+            }
           ]
         }
       ]

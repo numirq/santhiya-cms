@@ -45,11 +45,15 @@ npm run build   # gotowa strona do wgrania -> folder _site/
 > Jeśli nowo dodana porada nie pojawi się od razu w podglądzie, zamknij okno „podgląd strony” i uruchom je ponownie. Na hostingu strona i tak buduje się zawsze od zera.
 
 ### Jak używać panelu
-- **Nowa porada:** Porady eksperta → „Nowa”. Tytuł, data, zdjęcie (przeciągnij plik), treść → **Zapisz**.
-  Adres powstaje z tytułu (bez polskich znaków). Zajawka jest opcjonalna — pusta = początek treści.
-- **Zmiana ceny:** Cenniki → wybierz cennik → rozwiń sekcję → rozwiń „Tabela cen” → popraw wiersz, np. `Manicure klasyczny | 60`.
-  Kolumny rozdziela znak `|`. Wiersz z mniejszą liczbą komórek niż kolumn rozciąga ostatnią komórkę (np. `Upięcia | od 100`).
-- **Nowa sekcja cennika / nagłówek / uwaga:** „Dodaj nowy zawartość” i wybierz typ bloku.
+- **Nowa porada:** Porady eksperta → „Nowa”. Tytuł, zdjęcie (przeciągnij plik), treść w zwykłym edytorze → **Zapisz**.
+  Data ustawia się sama na „teraz”. Adres strony powstaje z tytułu. „Krótki opis na liście” możesz zostawić pusty.
+- **Zmiana ceny:** Cenniki → wybierz cennik → rozwiń sekcję → rozwiń „Tabela cen” → kliknij pozycję (np. „Manicure klasyczny: 60”)
+  → popraw pole **Cena** → **Zapisz**. Cenę wpisuj bez „zł” (np. `120` albo `od 280`).
+- **Nowy zabieg w cenniku:** w tabeli „Dodaj pozycję”, wpisz nazwę zabiegu i cenę. Kolejność zmienisz, przeciągając pozycje.
+- **Tabele z kilkoma kolumnami cen** (np. fryzjer: włosy krótkie / średnie / długie): wypełnij „Cena”, „Cena w 2. kolumnie”, „Cena w 3. kolumnie”.
+  Jeśli wpiszesz tylko „Cena”, zajmie ona całą szerokość wiersza (np. „Upięcia: od 100”).
+- **Nowa sekcja / śródtytuł / opis / uwaga:** „Dodaj sekcję” albo w sekcji „Dodaj element” i wybierz rodzaj.
+- Po **Zapisz** strona odświeża się w internecie po ok. 1–2 minutach.
 
 ---
 

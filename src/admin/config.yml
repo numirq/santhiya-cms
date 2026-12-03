@@ -1,7 +1,5 @@
 # Panel Santhiya — konfiguracja (Sveltia CMS, format zgodny z Decap CMS)
-# Dokumentacja: https://github.com/sveltia/sveltia-cms  oraz  https://decapcms.org/docs/configuration-options/
-
-locale: pl
+# Dokumentacja: https://sveltiacms.app/en/docs  (pola formularzy: „widgets”)
 
 # Panel zapisuje zmiany jako commity w tym repozytorium GitHub; po każdym zapisie
 # akcja GitHub sama przebudowuje i publikuje stronę (ok. 1–2 min).
@@ -16,13 +14,11 @@ backend:
     uploadMedia: 'Zdjęcie: {{path}}'
     deleteMedia: 'Usunięto zdjęcie: {{path}}'
 
-# Praca lokalna: `npm start`, potem http://localhost:8080/admin/ → „Pracuj z lokalnym repozytorium” (Chrome/Edge).
-local_backend: true
-
 # Adres strony (link „Zobacz stronę” w panelu). Po przejściu na domenę zmień na https://santhiya.pl
 site_url: https://malfajt.github.io/santhiya-cms/
 display_url: https://malfajt.github.io/santhiya-cms/
-logo_url: ../wp-content/themes/santhiya/assets/images/logo.png
+logo:
+  src: ../wp-content/themes/santhiya/assets/images/logo.png
 
 media_folder: src/wp-content/uploads/cms
 public_folder: /wp-content/uploads/cms
@@ -33,11 +29,12 @@ slug:
   sanitize_replacement: '-'
 
 collections:
-  # ---------------------------------------------------------------- PORADY
+  # ================================================================ PORADY
   - name: porady
     label: Porady eksperta
     label_singular: poradę
-    description: Wpisy z działu „Porady eksperta”. Najnowsza porada pokazuje się też na stronie głównej jako „Porada miesiąca”.
+    icon: article
+    description: Tutaj dodajesz i poprawiasz porady. Najnowsza porada pokazuje się też na stronie głównej jako „Porada miesiąca”.
     folder: src/porady/wpisy
     create: true
     delete: true
@@ -45,27 +42,54 @@ collections:
     format: frontmatter
     slug: '{{slug}}'
     summary: '{{title}}'
-    sortable_fields: ['date', 'title']
+    thumbnail: image
+    sortable_fields:
+      fields: [date, title]
+      default: { field: date, direction: descending }
     fields:
-      - { label: Tytuł, name: title, widget: string }
+      - label: Tytuł porady
+        name: title
+        widget: string
+        hint: Krótki i konkretny, np. „Jak zadbać o skórę zimą?”.
       - label: Data publikacji
         name: date
         widget: datetime
         format: 'YYYY-MM-DDTHH:mm:ssZ'
         date_format: 'DD.MM.YYYY'
         time_format: 'HH:mm'
-        hint: Porady są ułożone od najnowszej. Data w przyszłości też się pokaże.
-      - { label: Zdjęcie główne, name: image, widget: image, required: false, hint: 'Najlepiej poziome, min. 1200 px szerokości.' }
-      - { label: Opis zdjęcia, name: image_alt, widget: string, required: false, hint: 'Co widać na zdjęciu (dla osób niewidomych i Google). Puste = tytuł porady.' }
-      - { label: Kadrowanie zdjęcia, name: image_position, widget: string, required: false, hint: 'Zwykle puste. Np. „62% 50%” przesuwa kadr w prawo.' }
-      - { label: Zajawka, name: excerpt, widget: text, required: false, hint: 'Krótki tekst na liście porad. Puste = początek treści.' }
-      - { label: Treść, name: body, widget: markdown, buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote], editor_components: [image] }
+        default: '{{now}}'
+        hint: Porady na stronie są ułożone od najnowszej.
+      - label: Zdjęcie
+        name: image
+        widget: image
+        required: false
+        hint: Przeciągnij zdjęcie z komputera. Najlepiej poziome i duże (min. 1200 px szerokości).
+      - label: Co widać na zdjęciu?
+        name: image_alt
+        widget: string
+        required: false
+        hint: Jedno zdanie, np. „Kobieta nakłada krem na dłonie”. Pomaga w Google i osobom niewidomym. Puste = tytuł porady.
+      - label: Treść porady
+        name: body
+        widget: markdown
+        modes: [rich_text]
+        buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote]
+        editor_components: [image]
+        hint: Pisz jak w zwykłym edytorze. Śródtytuły ustawisz przyciskiem „H”.
+      - label: Krótki opis na liście porad
+        name: excerpt
+        widget: text
+        required: false
+        hint: Możesz zostawić puste — wtedy pokaże się początek treści.
+      # pole techniczne — zachowuje istniejące ustawienie kadru zdjęcia
+      - { label: Kadrowanie zdjęcia, name: image_position, widget: hidden }
 
-  # ---------------------------------------------------------------- CENNIKI
+  # ================================================================ CENNIKI
   - name: cenniki
     label: Cenniki
     label_singular: cennik
-    description: Ceny zabiegów. Tabela — kolumny i wiersze rozdzielaj znakiem „|”.
+    icon: payments
+    description: Ceny zabiegów. Otwórz cennik, rozwiń sekcję, potem tabelę — i popraw cenę przy zabiegu.
     editor: { preview: false }
     files:
       - label: Makijaż
@@ -74,39 +98,62 @@ collections:
         fields: &pola_cennika
           - { label: Tytuł strony, name: tytul, widget: string }
           - { label: Adres strony, name: slug, widget: hidden }
-          - { label: Pokaż menu skrótów do sekcji, name: menu_skrotow, widget: boolean, required: false, default: false }
-          - label: Wstęp
-            name: wstep
-            widget: list
-            required: false
-            collapsed: false
-            field: { label: Akapit, name: akapit, widget: text }
-          - label: Sekcje
+          - label: Sekcje cennika
             name: sekcje
             widget: list
+            label_singular: sekcję
             summary: '{{fields.tytul}}'
+            collapsed: true
             fields:
-              - { label: Nazwa sekcji, name: tytul, widget: string }
-              - { label: Identyfikator (do linków), name: id, widget: string, hint: 'Małe litery bez polskich znaków, np. „masaz-twarzy”.' }
-              - { label: Krótka nazwa w menu skrótów, name: skrot, widget: string, required: false }
-              - label: Zawartość
+              - { label: Nazwa sekcji, name: tytul, widget: string, hint: 'Np. „Manicure”.' }
+              - { label: Identyfikator, name: id, widget: hidden }
+              - label: Krótka nazwa w menu na górze strony
+                name: skrot
+                widget: string
+                required: false
+                hint: Opcjonalnie — tylko gdy nazwa sekcji jest długa.
+              - label: Zawartość sekcji
                 name: bloki
                 widget: list
+                label_singular: element
                 types:
                   - label: Tabela cen
                     name: tabela
                     widget: object
-                    summary: '{{fields.kolumny}}'
+                    summary: 'Tabela cen ({{fields.kolumna_nazwa}})'
                     fields:
-                      - { label: Nagłówki kolumn, name: kolumny, widget: string, default: 'Zabieg | Cena', hint: 'Oddzielone „|”, np. „Zabieg | Cena (zł)”.' }
-                      - label: Wiersze
+                      - label: Pozycje w cenniku
                         name: wiersze
                         widget: list
-                        collapsed: false
-                        add_to_top: false
-                        field: { label: Wiersz, name: wiersz, widget: string }
-                        hint: 'Np. „Manicure klasyczny | 60”. Jeśli wiersz ma mniej komórek niż kolumn, ostatnia komórka rozciąga się na resztę.'
-                  - label: Nagłówek
+                        label_singular: pozycję
+                        summary: '{{fields.nazwa}}: {{fields.cena}}'
+                        collapsed: true
+                        hint: Kliknij pozycję, żeby zmienić nazwę lub cenę. Kolejność zmienisz, przeciągając pozycje.
+                        fields:
+                          - { label: Zabieg, name: nazwa, widget: string }
+                          - label: Cena
+                            name: cena
+                            widget: string
+                            required: false
+                            hint: 'Sama liczba, np. 120, albo tekst, np. „od 280”. Bez „zł”.'
+                          - label: Cena w 2. kolumnie
+                            name: cena_2
+                            widget: string
+                            required: false
+                            hint: Tylko w tabelach z kilkoma kolumnami cen (np. włosy krótkie / średnie / długie). Zwykle puste.
+                          - { label: Cena w 3. kolumnie, name: cena_3, widget: string, required: false }
+                      - label: Nagłówek pierwszej kolumny
+                        name: kolumna_nazwa
+                        widget: string
+                        default: Zabieg
+                      - label: Nagłówki kolumn z cenami
+                        name: kolumny_cen
+                        widget: list
+                        default: [Cena]
+                        max: 3
+                        hint: Zwykle jedna kolumna „Cena”. Kilka kolumn tylko gdy cena zależy np. od długości włosów.
+                        field: { label: Nagłówek kolumny, name: naglowek, widget: string }
+                  - label: Śródtytuł
                     name: naglowek
                     widget: object
                     summary: '{{fields.tekst}}'
@@ -115,23 +162,38 @@ collections:
                     name: opis
                     widget: object
                     summary: '{{fields.tekst}}'
-                    fields: [{ label: Tekst, name: tekst, widget: text, hint: '**pogrubienie**, *kursywa*' }]
+                    fields:
+                      - { label: Tekst, name: tekst, widget: markdown, modes: [rich_text], buttons: [bold, italic, link, bulleted-list], editor_components: [] }
                   - label: Uwaga (mniejszy tekst)
                     name: uwaga
                     widget: object
                     summary: '{{fields.tekst}}'
-                    fields: [{ label: Tekst, name: tekst, widget: text }]
-                  - label: Własny kod HTML
-                    name: html
-                    widget: object
-                    fields: [{ label: HTML, name: html, widget: text }]
-          - label: Uwagi na końcu
+                    fields:
+                      - { label: Tekst, name: tekst, widget: markdown, modes: [rich_text], buttons: [bold, italic, link], editor_components: [] }
+          - label: Tekst na początku strony
+            name: wstep
+            widget: list
+            required: false
+            label_singular: akapit
+            field: { label: Akapit, name: akapit, widget: markdown, modes: [rich_text], buttons: [bold, italic, link], editor_components: [] }
+          - label: Uwagi na końcu strony
             name: stopka
             widget: list
             required: false
-            collapsed: false
-            field: { label: Uwaga, name: uwaga, widget: text }
-          - { label: Pokaż notkę o bezpłatnej niani, name: notka_niania, widget: boolean, required: false, default: true }
+            label_singular: uwagę
+            field: { label: Uwaga, name: uwaga, widget: markdown, modes: [rich_text], buttons: [bold, italic, link], editor_components: [] }
+          - label: Menu skrótów do sekcji
+            name: menu_skrotow
+            widget: boolean
+            required: false
+            default: false
+            hint: Pokazuje na górze strony przyciski prowadzące do sekcji — przydatne przy długich cennikach.
+          - label: Informacja o bezpłatnej niani
+            name: notka_niania
+            widget: boolean
+            required: false
+            default: true
+            hint: Krótka notka na końcu cennika.
       - { label: Fryzjer, name: fryzjer, file: src/_data/cenniki/fryzjer.json, fields: *pola_cennika }
       - { label: Depilacja woskiem, name: depilacja-woskiem, file: src/_data/cenniki/depilacja-woskiem.json, fields: *pola_cennika }
       - { label: Stylizacja paznokci, name: stylizacja-paznokci, file: src/_data/cenniki/stylizacja-paznokci.json, fields: *pola_cennika }

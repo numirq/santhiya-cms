@@ -15,12 +15,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg na obszar: <strong>brzuch/ boczki/ pośladki/ uda (przód/ tył/ strona wewnętrzna)/ łydki/ ramiona</strong> | 300",
-            "Pakiet 6 zabiegów | 1 200",
-            "Pakiet 10 zabiegów | 1 500",
-            "Pakiet 16 zabiegów | 2 080"
+            {
+              "nazwa": "Pojedynczy zabieg na obszar: **brzuch/ boczki/ pośladki/ uda (przód/ tył/ strona wewnętrzna)/ łydki/ ramiona**",
+              "cena": "300"
+            },
+            {
+              "nazwa": "Pakiet 6 zabiegów",
+              "cena": "1 200"
+            },
+            {
+              "nazwa": "Pakiet 10 zabiegów",
+              "cena": "1 500"
+            },
+            {
+              "nazwa": "Pakiet 16 zabiegów",
+              "cena": "2 080"
+            }
           ]
         }
       ]
@@ -39,12 +54,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg | 280",
-            "Pakiet 5 zabiegów | 1 250",
-            "Pakiet 10 zabiegów | 2 300",
-            "Pakiet 15 zabiegów | 3 100"
+            {
+              "nazwa": "Pojedynczy zabieg",
+              "cena": "280"
+            },
+            {
+              "nazwa": "Pakiet 5 zabiegów",
+              "cena": "1 250"
+            },
+            {
+              "nazwa": "Pakiet 10 zabiegów",
+              "cena": "2 300"
+            },
+            {
+              "nazwa": "Pakiet 15 zabiegów",
+              "cena": "3 100"
+            }
           ]
         },
         {
@@ -53,12 +83,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg | 300",
-            "Pakiet 5 zabiegów | 1 400",
-            "Pakiet 10 zabiegów | 2 500",
-            "Pakiet 15 zabiegów | 3 500"
+            {
+              "nazwa": "Pojedynczy zabieg",
+              "cena": "300"
+            },
+            {
+              "nazwa": "Pakiet 5 zabiegów",
+              "cena": "1 400"
+            },
+            {
+              "nazwa": "Pakiet 10 zabiegów",
+              "cena": "2 500"
+            },
+            {
+              "nazwa": "Pakiet 15 zabiegów",
+              "cena": "3 500"
+            }
           ]
         },
         {
@@ -67,12 +112,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg | 350",
-            "Pakiet 5 zabiegów | 1 650",
-            "Pakiet 10 zabiegów | 2 900",
-            "Pakiet 15 zabiegów | 3 900"
+            {
+              "nazwa": "Pojedynczy zabieg",
+              "cena": "350"
+            },
+            {
+              "nazwa": "Pakiet 5 zabiegów",
+              "cena": "1 650"
+            },
+            {
+              "nazwa": "Pakiet 10 zabiegów",
+              "cena": "2 900"
+            },
+            {
+              "nazwa": "Pakiet 15 zabiegów",
+              "cena": "3 900"
+            }
           ]
         },
         {
@@ -81,12 +141,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg | 400",
-            "Pakiet 5 zabiegów | 1 900",
-            "Pakiet 10 zabiegów | 3 500",
-            "Pakiet 15 zabiegów | 4 800"
+            {
+              "nazwa": "Pojedynczy zabieg",
+              "cena": "400"
+            },
+            {
+              "nazwa": "Pakiet 5 zabiegów",
+              "cena": "1 900"
+            },
+            {
+              "nazwa": "Pakiet 10 zabiegów",
+              "cena": "3 500"
+            },
+            {
+              "nazwa": "Pakiet 15 zabiegów",
+              "cena": "4 800"
+            }
           ]
         },
         {
@@ -95,11 +170,23 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg | 250",
-            "Pakiet 10 zabiegów | 2 100",
-            "Pakiet 15 zabiegów | 2 700"
+            {
+              "nazwa": "Pojedynczy zabieg",
+              "cena": "250"
+            },
+            {
+              "nazwa": "Pakiet 10 zabiegów",
+              "cena": "2 100"
+            },
+            {
+              "nazwa": "Pakiet 15 zabiegów",
+              "cena": "2 700"
+            }
           ]
         },
         {
@@ -108,11 +195,23 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg | 100",
-            "Pakiet 10 zabiegów | 900",
-            "Pakiet 15 zabiegów | 1 200"
+            {
+              "nazwa": "Pojedynczy zabieg",
+              "cena": "100"
+            },
+            {
+              "nazwa": "Pakiet 10 zabiegów",
+              "cena": "900"
+            },
+            {
+              "nazwa": "Pakiet 15 zabiegów",
+              "cena": "1 200"
+            }
           ]
         }
       ]
@@ -128,11 +227,23 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Drenaż limfatyczny | 90",
-            "Pakiet 6 zabiegów | 480",
-            "Pakiet 12 zabiegów | 840"
+            {
+              "nazwa": "Drenaż limfatyczny",
+              "cena": "90"
+            },
+            {
+              "nazwa": "Pakiet 6 zabiegów",
+              "cena": "480"
+            },
+            {
+              "nazwa": "Pakiet 12 zabiegów",
+              "cena": "840"
+            }
           ]
         }
       ]
@@ -147,14 +258,35 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Fala akustyczna pojedynczy zabieg <strong>obszar duży: brzuch/ pośladki/ uda (przód/ tył/ strona wewnętrzna)</strong> | 250",
-            "Pakiet 6 zabiegów | 1 200",
-            "Pakiet 12 zabiegów | 2 100",
-            "Fala akustyczna pojedynczy zabieg <strong>obszar mały: ramiona/ bryczesy/ łydki</strong> | 200",
-            "Pakiet 6 zabiegów | 1050",
-            "Pakiet 12 zabiegów | 1800"
+            {
+              "nazwa": "Fala akustyczna pojedynczy zabieg **obszar duży: brzuch/ pośladki/ uda (przód/ tył/ strona wewnętrzna)**",
+              "cena": "250"
+            },
+            {
+              "nazwa": "Pakiet 6 zabiegów",
+              "cena": "1 200"
+            },
+            {
+              "nazwa": "Pakiet 12 zabiegów",
+              "cena": "2 100"
+            },
+            {
+              "nazwa": "Fala akustyczna pojedynczy zabieg **obszar mały: ramiona/ bryczesy/ łydki**",
+              "cena": "200"
+            },
+            {
+              "nazwa": "Pakiet 6 zabiegów",
+              "cena": "1050"
+            },
+            {
+              "nazwa": "Pakiet 12 zabiegów",
+              "cena": "1800"
+            }
           ]
         }
       ]
@@ -169,16 +301,43 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg na: <strong>uda (przód/ tył/ wewnętrzna część) lub pośladki</strong> | 850",
-            "Pakiet 4 zabiegów | 3 200",
-            "Pojedynczy zabieg: <strong>biust/ ramiona/ łydki</strong> | 700",
-            "Pakiet 4 zabiegów | 2 400",
-            "Pojedynczy zabieg: <strong>brzuch</strong> | 900",
-            "Pakiet 4 zabiegów | 3 200",
-            "Pojedynczy zabieg: <strong>kolana/ dłonie</strong> | 500",
-            "Pakiet 4 zabiegów | 1 600"
+            {
+              "nazwa": "Pojedynczy zabieg na: **uda (przód/ tył/ wewnętrzna część) lub pośladki**",
+              "cena": "850"
+            },
+            {
+              "nazwa": "Pakiet 4 zabiegów",
+              "cena": "3 200"
+            },
+            {
+              "nazwa": "Pojedynczy zabieg: **biust/ ramiona/ łydki**",
+              "cena": "700"
+            },
+            {
+              "nazwa": "Pakiet 4 zabiegów",
+              "cena": "2 400"
+            },
+            {
+              "nazwa": "Pojedynczy zabieg: **brzuch**",
+              "cena": "900"
+            },
+            {
+              "nazwa": "Pakiet 4 zabiegów",
+              "cena": "3 200"
+            },
+            {
+              "nazwa": "Pojedynczy zabieg: **kolana/ dłonie**",
+              "cena": "500"
+            },
+            {
+              "nazwa": "Pakiet 4 zabiegów",
+              "cena": "1 600"
+            }
           ]
         }
       ]
@@ -197,12 +356,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg <em><strong>*</strong></em> <strong>obszar mały: ramiona/ bryczesy/ łydki</strong> | 350",
-            "Pakiet 4 zabiegów | 1 200",
-            "Pakiet 6 zabiegów | 1 550",
-            "Pakiet 12 zabiegów | 2 600"
+            {
+              "nazwa": "Pojedynczy zabieg \\* **obszar mały: ramiona/ bryczesy/ łydki**",
+              "cena": "350"
+            },
+            {
+              "nazwa": "Pakiet 4 zabiegów",
+              "cena": "1 200"
+            },
+            {
+              "nazwa": "Pakiet 6 zabiegów",
+              "cena": "1 550"
+            },
+            {
+              "nazwa": "Pakiet 12 zabiegów",
+              "cena": "2 600"
+            }
           ]
         },
         {
@@ -211,12 +385,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg <strong>*</strong><em><strong>*</strong></em> <strong>obszar średni: brzuch/ pośladki/ uda (przód/ tył/strona wewnętrzna)</strong> | 450",
-            "Pakiet 4 zabiegów | 1 500",
-            "Pakiet 6 zabiegów | 1 950",
-            "Pakiet 12 zabiegów | 3 300"
+            {
+              "nazwa": "Pojedynczy zabieg \\*\\* **obszar średni: brzuch/ pośladki/ uda (przód/ tył/strona wewnętrzna)**",
+              "cena": "450"
+            },
+            {
+              "nazwa": "Pakiet 4 zabiegów",
+              "cena": "1 500"
+            },
+            {
+              "nazwa": "Pakiet 6 zabiegów",
+              "cena": "1 950"
+            },
+            {
+              "nazwa": "Pakiet 12 zabiegów",
+              "cena": "3 300"
+            }
           ]
         },
         {
@@ -225,12 +414,27 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg <strong>*** obszar duży: brzuch + boczki/ pośladki + uda tył</strong> | 550",
-            "Pakiet 4 zabiegów | 1 900",
-            "Pakiet 6 zabiegów | 2 550",
-            "Pakiet 12 zabiegów | 4 500"
+            {
+              "nazwa": "Pojedynczy zabieg **\\*\\*\\* obszar duży: brzuch + boczki/ pośladki + uda tył**",
+              "cena": "550"
+            },
+            {
+              "nazwa": "Pakiet 4 zabiegów",
+              "cena": "1 900"
+            },
+            {
+              "nazwa": "Pakiet 6 zabiegów",
+              "cena": "2 550"
+            },
+            {
+              "nazwa": "Pakiet 12 zabiegów",
+              "cena": "4 500"
+            }
           ]
         }
       ]
@@ -249,16 +453,43 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Ramiona | 1 200",
-            "Brzuch | 1 500",
-            "Pośladki | 1 500",
-            "Wewnętrzna strona ud / przód ud / tył ud | 1 500",
-            "Łydki | 1 500",
-            "Kolana | 1 000",
-            "Dłonie | 900",
-            "Rozstępy / Blizny | <strong>550 &#8211; 1 500</strong>"
+            {
+              "nazwa": "Ramiona",
+              "cena": "1 200"
+            },
+            {
+              "nazwa": "Brzuch",
+              "cena": "1 500"
+            },
+            {
+              "nazwa": "Pośladki",
+              "cena": "1 500"
+            },
+            {
+              "nazwa": "Wewnętrzna strona ud / przód ud / tył ud",
+              "cena": "1 500"
+            },
+            {
+              "nazwa": "Łydki",
+              "cena": "1 500"
+            },
+            {
+              "nazwa": "Kolana",
+              "cena": "1 000"
+            },
+            {
+              "nazwa": "Dłonie",
+              "cena": "900"
+            },
+            {
+              "nazwa": "Rozstępy / Blizny",
+              "cena": "**550 – 1 500**"
+            }
           ]
         },
         {
@@ -267,14 +498,35 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg <strong>*na mały obszar brzuch/ boczki/ uda (przód/tył/wewnętrzna część)/ pośladki / bryczesy/ ramiona/ dłonie</strong> | 200",
-            "Pakiet 6 zabiegów | 1 050",
-            "Pakiet 12 zabiegów | 1 800",
-            "Pojedynczy zabieg <strong>*na duży obszar: brzuch + boczki/ pośladki + uda tył</strong> | 300",
-            "Pakiet 6 zabiegów | 1 500",
-            "Pakiet 12 zabiegów | 2 400"
+            {
+              "nazwa": "Pojedynczy zabieg **\\*na mały obszar brzuch/ boczki/ uda (przód/tył/wewnętrzna część)/ pośladki / bryczesy/ ramiona/ dłonie**",
+              "cena": "200"
+            },
+            {
+              "nazwa": "Pakiet 6 zabiegów",
+              "cena": "1 050"
+            },
+            {
+              "nazwa": "Pakiet 12 zabiegów",
+              "cena": "1 800"
+            },
+            {
+              "nazwa": "Pojedynczy zabieg **\\*na duży obszar: brzuch + boczki/ pośladki + uda tył**",
+              "cena": "300"
+            },
+            {
+              "nazwa": "Pakiet 6 zabiegów",
+              "cena": "1 500"
+            },
+            {
+              "nazwa": "Pakiet 12 zabiegów",
+              "cena": "2 400"
+            }
           ]
         },
         {
@@ -283,9 +535,15 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Pojedynczy zabieg | od 80"
+            {
+              "nazwa": "Pojedynczy zabieg",
+              "cena": "od 80"
+            }
           ]
         }
       ]
@@ -301,10 +559,19 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Dłonie | 300",
-            "Ciało: obszar | od 450"
+            {
+              "nazwa": "Dłonie",
+              "cena": "300"
+            },
+            {
+              "nazwa": "Ciało: obszar",
+              "cena": "od 450"
+            }
           ]
         },
         {
@@ -313,10 +580,19 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Skóra głowy | 850",
-            "Pakiet 4 zabiegów | 3100"
+            {
+              "nazwa": "Skóra głowy",
+              "cena": "850"
+            },
+            {
+              "nazwa": "Pakiet 4 zabiegów",
+              "cena": "3100"
+            }
           ]
         },
         {
@@ -325,14 +601,35 @@
         },
         {
           "type": "tabela",
-          "kolumny": "Zabieg | Cena (zł)",
+          "kolumna_nazwa": "Zabieg",
+          "kolumny_cen": [
+            "Cena (zł)"
+          ],
           "wiersze": [
-            "Blizny | <strong>od 200 do 600</strong>",
-            "Rozstępy | <strong>od 200 do 600</strong>",
-            "Pośladki / brzuch | 400",
-            "Dłonie | 350",
-            "Uda | 500",
-            "Uda Przód + Tył | 800"
+            {
+              "nazwa": "Blizny",
+              "cena": "**od 200 do 600**"
+            },
+            {
+              "nazwa": "Rozstępy",
+              "cena": "**od 200 do 600**"
+            },
+            {
+              "nazwa": "Pośladki / brzuch",
+              "cena": "400"
+            },
+            {
+              "nazwa": "Dłonie",
+              "cena": "350"
+            },
+            {
+              "nazwa": "Uda",
+              "cena": "500"
+            },
+            {
+              "nazwa": "Uda Przód + Tył",
+              "cena": "800"
+            }
           ]
         }
       ]
