@@ -7,7 +7,7 @@ locale: pl
 # (patrz INSTRUKCJA.md, „Uruchomienie panelu na hostingu”).
 backend:
   name: github
-  repo: UZUPELNIJ-LOGIN-GITHUB/santhiya-cms
+  repo: malfajt/santhiya-cms
   branch: main
   commit_messages:
     create: 'Nowa porada: {{slug}}'

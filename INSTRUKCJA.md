@@ -51,7 +51,7 @@ Panel na prawdziwej stronie zapisuje zmiany w repozytorium GitHub, a hosting po 
    - GitHub → Settings → Developer settings → OAuth Apps → New:
      Homepage `https://santhiya.pl`, Callback `https://api.netlify.com/auth/done`.
    - Netlify → Site configuration → Access & security → OAuth → Install provider → GitHub → wklej Client ID i Secret.
-4. W pliku `src/admin/config.yml` zamień `UZUPELNIJ-LOGIN-GITHUB/santhiya-cms` na swoje repozytorium.
+4. W pliku `src/admin/config.yml` jest już wpisane repozytorium `malfajt/santhiya-cms` (zmień, jeśli przeniesiesz projekt).
 5. Podepnij domenę **santhiya.pl** w Netlify (Domain management) — certyfikat SSL Netlify wystawia sam.
 6. Panel: **https://santhiya.pl/admin/** → „Zaloguj się przez GitHub”. Osoby edytujące muszą mieć dostęp do repozytorium.
 7. Zgłoś mapę strony w Google Search Console: `https://santhiya.pl/sitemap.xml`.
