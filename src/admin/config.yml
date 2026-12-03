@@ -163,6 +163,96 @@ collections:
             required: false
             hint: Pod nim zawsze jest przycisk „Zadzwoń”.
 
+  # ================================================================ PAKIETY ZABIEGOWE
+  - name: pakiety
+    label: Pakiety zabiegowe
+    label_singular: pakiet
+    icon: redeem
+    description: Pakiety na prezent i dla siebie. Każdy pakiet ma własną stronę i kartę na liście pakietów.
+    folder: src/pakiety-zabiegowe/wpisy
+    create: true
+    delete: true
+    extension: md
+    format: frontmatter
+    slug: '{{slug}}'
+    summary: '{{title}}'
+    thumbnail: image
+    sortable_fields:
+      fields: [kolejnosc, title]
+      default: { field: kolejnosc, direction: ascending }
+    fields:
+      - { label: Nazwa pakietu, name: title, widget: string }
+      - label: Dla kogo
+        name: kategoria
+        widget: select
+        default: niej
+        options:
+          - { label: Dla Niej, value: niej }
+          - { label: Dla Niego, value: niego }
+      - label: Pokaż też w pakietach dla Niego
+        name: dla_niego
+        widget: boolean
+        required: false
+        default: false
+        hint: Np. dla pakietów, które pasują i kobietom, i mężczyznom.
+      - label: Kolejność na liście
+        name: kolejnosc
+        widget: number
+        value_type: int
+        default: 10
+        hint: Mniejsza liczba = wyżej na liście (1 = pierwszy).
+      - { label: Zdjęcie, name: image, widget: image, required: false, hint: Najlepiej poziome i duże. }
+      - { label: Co widać na zdjęciu?, name: image_alt, widget: string, required: false }
+      - label: Krótki opis na karcie
+        name: excerpt
+        widget: text
+        required: false
+        hint: Jedno–dwa zdania widoczne na liście pakietów i pod tytułem.
+      - label: Co zawiera pakiet
+        name: zawiera
+        widget: list
+        label_singular: zabieg
+        collapsed: false
+        field: { label: Zabieg, name: zabieg, widget: string }
+      - { label: Cena, name: cena, widget: string, required: false, hint: 'Sama liczba, np. 350. Bez „zł”.' }
+      - { label: Czas trwania, name: czas, widget: string, required: false, hint: 'Np. „2 godziny”.' }
+      - label: Opis pakietu
+        name: body
+        widget: markdown
+        modes: [rich_text]
+        buttons: [bold, italic, link, heading-three, bulleted-list]
+        editor_components: []
+
+  - name: pakiety_teksty
+    label: Pakiety — teksty stron
+    label_singular: teksty
+    icon: description
+    description: Tytuły i wstępy stron z listami pakietów.
+    editor: { preview: false }
+    files:
+      - label: Teksty stron pakietów
+        name: pakiety-strony
+        file: src/_data/pakietyStrony.json
+        fields:
+          - { label: Tytuł strony „Pakiety zabiegowe”, name: tytul, widget: string }
+          - { label: Wstęp, name: wstep, widget: text }
+          - label: Strona „Pakiety dla Niej”
+            name: niej
+            widget: object
+            fields:
+              - { label: Tytuł, name: tytul, widget: string }
+              - { label: Wstęp, name: wstep, widget: text }
+          - label: Strona „Pakiety dla Niego”
+            name: niego
+            widget: object
+            fields:
+              - { label: Tytuł, name: tytul, widget: string }
+              - { label: Wstęp, name: wstep, widget: text }
+          - label: Uwaga pod pakietami
+            name: uwaga
+            widget: string
+            hint: Np. „Wykupione pakiety są ważne 3 miesiące od daty zakupu.”
+
   # ================================================================ CENNIKI
   - name: cenniki
     label: Cenniki

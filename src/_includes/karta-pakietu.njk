@@ -1,0 +1,15 @@
+<li class="wp-block-post">
+
+<div class="wp-block-group is-style-card is-vertical is-layout-flex wp-container-core-group-is-layout-849dc51f wp-block-group-is-layout-flex">
+{% if p.data.image %}<figure class="wp-block-post-featured-image"><a href="{{ p.url }}" target="_self" ><img src="{{ p.data.image }}" class="attachment-large size-large wp-post-image" alt="{{ p.data.title }}" style="aspect-ratio:4/3;width:100%;object-fit:cover;" decoding="async" loading="lazy" /></a></figure>{% endif %}
+
+<div class="wp-block-group card-body is-vertical is-layout-flex wp-container-core-group-is-layout-df256b8f wp-block-group-is-layout-flex">
+<h2 class="wp-block-post-title has-large-font-size"><a href="{{ p.url }}" target="_self" >{{ p.data.title }}</a></h2>
+<span class="card-meta">{% if p.data.cena %}{{ p.data.cena | cena }}{% endif %}{% if p.data.cena and p.data.czas %} · {% endif %}{{ p.data.czas }}</span>
+{% if p.data.excerpt %}<div class="card-excerpt wp-block-post-excerpt has-small-font-size"><p class="wp-block-post-excerpt__excerpt">{{ p.data.excerpt }} </p></div>{% endif %}
+<a class="card-more wp-block-read-more" href="{{ p.url }}" target="_self">Zobacz pakiet<span class="screen-reader-text">: {{ p.data.title }}</span></a>
+</div>
+
+</div>
+
+</li>

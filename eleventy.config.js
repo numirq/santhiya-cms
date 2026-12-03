@@ -108,6 +108,10 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addCollection('porady', (api) =>
     api.getFilteredByGlob('src/porady/wpisy/*.md').sort((a, b) => b.date - a.date));
+  // pakiety zabiegowe: w kolejności z pola „kolejnosc”, potem alfabetycznie
+  eleventyConfig.addCollection('pakiety', (api) =>
+    api.getFilteredByGlob('src/pakiety-zabiegowe/wpisy/*.md').sort((a, b) =>
+      (Number(a.data.kolejnosc) || 99) - (Number(b.data.kolejnosc) || 99) || String(a.data.title).localeCompare(String(b.data.title), 'pl')));
 
   return {
     dir: { input: 'src', output: '_site', includes: '_includes', data: '_data' },
