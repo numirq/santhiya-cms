@@ -1,5 +1,5 @@
 ---
-title: "Infuzja tlenowa Intraceuticals"
+title: "Infuzja tlenowa Intraceuticals po wakacjach"
 date: "2018-09-07T10:00:00+02:00"
 image: "/wp-content/uploads/2026/12/unsplash-1741934023052-26baf5535088.jpg"
 image_alt: "Infuzja tlenowa Intraceuticals"

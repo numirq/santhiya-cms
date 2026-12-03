@@ -1,8 +1,8 @@
 ---
-title: "Skuteczny Drenaż Limfatyczny"
+title: "Skuteczny drenaż limfatyczny Biopress 2000"
 date: "2018-03-01T10:00:00+01:00"
 image: "/wp-content/uploads/2026/12/unsplash-1758063800058-473d9071937a.jpg"
-image_alt: "Skuteczny Drenaż Limfatyczny"
+image_alt: "Drenaż limfatyczny – zabieg na nogi"
 excerpt: "Siedzący tryb pracy, brak ruchu czy nieprawidłowe nawyki żywieniowe mają wpływ na złą pracę układu limfatycznego (chłonnego). W rezultacie zmagamy się z cellulitem, uczuciem…"
 ---
 Siedzący tryb pracy, brak ruchu czy nieprawidłowe nawyki żywieniowe mają wpływ na złą pracę układu limfatycznego (chłonnego). W rezultacie zmagamy się z cellulitem, uczuciem ciężkich nóg lub zbyt wolną przemianą materii. Szybkim i skutecznym rozwiązaniem w przypadku tych problemów jest wykonanie drenażu limfatycznego nowoczesnym urządzeniem Biopress2000, który usprawnia przepływ limfy w organizmie.

@@ -1,12 +1,10 @@
 ---
-title: "Skuteczny drenaż limfatyczny"
+title: "Drenaż limfatyczny urządzeniem Lymphastim"
 date: "2020-01-02T10:00:00+01:00"
 image: "/wp-content/uploads/2026/12/unsplash-1600334089648-b0d9d3028eb2.jpg"
-image_alt: "Skuteczny drenaż limfatyczny"
+image_alt: "Drenaż limfatyczny urządzeniem Lymphastim"
 excerpt: "Siedzący tryb pracy, brak ruchu czy nieprawidłowe nawyki żywieniowe mają wpływ na złą pracę układu limfatycznego (chłonnego). W rezultacie zmagamy się z cellulitem, uczuciem…"
 ---
-### Skuteczny drenaż limfatyczny
-
 **Siedzący tryb pracy, brak ruchu czy nieprawidłowe nawyki żywieniowe mają wpływ na złą pracę układu limfatycznego (chłonnego). W rezultacie zmagamy się z cellulitem, uczuciem ciężkich nóg lub zbyt wolną przemianą materii. Szybkim i skutecznym rozwiązaniem w przypadku tych problemów jest wykonanie drenażu limfatycznego nowoczesnym urządzeniem Lymphastim, który usprawnia przepływ limfy w organizmie.**
 
 Kurację Lymphastim zalecamy osobom rozpoczynającym walkę z cellulitem, nadwagą i otyłością.**Jest on szczególnie ważny podczas pierwszej fazy odchudzania, gdyż toksyny są najczęściej gromadzone w tkance tłuszczowej.**

@@ -1,8 +1,8 @@
 ---
-title: "Infuzja tlenowa INTRACEUTICALS"
+title: "Infuzja tlenowa Intraceuticals – zabieg gwiazd"
 date: "2022-08-01T10:00:00+02:00"
 image: "/wp-content/uploads/2026/12/unsplash-1674049406409-41b022b2435e.jpg"
-image_alt: "Infuzja tlenowa INTRACEUTICALS"
+image_alt: "Infuzja tlenowa Intraceuticals – zabieg gwiazd"
 excerpt: "Intraceuticals nazywany jest „zabiegiem gwiazd” – a to dlatego, że do korzystania z niego przyznają się m.in. Jennifer Lopez, Eva Longoria, Madonna, Kate Perry,…"
 ---
 **Czym jest?**
